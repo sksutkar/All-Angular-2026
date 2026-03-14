@@ -1,0 +1,782 @@
+Angular is client side framework used to develop dynamic web applications(mobile or web
+applications).
+Angular framework is written in typescript.
+Using angular we can create single page applications.
+
+Single Page Application
+-------------------
+web page will be loaded only for the first request.
+from second request onwards only content will be updated without reloading the entire page.
+page refresh is not required.
+
+Environment Setup
+--------------------
+In order to work with angular we need below things
+1.node js
+-it provides environment to develop and run our angular application.
+-it is also responsible to convert typescript code to javascript and also uses liver
+server to invoke/open angular application on browser
+Install NodeJs
+2.npm (auto installed)
+-is a tool used to download and install package from remote repository.
+3.angular cli
+In order to work with angular we need to create components, modules , services , basic
+project structure(templates)
+to create this we need an angular cli.
+command -> npm install -g @angular/cli
+
+
+create new project using below command
+-----------------
+ng new my-project-name
+
+
+
+angular project file structure
+---------------------
+angular.json
+----------
+this is the configuration file for angular cli.
+it is also responsible for defining the configuration for the projects.
+
+package.json
+----------
+->it contains packages to build and run our angular application.
+->for npm this is the input file.
+it contains two set of packages
+1.dependencies
+------------------------
+the depenciesd which are required to run the application.
+for ex.
+@angular/compiler,
+@angular/forms,
+@angular/router,
+rxjs
+2.dev dependencies
+-------------------------------
+it contains packages which are required to develop web application
+For Ex.
+angular cli,
+typescript,
+karma,
+jasmine
+node
+
+node_modules folder
+------------
+the packages specified in the package.json file are installed into this folder when we run
+"npm install".
+package-lock.json
+---------------------
+detailsed description of your package/librarirs
+style.css
+------------------------------
+global style will be present in this file.
+assets
+-------
+in this folder we can put images,videos etc.
+main.ts
+------
+->entrypoint of our application
+->it contains the code to bootstrap the application root module.
+index.html
+---------
+the main html page that is served when someone visit your application.
+src
+-----
+all application source code will be present into this folder.
+for ex. components,templates,pipe etc
+tsconfig.json
+------------
+this is typescript compiler configuration file
+polyfills.ts
+------------
+Angular is built on latest standards of browser.
+but not all the browers support all the feature of angular.
+inorder to normalize this difference polyfils script is used
+
+======================================
+Angular Component Architecture
+below are the building blocks of angular
+1.Component
+2.Template
+3.Metadata
+4.Data Binding
+5.Directices
+6.Pipes
+7.Services
+
+ng serve
+------------
+1.compile and serves the application from memory
+2.it will not create any external folder with build files
+3.we cannot use ng serve to deploy application on server
+4.it is used to run application on local dev machine
+
+ng build
+------
+1.compiles the application
+2.it will create one folder with name "dist" with all those bundle files
+3.Typically it is used to deploy application on the production/another server
+
+Component
+is nothing but a class with @Component Decorator
+when you add @Component decorator to the class then it will become component.
+basically component is composed of three things
+1.Template(View)
+It contains structure or user interface.
+it contains layout of the view.
+2.Class
+contains code required for template. a class in angular contains methods and properties.
+properties contain data that we want to display in the browser
+methods contains logic for the view.
+3.Decorator i.e Metadata
+@Componet decorator provides some addition information like which view should gets display
+and metadata about the component
+Component metadata properties
+1.selector
+is the name that you give to the component so that it is correctly identified in HTML.
+for ex. selector:"app-root"
+when we use this selector as html tag then angular will search through this selector if it
+matches then it renders
+the temlate of component in place of the element tag.
+2.styleUrls
+defines the style for out template or
+path of the css file of the component.
+3.templateUrl
+Path of the html file of the component
+
+
+Interpolation(Data binding)
+-----------------------
+-It's an angular feature.
+-Using which we can display the dynamic contents in the template.
+-Interpolation is one way data binding in which value is pass from component to template.
+-Using interpolation we can bind component class properties to view(template)
+syntax:
+{{expression}}
+2.Property Binding
+Property Binding is also used to display dynamic contents in template.
+-using property binding we can bind html element property with component property..
+-Property Binding is also One way data binding in which data is passed from component to
+view.
+we can set properties such as href,src,innerText,disabled etc,
+
+Ex.
+my-first-component.html
+---------------
+<h1>My First Component</h1>
+<h3>My First Name is {{firstName}}</h3>
+<h3>My Last Name is {{lastName}}</h3>
+<h3>Mobile No : {{personalObj.mobileNo}}</h3>
+<h3>City:{{personalObj.address.city}}</h3>
+
+
+Pipe
+----
+Pipe are used to transform data before display.
+There are some built in pipe are provided by angular like
+lowercase,uppercase,date,number,currency etc
+-we need to use the pipe symbol with property "|"
+-We can also specify Parameters to the pipe using ":"
+
+<h1>{{message1 | uppercase}}</h1>
+<h1>{{message1 | lowercase}}</h1>
+<p>{{summary | titlecase}}</p>
+<h3>Today's Date: {{todaysDate}}</h3>
+<h3>Short Date:{{todaysDate | date:'shortDate'}}</h3>
+<h3>Medium Date : {{todaysDate | date:'mediumDate'}}</h3>
+<h3>Long Date : {{todaysDate | date:'longDate'}}</h3>
+
+Event Binding(One Way Data Binding)
+---------------
+Incase of interpolation ,property binding data is flow from component to html.
+but incase of event binding data is flow from html to component
+
+List Of events
+-----------
+click -> triggered when user click on element.
+mouseOver -> triggered when user moves mouse over the element.
+mouseout -> triggered when user moves mouse out from the element.
+keyup -> triggered when user presses any key on the keyboard and when key is up. we can
+use with input element.
+keypress -> triggered when user presses any key on the keyboard.
+blur -> excutes when cursor goes out of the element.
+focus -> triggers when cursor enters into the element,
+change -> when then value of the element has been changed
+for ex.
+1.when user modifies the texbox value
+2.when user check/uncheck the checkbox
+3.when user select any item from droupdownlist.
+4.when user selects the radio button.
+
+event-binding-example.html
+----------------
+<button (click)="displayMessage()">Click Me</button> <br><br>
+<button (click)="increment()">Increment</button>&nbsp; {{counter}}&nbsp;<button
+(click)="decrement()">Decrement</button> <br>
+<!-- <h1 (mouseover)="changeMessage()">{{message}}</h1> -->
+
+Two way Data Binding
+----------------------
+is combination of both property binding and event binding.
+inorder to simplify two way data binding angular has provided "ngModel" directive.
+"ngModel" takes care of the binding property to template and any change in the input field
+it will update back to component.
+ngModel directive is provided in module called "FormsModule".
+to work with two way data binding we need to import FormsModule first in rootmodule.
+for ex.
+--------
+Note
+[(ngModel)]="firstName"
+1.the square bracket on the outside are for property binding
+2.the parentheses on the inside are for event binding
+3.to easily remember this syntax compare it to a "banana in a box" "[()]"
+
+<h1>Two Way Data Binding with ngModel Directive</h1>
+<label for="fName">First Name</label>
+<input type="text" name="fName" id="fName" [(ngModel)]="fName">
+{{fName}}
+
+change vs ngModelChange
+1.change DOM event we can use in html,css,js.
+2.ngModelChange is specific to angular
+1.ngModelCHange will trigger when input change
+2.change will triggered when we remove the focus from input field.
+
+Directive
+---------------
+Directives are HTML attributes used to change/alter the behaviour , appearence , layout of a
+DOM element.
+It extends our HTML
+there are three types of directive
+1.component directive
+component are also a type of directive.
+creating component is like creating new HTML tag i.e we are adding new layout.
+2.Structural directive
+Structural directive will change the default structure of element by adding and removing
+DOM elements.
+-all structural directive are preceded by (*) asterix symbol.
+-(*) symbol is an indication that its a structural directive and its structure will
+change.
+3.Attribute Directive
+Attribute directive will change the appearance or behaviour of an element on the DOM.
+
+*ngIf vs Hidden
+------------
+ngIf => - if condition is false then Angular Completely remove HTML element from DOM
+- next element will occupy space when element removed
+hidden => - It will not remove element from DOM . It just hide the element from DOM.
+ng-template
+------------
+whenever you write any HTML element that element will occup space in DOM but ng-template
+will not occupy space.
+ng-template works with ngIf-else,ngFor etc.
+the content will not gets displayed automatically we need to tell when to display.
+
+
+---------------------------
+<!--
+<label for="id1">Age</label>
+<input type="text" name="emplage" id="id1" [(ngModel)]="age"> <br> <br>
+-->
+<h3 style="color:green" *ngIf="age > 18;else elseBlock">It is Eligible for voting</h3>
+<ng-template #elseBlock>
+<h3 style="color:Red">It is not eligible for voting</h3>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti, consectetur!</p>
+</ng-template>
+
+3.ngSwitch
+--------
+-> When you have multiple HTMl templates and you wanted to control through a single
+variables then use ngSwitch.
+-> ngIf and ngFor are prefixed with asterisk but ngSwitch is an exception to this.
+-> is used switch betwen templates and display each one depending upon value.
+*ngSwitchCase -> add/removes a template from dom depend upon upon the value of ngSwitch
+directive.
+*ngSwitchDefault -> is used to add html elements to DOM when any one of value doesn't
+match with ngSwitchCase.
+its an optional
+
+<div [ngSwitch]="todaysDay">
+<h4 *ngSwitchCase="'Sunday'">Today is Sunday</h4>
+<h4 *ngSwitchCase="'Monday'">Today is Monday</h4>
+<h4 *ngSwitchCase="'Tuesday'">Today is Tuesday</h4>
+<h4 *ngSwitchCase="'Wednesday'">Today is Wednesday</h4>
+<h4 *ngSwitchCase="'Thursday'">Today is Thursday</h4>
+<h4 *ngSwitchCase="'Friday'">Today is Friday</h4>
+<h4 *ngSwitchCase="'Saturday'">Today is Saturday</h4>
+<h4 *ngSwitchDefault>No Match Found</h4>
+</div>
+
+directive-example.ts
+-----------------
+todaysDay:string="Monday";
+
+
+Attribute Directive
+--------------------
+when we apply attribute directive to HTML elements then its appearence or behaviour will
+get changed.
+1.ngClass
+2.ngStyle
+
+<ul>
+<!-- <li *ngFor="let item of listOfTech;let i=index;let o=odd,let e = even,let
+last=last" [ngClass]="{listItem:i===2,colorCss:last}">{{i+1}}--{{item}}</li> -->
+<li *ngFor="let item of listOfTech;let i=index;let o=odd,let e = even,let last=last"
+[ngClass]="cssClasses">{{i+1}}--{{item}}</li>
+</ul>
+
+
+
+Custom Directive
+------------------------
+Using Custom directive we can manipulate the HTML element.we can apply content
+dynamically,css etc.
+create custom directive using angular cli
+"ng g directive directive-name" or "ng g d directive-name"
+
+Custom Pipe
+--------------------
+Pipe is nothing but class with @Pipe decorator
+when you apply @Pipe decorator to class then class will behave like Pipe.
+Pipe implements PipeTransform interface. PipeTransform has one method transform() which
+need to be implemented.
+
+Input and Output
+----------------
+In realtime applications for everything we need to create different different components..so
+in order to make complete User interface
+component should communicate/interact with each other.
+1.Parent to child communication
+2.Child to Parent Communication
+
+
+@Input() -> is nothing but the data which is coming from parent component to child
+component.
+@Ouput is () -> nothung but the data which is coming from child component to parent
+component.
+
+Transfer Data from parent component to child component.
+-----------------------------------------------------------
+Step 1.
+--------------
+we neeed to call a component into a another component by using component selector.
+ex.
+a.component.html
+<app-b></app-b>
+
+
+Step 2
+--------
+we need to assign our own property in the child component selector and we need to assign a
+value to that property
+ex.
+a.component.html
+<app-b [propertyname]="value"></app-b>
+Note
+propertyname we should write in the "square brackers"
+
+
+Forms
+---------
+Forms are used to collect information/data from enduser.
+forms contains input fieds.
+also forms are used to validate the input fields , display meaningful error message when
+validation fails.
+
+1.template driven form
+2.reactive driven form
+
+1.Template Driven Form
+-in template everything is control through view
+-template driven forms are used to create simple form
+-everything in UI hence browser will render slowly.
+-It is difficult to manage as everything in html.
+
+2.Reactive Driven Forme
+-in reactive driven form everything is control through component.
+-are used to create complex form
+-if we want to add dynamic form controls, complex validation , cross field validation
+then we use reactive driven form.
+- html is very light weight and it is faster in rendering
+
+1.ngForm
+------
+->it is used track form fields
+->it is used to validate form fields
+->by default we dont need to add "ngForm" directive on form tags.when we import
+"FormsModule" angular internally add "ngForm" directive on all forms of our application.
+for ex.
+Ex.<form #signUpForm="ngForm">
+
+set of properties and methods tocontrol the forms and its elements.
+
+value -> it will provide an object with all fields and values.
+valid -> return true if all form fields validation pass.
+invalid -> return true if any one of form field validation fail.
+dirty -> returns true if form(input elements) is changed/modified
+pristine -> return true if form is not changed/modified yet.
+submitted -> true if form is submitted
+
+
+Reactive Driven Forms
+--------------
+In reactive driven form everything is controlled through component.we can build complete
+form in component.
+1.FormControl
+incase of reactive driven form we need to create FormControl for each input field.
+the role of formcontrol instance is to track the status and value of input field.
+2.FormGroup
+is collection of form controls.
+FormGroup track the status and value of all form controls which are in its group.
+3.FormArray
+is collection of Controls
+it can be Form Control or Form Group.
+
+1.formGroup
+is to bind the formGroup
+"regForm" is property defined in class hence we use square bracket.
+for ex.
+<form [formGroup]="regForm">
+2.formControlName
+using "formControlName" we can bind html element with the associated
+formControl in FormGroup Model.
+For Ex.
+<input class="form-control" type="text" id="id1"
+formControlName="firstName">
+
+
+1.Using FormBuilder
+-------------------
+FormBuilder is shortcut way to create the instances of Form Control and FormGroup.
+using form builder we can quickly create the form as it reduces amount of code we have
+to write.
+
+
+1.setValue
+setvalue method is used to update all formcontrols.
+if we miss any formControl while updating then "setValue" method will fail it will give
+errors.
+in above
+
+2.patchValue
+patchValue is used to update only sub-set of form controls.
+using patchvalue we can update all controls or subset of formcontrols.
+
+Angular Life Cycle hooks
+
+
+1.create the component
+2.renders the component
+3.If any parent-child relationship created then it will create and renders child component
+4.check if any data binding properties change
+5.destroys the component before removing from DOM.
+
+
+1.ngOnChanges
+this is first method of angular life cycle
+Angular will invoke this method whenever there is change in input property or excute when
+input values gets changed.
+
+2.ngOnInit
+- this method gets called after constructor and ngOnChanges gets called.
+- this method gets excute only once during component lifecycle.
+- this is best place where you can put actual work code,initialization logic.
+-also till this phase all component input properties are initialize hence we can use input
+properties.
+for ex.getting data from server,property initialization etc.
+
+3.ngDoCheck
+-this method gets called after ngOnInit method
+-and Angular will invoke this method on every change detection,whenever user perform any
+action on Ui
+like button click,mouse hover,ngModelChange etc
+
+4.ngAfterContentInit
+- this method gets called after ngDoCheck and will fire only once
+- Angular invokes this method when projected content is fully initialized
+-this method is also called when there is not projected content.
+-In this phase content is fully initialized and binded on UI and
+
+5.ngAfterContentChecked
+-this method gets called on every change detection after angular finishes initialization
+
+6.ngAfterViewInit
+-this method will gets called when Components and its child view are fully
+initialized/displayed on browser.
+component is completely ready.
+-in ngOnInit only property are initializaed but view is not initialized.
+-this method is also called only once.
+-User can see the output on browser at this stage.
+
+7.ngAfterViewChecked
+this method gets called after ngAFterViewInit on every change detection.
+explicitly created component are displayed on browser.
+
+8.ngOnDestroy
+-this method will invoke before angular destroys the component.
+-this method will fireup when we are changing/moving from one component to another
+component.
+
+
+Routing
+navigating from one page to another page
+i.e navigation from one component to another component.
+
+const router:Routes = [
+{path:"home",component:HomeComponent}
+];
+
+
+routerLink
+---------
+"routerLink" directive used to tells router where to navigate when user click the link.
+
+router-outlet
+-----------
+-it is placeholder for routed component.
+-is used to specify location where we want routed components to display.
+"routerLink" and "router-outlet" are provided by RouterModule.
+
+Note
+-----
+we need to specify the same path to "routerLink" attribute whataver we declare in the "approuting.
+modules.ts"
+
+Default Route
+-----------
+{path:"",redirectTo:"/home",pathMatch:"full"},
+Wildcard route
+--------
+{path:"**",component:PageNotFoundComponent},
+
+Ex=
+const routes: Routes = [
+{path:"flight",component:FlightComponent},
+{path:"hotels",component:HotelsComponent},
+{path:"home-stays",component:HomeStaysComponent},
+{path:"holiday-packages",component:HolidayPackagesComponent},
+{path:"",redirectTo:"/flight",pathMatch:"full"}, // default route
+{path:"**",component:PageNotFoundComponent}, //wildcard-route
+];
+
+-first route specifies default route.i.e if route is empty then redirect to componet.
+-last route in above routes array i.e wildcard route (**)
+is used to specify if requested URL is not matched with any other routes then redirect to
+which component.
+i.e in our example we are redirecting to pageNotFound Component.
+
+
+Service
+--------------
+Service in angular is nothing but class the job of service is provide services(fetching data
+from backend server,common methods, common properties etc)
+to components,directive etc.
+Service contains common logic , common method ,common proerties etc which is required across
+multiple components.
+Service contains reusable code which will require across your application.
+You can write the code inside each component but
+-code will gets duplicated in each component
+-time will be wasted
+-in future if you want to modify something then you need to modify in all components..
+
+Dependency Injection(DI)
+-----------------
+DI is nothing but the class will receive its dependencies from external source rather then
+creating by them self.
+There are two ways through which we can register the Service with angular.
+
+
+Synchronous
+-----------
+-Code will excute sequentially
+-Suppose if api/or any asynchronous event which is taking time to excute then in synchronous
+programming while excuting such task it blocks other resources of the page.
+we need to wait unless this event is completed.
+Asynchronous
+------
+if there is any asynchronous operation(taking time to excute for ex.API call)
+while excuting this operation it will not block other code/resources of the page.it will
+allow other task to perform.
+
+Prmoises
+------
+How to create/bind Promise to handle asynchronous code ?
+create the instance of "Promise" and it will accepts function with two parameter "resolve"
+and "reject" and
+in the body we can put asynchronous code.
+in the below example print the message statement after 2 seconds
+
+
+The RxJS has two main things
+1.Observables
+2.Observers(Subscribers)
+
+
+observables
+-----
+In order to work with asynchronous data or event we need to use observable
+we need to bind Observable with asynchronous events or data.Observables will continuously
+watch asynchronous events.
+observers
+-------
+observables are useless if we do not subscribe to it.
+someone should consume the value which is emitted by observable..
+unless and until we subscribe to observable they will not emit the data
+observers must subscribe to the observable and in order to get the data while subscribing
+it will register three callback functions
+with observable
+1.next()
+2.error()
+3.complete()
+
+
+Promises vs Observables difference
+----------------
+Prmoises
+1.promises are eager
+as soon as you create prmoise they will excute
+2.Prmoises will emit single value at a time.
+3.We cannot use rxjs operators like map,filter,retry etc with promises
+4.As promises are eager they cannot be cancelled.
+Prmoises are not cancellable
+Observables
+---------
+1.Observables are lazy
+unless someone subscribe to observables they will not invoke/excute.
+2.Observable can emit multiple value at a time
+3.we can use rxjs operators like map,filter,retry etc with observables
+4. we can cancel or unsubscribe the observables subscription.
+
+1.get
+----
+this method is used to fetch data from backend
+2.post
+-----
+this method is used to add new data.
+3.put
+-----
+this method is used to update existing data
+4.delete
+-------
+this method used to remove existing data.
+
+in order to work with backend we will create some fake backend which will be same as
+relatime but instead of saving data at backend
+it will save data locally.
+Three things are required inorder to call any backend api
+1.URL
+- backend application URL
+2.Request Body(optional in GET Request)
+-contains data which we want to insert/update.
+3.Request Header
+- additional information about your request
+for ex. request format,token etc
+content-type:application/json
+
+
+Error Handling in HTTP
+----------------------------
+1.client side error
+------
+client side errors can occur due to network issues,bad request,javascript error.
+if status code starts with 4XX then it is client side error.
+2.server side error
+------------
+server side error such as code errors in server side technology,server can be down, maybe
+database error will be there.
+status starting with 5XX are server side errors.
+
+
+some common status code
+----------------
+200 -> the request is succeeded.
+201 -> new resouce is created at backend.
+400 -> bad request
+404 -> requested resource is not found
+401 -> unauthorized error
+500 -> internal server error
+502 -> Bad gateway
+503 -> service unavaiable
+504 -> Gateway timeout
+
+
+Async Pipe
+---------------
+Async pipe we use with observable and promises.
+->when we use "async" pipe with an observable then "async" pipe will automatically subscribe
+to observables or promises and it will return values
+emitted by observables.
+
+
+
+Routing Guards
+------------------------
+In real time application user doesn't have access to all parts of the application until he
+login or
+sometime user doesn't have access to specific pages of application.
+
+
+there are different type of guards we can create accourding to our requirement
+1.CanActivate
+using this routing guard we can guard/control whether particular route can be activated
+or not.
+use cases:
+1.if we want to prevent/restrict unauthrozied user(user doesn't have access to the page) to
+a particular page.
+or if we want to check whether user(authenticated or not) is logged in or not before
+access this page this kind of requirements we can achieved through guards
+2.CanActivateChild
+used to control access to child routes
+usecase
+same as above if user is not logged in or user doesn't have access to specfic page then
+child route should activate or child pages
+3.CanDeactivate
+controls whether current route can be deactivated or not.
+can we navigate away from the current route.
+usecase:
+suppose we have one form for ex. Employee Registration Form and we filled few fields and
+we didn't saved the details
+and we accidently clicked some other links or back button then current page data will
+get vanished
+so before navigating away from current route we want to show some confirm dialbox to the
+user then we can achieve this requirment using canDeactivate guards.
+4.CanLoad
+canLoad route guards used to controls access to a route that loads laz-loaded modules.
+usecase
+same as CanDeactivate guard but if we want to user is not logged or not doesn't have
+access to the current route then
+we dont want to download the lazt-loaded module so that no one can see the source of our
+module.
+canActivate guard prevent the page but it will download the lazy-loaded modules.
+we can restrict using CanLoad.
+5.Resolve
+used to prefetch the route data before activation the next route.
+usecase.
+sometimes in relatime before navigating some page or route we want to prefetch the api
+data.and once data is available then
+
+
+ng g guard name
+
+different between subject and Observables
+
+1.Observables
+-Observables are called cold Observable. unless and until someone subscribe to observable
+they will not get excuted.
+- Observables are unicast.
+2.Subject
+- Subject are hot Observables. they will not wait for subscriber.
+- Subject are multicast.
+i.e subject maintains the list of subscriber as soon as data received it will tranfer
+data to all subscriber at a time.
+
+
+
+
+
+
+
+

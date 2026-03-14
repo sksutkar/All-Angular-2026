@@ -1,0 +1,21 @@
+{
+  "Sus": [
+    {
+      "id": "dcec",
+      "fn": "aru",
+      "ln": "sutkar",
+      "mobile": "09890131206",
+      "email": "abc@gmail.com",
+      "gender": ""
+    },
+    {
+      "id": "555c",
+      "fn": "aru",
+      "ln": "sutkar",
+      "mobile": "09890131206",
+      "email": "abc@gmail.com",
+      "gender": "male"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

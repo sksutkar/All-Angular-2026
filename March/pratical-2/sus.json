@@ -1,0 +1,16 @@
+{
+  "Sus": [
+    {
+      "department": "mca",
+      "name": "aru sutkar",
+      "mobile": "0890131206",
+      "email": "abc@gmail.com",
+      "dob": "2025-11-05T18:30:00.000Z",
+      "gender": "male",
+      "rollno": "712",
+      "status": true,
+      "id": "bc0f"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

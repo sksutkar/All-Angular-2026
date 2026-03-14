@@ -1,0 +1,42 @@
+<div class="container mt-4">
+
+    <button class="btn btn-primary mb-2" routerLink="/sus1">
+        Add User
+    </button>
+
+    <table class="table table-bordered">
+
+        <thead>
+            <tr>
+                <th>Action</th>
+                <th>Sr.No</th>
+                <th>User Name</th>
+                <th>Gender</th>
+                <th>Phone</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr *ngFor="let item of userList; let i=index">
+
+                <td>
+                    <!-- <a [routerLink]="['/sus1',item.id]">Edit</a> -->
+                    <button type="submit" [routerLink]="['/sus1',item.id]" class="btn btn-primary">Edit</button>&nbsp;
+                    <!-- <a class="text-danger ms-2" (click)="deleteUser(item.id)">Delete</a> -->
+                    <button type="submit" (click)="deleteUser(item.id)" class="btn btn-danger">Delete</button>
+                </td>
+
+                <td>{{i+1}}</td>
+                <td>{{item.userName}}</td>
+                <td>{{item.gender}}</td>
+                <td>{{item.phoneNo}}</td>
+                <td>{{item.email}}</td>
+
+            </tr>
+
+        </tbody>
+    </table>
+
+</div>

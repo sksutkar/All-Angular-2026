@@ -1,0 +1,13 @@
+{
+  "login": [
+    {
+      "id": "8ec2",
+      "user": "swapnil",
+      "user_email": "swapnil@gmail.com",
+      "mobile": "9359071566",
+      "password": "swapnil@7123456"
+    }
+  ],
+  "Sus": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}

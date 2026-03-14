@@ -1,0 +1,31 @@
+<h1>crud-ex1 works!</h1>
+
+
+<div class="container">
+    <h3 class="mx-auto p-2 text-decoration-underline" style="width: 400px;">
+        Students  Details
+    </h3>
+
+    <table class="table table-striped border">
+        <thead>
+            <tr>
+                <th> Student Id</th>
+                <th>Student Name</th>
+                <th>Student Age</th>
+                <th>Student Email</th>
+                <th>Student Department</th>
+            </tr>
+        </thead>
+        <tbody>
+            <ng-container *ngFor="let Student of StudentList">
+  <tr>
+    <th>{{Student.stdId}}</th>
+     <th>{{Student.stdName}}</th>
+      <th>{{Student.stdAge}}</th>
+       <th>{{Student.stdEmail}}</th>
+        <th>{{Student.stdDept}}</th>
+  </tr>
+            </ng-container>
+        </tbody>
+
+        

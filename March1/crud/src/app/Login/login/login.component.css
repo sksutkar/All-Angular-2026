@@ -1,0 +1,60 @@
+/* Center the form on the page */
+form {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Form Title */
+h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input fields */
+input {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Input focus effect */
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    width: 45%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Login button */
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Sign up button */
+button[type="button"] {
+    background-color: #28a745;
+    color: white;
+}
+
+/* Button hover effect */
+button:hover {
+    opacity: 0.9;
+}

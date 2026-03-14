@@ -1,0 +1,27 @@
+<div class="container mt-4">
+    <button type="button" class="btn btn-primary m-1" routerLink="/crud-list1">Add
+        User</button>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th scope="col">Action</th>
+                <th scope="col">Sr. No</th>
+                <th scope="col">User Name</th>
+                <th scope="col">Gender</th>
+                <th scope="col">Phone No</th>
+                <th scope="col">Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let item of userList;let i=index">
+                <th><a class="ms-2" [routerLink]="['',item.id]">Edit</a>&nbsp;<a class="ms-2"
+                        (click)="deleteUser(i)">Delete</a></th>
+                <th scope="row">{{i+1}}</th>
+                <td>{{item.userName}}</td>
+                <td>{{item.gender}}</td>
+                <td>{{item.phoneNo}}</td>
+                <td>{{item.email}}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>

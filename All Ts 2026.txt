@@ -1,0 +1,9605 @@
+
+//1/1/2026
+
+
+// typescript =>
+// it is an open source programming langugae.
+// developed by => microsoft
+// typescript => typescript is superset of javascript
+// tyepscritpt = js + types+oop features.
+// 1)
+// javascript is dynamically typed language
+// typescript is strongly typed language
+// Javascript is not strictly types language
+// Typescript is strictly typed language
+
+
+// Variable:
+// Variable are used to store data or information.
+// using var,let,const we can declare variables in typescript.
+
+// 1.number => number is data type which is used to represent numeric data.
+// for ex.
+
+// var price:number = 3000;
+// console.log(price);
+
+// var discount:number = 100;
+
+// here
+// var => keyword used to declare varaibles in ts
+// price => it an variable Name or dataholder which holds the value
+// number => is data type. when you specify data type number then you can store only numeric
+// data in variable.
+// 3000 => value/data .
+// console.log() -> printing statement
+
+// 2.string
+
+// It is built data type.
+// used to represent or store alphabets or textual data.
+
+// For Ex.
+// var message:string = "Good Morning";
+// console.log("message " + message);
+
+// 3.boolean
+
+// It is built data type.
+// is used to represent or store boolean type of data either true or false.
+// for ex
+// var isLoggedIn : boolean = false ;
+// internal value of false is 0 ;
+// internal value of true is 1 ;
+
+
+// Array:
+// when you want store multiple data/values in single variable then we need to use an array
+// without arrays
+// var x:number = 10 ;
+// with arrays
+// var x:number[] = [10,20,30,40,50];
+
+
+// any type =>
+// ====================
+// it is a special data type in typescript.
+// it is used when you dont know the type of data then use any data type.
+// we can store any type values in that variable.
+
+
+// var product:any = "Mobile"; // initialization
+// product = 20000; // reinitialization
+// product = ["Mobile","Laptop","TV"]; //reinitialization
+// console.log(product);
+
+
+// string + number = string;
+// for ex. '10' + 10 = 1010 ;
+// number + number = number
+// 2+3 = 5
+// number+ string = string
+// 3+'2' = 32
+// string+string = string
+// "Hello" + "Everyone" = "Hello Everyone"
+
+// Object
+// ------
+// by using arrays we can store group of data/values in single variable but we cannot store
+// data in key-value pairs.
+// If we want to represent/store a group of key-value pairs data then we should go for objects.
+
+
+
+
+
+
+
+
+
+
+// Object Types
+
+// interface
+// Using Interface we can assign type to the objects
+// the object type consist of key:type pairs
+// where
+// key - name of key
+// type - type of key for ex any data type we can assign depend upon our requirement
+// using interface we can put restriction on object.
+// When you are Initializing object of type interface then it is mandatory to define property
+// which are in interface
+// also data type should be same.
+// Ts compiler will throw an error when we try to access property which is not defiend in
+// interface
+// TS compiler will throw an error when you assign new property or if you assign new data type
+// for property.
+
+
+
+
+
+
+
+
+// var a:string="swapnil";
+// console.log(a);
+
+
+
+
+// var message:string="swapnil";
+// console.log("message is a length" + message);
+
+
+
+
+// var message:string="swapnil";
+// console.log("message is a length"  +  message.length);
+
+
+
+
+// var n:number=7;
+// console.log(n);
+
+
+
+
+// let name1:string="swapnil";
+// console.log("Name is a uppercase = " + name1.toUpperCase());
+
+
+
+
+// let name2:string="SWAPNIL";
+// console.log("Name is a lowercase = " + name2.toLowerCase());
+
+
+
+
+// let age:number=12;
+// let price:number=700;
+
+
+
+
+// console.log("Total", age + price);//"Total",  712
+
+
+
+
+// let age:number=12;
+// let price:number=700;
+
+
+
+
+// console.log("Total = "+ age + price);// "Total = 12700"
+
+
+
+
+// let n:number[]=[1,2,3,4,5];
+// console.log(n);
+
+
+
+
+// let n1:number[]=[1,2,3,4,5];
+// console.log(n1.length);
+
+
+
+
+
+
+
+
+// let name1:string[]=["swapnil","vishal","shankar"];
+// console.log(name1);
+
+
+
+
+
+
+
+
+
+
+
+
+// let name2:string[]=["swapnil","vishal","shankar"];
+// console.log(name2.length);
+
+
+
+
+// var player:string[]=["swapnil","vishal","shankar"];
+// console.log(player);
+// console.log(player[2]);
+// console.log(player[1]);
+// console.log(player[0]);
+// console.log(player[4]);//undefined
+
+
+
+
+// var num:number[]=[1,2,3,4,5];
+// console.log(num);
+// console.log(num[3]);
+// console.log(num[1]);
+// console.log(num[0]);
+// console.log(num[2]);
+// console.log(num[5]);//undefined
+
+
+
+
+
+
+
+
+// let login:boolean=true;
+// console.log(login);
+
+
+
+
+// let login1:boolean=false;
+// console.log(login1);
+
+
+
+
+// var product:any="mobile";
+// product=20000;
+// product=["mobile","t.v","laptop"];
+// console.log(product);// ["mobile", "t.v", "laptop"]
+
+
+
+
+// var product: any = {
+// productName: "Mobile",
+// productPrice: 20000,
+// productItem: 2
+// }
+
+
+
+
+// console.log(product);
+// console.log(product.productName);
+// console.log(product.productPrice);
+// console.log(product.productItem);
+
+
+
+
+
+
+//     // number
+// let num = 2;
+
+
+// // string
+// let stringText = "technyks";
+
+
+// // boolean
+// let isStudent = true;
+
+
+// // null
+// let text = null;
+
+
+// // undefined
+// let a;
+
+
+// // object
+// let person = {
+//     name: 'Nikhil', // key: value
+//     age: 30,
+//     status: true
+// };
+
+
+// let isStatus = true;
+// let person1 = {
+//     name: 'Nikhil1', // key: value
+//     age: 30,
+//     isStatus: isStatus
+// };
+
+
+
+
+// let person2 = {
+//     name: 'Nikhil2', // key: value
+//     age: 30,
+//     isStatus
+// };
+
+
+// person2.isStatus = false;
+// person2.name = 'nyk';
+
+
+// person2 = {
+//     name: 'nyk',
+//     age: 25,
+//     isStatus: false,
+// };
+
+
+
+
+// arrays
+
+
+// let arr = [10, 20];
+
+
+// let friend1 = 'RAM';
+// let friend2 = 'SHYAM';
+// let friend3 = 'KRISHNA';
+// let friend4 = 'BALRAM';
+// let friend5 = 'RADHA';
+
+
+// let friends = ["RAM", 'SHYAM', 'KRISHNA', 'BALRAM', "RADHA"];
+// console.log(friends.length);
+// friends[friends.length - 1];
+
+
+// friends.pop();
+// friends.push("RADHA NEW");
+// friends.push("RADHA 2");
+// friends[3] = 'BALRAM1';
+
+
+// let nums = [1, 2, 5, 10];
+// let boolean = [true, false, true];
+// let persons = [
+//     { name: 'a', age: 20 },
+//     { name: 'b', age: 19 },
+// ];
+
+
+// let mixed = [42, 'hello', true, { name: 'x' }];
+
+
+
+
+// comments, semicolon & best practices
+
+
+// single line comment
+
+
+/*
+    This is a
+    multi-line
+    comment
+*/
+
+
+
+
+
+
+
+
+// var obj:any={
+// first:"swapnil",
+// last:"sutkar",
+// age:21,
+// }
+
+
+
+
+// console.log(obj);
+// console.log("First Name " + obj.first + "Last Name " + obj.last + "Age = " + obj.age);
+
+
+
+
+// console.log(obj.first);
+// console.log(obj.last);
+// console.log(obj.age);
+// console.log(obj.first.length);
+// console.log(obj.last.length);
+
+
+
+
+// var personObj: any = {
+//     first: "swapnil",
+//     last: "sutkar",
+//     age: 21,
+//     gender: "male",
+//     mobNo: 9359071566,
+//     address: {
+//         villege: "saundane",
+//         city: 'mohol',
+//         state: 'maharatrasha',
+//     }
+// }
+
+
+
+
+
+
+
+
+// console.log(personObj);
+// console.log(personObj.first);
+// console.log(personObj.last);
+// console.log(personObj.age);
+// console.log(personObj.mobNo);
+// console.log(personObj.gender);
+// console.log(personObj.address.villege);
+// console.log(personObj.address.city);
+// console.log(personObj.address.state);
+// console.log(personObj.address);
+
+
+
+
+
+
+
+
+// var personObj: any = {
+//     first: "swapnil",
+//     last: "sutkar",
+//     age: 21,
+//     gender: "male",
+//     mobNo: 9359071566,
+//     address: {
+//         villege: "saundane",
+//         city: 'mohol',
+//         state: 'maharatrasha',
+//     },
+//     skills: [] = ["angular", 'css', 'html', 'js', 'ts']
+// }
+// console.log(personObj);
+// console.log(personObj.first);
+// console.log(personObj.last);
+// console.log(personObj.age);
+// console.log(personObj.mobNo);
+// console.log(personObj.gender);
+// console.log(personObj.address.villege);
+// console.log(personObj.address.city);
+// console.log(personObj.address.state);
+// console.log(personObj.address);
+// console.log(personObj.skills[0]);
+
+
+
+
+// console.log(personObj.skills[4]);
+// console.log(personObj.skills[2]);
+// console.log(personObj.skills[3]);
+// console.log(personObj.skills[1]);
+// console.log(personObj.skills);
+// console.log("All Information");
+// console.log("My First Is" + personObj.first);
+// console.log("My Last Is"+personObj.last);
+// console.log("My Age Is"+personObj.age);
+// console.log("My Mobile Number "+personObj.mobNo);
+// console.log("My Gender "+personObj.gender);
+// console.log("My Address Is"+personObj.address);
+// console.log("My Villege Name"+personObj.address.villege);
+// console.log("My City Name Is"+personObj.address.city);
+// console.log("My State Name Is"+personObj.address.state);
+// console.log("My Skills Is"+personObj.skills);
+// console.log("My Total Skills Is"+personObj.skills);
+
+
+
+
+// var student: any = [
+//     {
+//         first: "swapnil",
+//         last: "sutkar",
+//         age: 21
+//     },
+//     {
+//         first: "shankar",
+//         last: "shankar",
+//         age: 22
+//     },
+//     {
+//         first: "vishal",
+//         last: "sutkar",
+//         age: 23
+//     },
+// ]
+// console.log(student);
+// console.log(student[1]);
+// console.log(student[2]);
+// console.log(student[0]);
+// console.log(student.length);
+
+
+
+
+// var a;
+// console.log(a);//undefined
+
+
+
+
+// let b:string=" ";
+// console.log(b);// " "
+
+
+
+
+// var n=null;
+// console.log(n);//null
+
+
+
+
+// let message:string | null;
+// message="swapnil";
+// console.log(message);// "swapnil"
+
+
+
+
+
+
+
+
+// var message:string | null=null;
+// console.log(message);// null
+
+
+
+
+// var abc:string | null;
+// console.log(abc);//error  //undefined
+
+
+
+
+// let num:number | null
+// num=1,2,3,4,5
+// console.log(num);//1
+
+
+
+
+// var num:number | null=null;
+// console.log(num);//null
+
+
+
+
+// var num:number | null;
+// console.log(num);//error  //undefined
+
+
+
+
+// let num:number[] | null
+// num=[1,2,3,4,5];
+// console.log(num);//[1, 2, 3, 4, 5]
+
+
+
+
+// var message:string[]|null=null;
+// message=['swapnil','shankar','vishal'];
+// console.log(message);//['swapnil','shankar','vishal'];
+
+
+
+
+// var message:number[]|null=null;
+// message=[10,20,30,40,50];
+// console.log(message);//[10,20,30,40,50];
+
+
+
+
+
+
+
+
+// let message:string | undefined;
+// message="swapnil";
+// console.log(message);// "swapnil"
+
+
+
+
+
+
+
+
+// var message:string | undefined=undefined;
+// console.log(message);// undefined
+
+
+
+
+// var abc:string | undefined;
+// console.log(abc); //undefined
+
+
+
+
+// var message2: string[] | undefined
+// message2 = ['swapnil', 'shankar', 'vishal'];
+// console.log(message2);
+
+
+
+
+// let message3: string[] | undefined=undefined
+// message3 = ['swapnil', 'shankar', 'vishal'];
+// console.log(message3);
+
+
+
+
+
+
+
+
+// var message4: number[] | undefined= undefined
+// message4 = [10, 20, 30, 40, 50];
+// console.log(message4);
+
+
+
+
+
+
+
+
+// var message4: number[] | undefined;
+// message4 = [10, 20, 30, 40, 50];
+// console.log(message4);
+
+
+
+
+// var message5: number[] | undefined
+// console.log(message5);//undefined
+
+
+
+
+// var message6: string[] | undefined
+// console.log(message6);//undefined
+
+
+
+
+
+
+// // Arithmetic operators: +, -, *, /, %
+
+
+// // Addition (+)
+// let op1 = 5 + 2; // 7
+
+
+// // Subtraction (-)
+// let op2 = 5 - 2; // 3
+
+
+// // Multiplication (*)
+// let op3 = 5 * 2; // 10
+
+
+// // Division (/)
+// let op4 = 4 / 2; // 2
+
+
+// // Modulus (Remainder %)
+// let op5 = 5 % 2; // 1
+
+
+// console.log('Arithmetic operators: ', op1, op2, op3, op4, op5);
+
+
+
+
+// // Comparison operators
+
+
+// // == (equal to means value only)
+// let isEqual = 5 == '5'; // true (loose comparison)
+
+
+// // === (strict equal to means value + type)
+// let isStrictEqual = 5 === '5'; // false (strict comparison)
+
+
+// // not equal to (!=) - value only
+// let isNotEqual = 5 != '5'; // false (loose comparison)
+
+
+// // !== (strict not equal to means value + type)
+// // let a = 5;
+// let isStrictNotEqual = 5 !== '5'; // true (strict comparison)
+// console.log('Comparison operators: ', isEqual, isStrictEqual, isNotEqual, isStrictNotEqual);
+
+
+// // Logical operators
+
+
+// // && (AND)
+// let lop1 = true && false; // false - 1 * 0 = 0, 1 * 1 = 1 otherwise always 0
+
+
+// // || (OR)
+// let lop2 = true || false; // true - 1 + 0 = 1, 0 + 0 = 0 otherwise always 1
+
+
+// // ! (NOT) inverts the value - true becomes false, & vice versa
+// let lop3 = !true; // false
+
+
+// console.log('Logical operators: ', lop1, lop2, lop3);
+
+
+
+
+// /*
+// Define a variable to check if a person's age is between 18 - 64 or not
+// */
+// // combining multiple conditions
+// let age = 35;
+// let isAdult = (age >= 18) && (age < 65); // true age is between 18 & 64
+
+
+/*
+---------------- Increment (++) and Decrement (--) Operators --------------------
+
+
+Increment Operator (++)
+    The ++ operator increases the value of a variable by 1. x++ = x + 1, ++x = x + 1
+
+
+    Syntax:
+        Pre-increment: ++variable
+        Post-increment: variable++
+
+
+        Pre-increment: Increments the value of the variable before it is used in the expression.
+        Post-increment: Increments the value of the variable after it is used in the expression.
+ */
+
+
+// let x = 5;
+
+
+// // pre-increment
+// console.log(++x); // 6 (x is incremented before being logged)
+// console.log(x); // 6
+
+
+// // post-increment
+// x = 5; // reset x
+// console.log(x++); // 5 (x is logged first, then incremented)
+// console.log(x); // 6 (x is now incremented)
+
+
+
+
+/*
+Decrement Operator (--)
+    The -- operator decreases the value of a variable by 1. x-- = x - 1, --x = x - 1
+
+
+    Syntax:
+        Pre-decrement: --variable
+        Post-decrement: variable--
+       
+        Pre-decrement: Decrements the value of the variable before it is used in the expression.
+        Post-decrement: Decrements the value of the variable after it is used in the expression.
+*/
+
+
+// let y = 5;
+
+
+// // pre-decrement
+// console.log(--y); // 4
+// console.log(y); // 4
+
+
+// // post-decrement
+// y = 5;
+// console.log(y--); // 5
+// console.log(y); // 4
+
+
+// examples
+
+
+// increment
+// let a = 3;
+// let b = ++a + 2; // pre-increment - a becomes 4, b = 4 + 2
+// console.log(a); // 4
+// console.log(b); // 6
+
+
+// a = 3;
+// let c = a++ + 2; // post-increment - c = 3 + 2, then a becomes 4
+// console.log(a); // 4
+// console.log(c); // 5
+
+
+// // decrement
+// let p = 3;
+// let q = --p + 2; // pre-decrement - p becomes 2, q = 2 + 2
+// console.log(p); // 2
+// console.log(q); // 4
+
+
+// p = 3;
+// let r = p-- + 2; // post-decrement - r = 3 + 2, then p becomes 2
+// console.log(p); // 2
+// console.log(r); // 5
+
+
+
+
+/*
+Edge cases
+
+
+Increment/Decrement on Non-Numeric Values
+JavaScript automatically converts non-numeric values to numbers when using ++ or --.
+
+
+
+
+ */
+// let str = "5";
+// str++;
+// console.log(str); // 6 (string "5" is converted to number 5)
+
+
+// let bool = true;
+// bool++;
+// console.log(bool); // 2 (true is converted to 1, then incremented)
+
+
+// let notNumber = "hello";
+// notNumber++;
+// console.log(notNumber); // NaN ("hello" cannot be converted to a number)
+
+
+// // Increment/Decrement with undefined or null:
+// let val;
+// val++;
+// console.log(val); // NaN (undefined becomes NaN)
+
+
+// val = null;
+// val++;
+// console.log(val); // 1 (null is treated as 0)
+
+
+// // Combining with Other Operators
+// let x1 = 5;
+// // x1 += 5 // x1 = x1 + 5
+// x1 += ++x1; // 6, then x1 + 6 = 11
+// console.log(x1); // 11
+
+
+// x1 = 5;
+// x1 += x1++; // x1 + 5 = 10
+// console.log(x1); // 10
+
+
+
+
+// // Real world apps
+
+
+// // managing counters
+// let cartItems = 0;
+
+
+// // add items to cart
+// cartItems++;
+// console.log(cartItems); // 1
+
+
+// // remove items from cart
+// cartItems--;
+// console.log(cartItems); // 0
+
+
+// // array indexing
+// let fruits = ['Apple', 'Banana', 'Cherry'];
+// let index = 0;
+
+
+// // access the first fruit, & then move to the next
+// console.log(fruits[index++]); // 'Apple
+// console.log(fruits[index]); // 'Banana
+
+
+/*
+Best Practices
+Use pre-increment or pre-decrement when you want to update the value before using it in an expression.
+Use post-increment or post-decrement when you need to use the original value in an expression before updating it.
+Avoid combining increment/decrement operators with other complex expressions to improve code readability.
+*/
+
+
+/*
+   Problem 1:
+   Write a program to print your name, age,
+   and favorite color using variables
+   */
+
+
+// let name1 = 'Code with Technyks';
+// let age = 20;
+// let favoriteColor = 'blue';
+
+
+// console.log(
+//     'Name: ' + name1 +
+//     ', Age: ' + age +
+//     ', Favorite Color: ' + favoriteColor
+// );
+
+
+// console.log(`
+//     Name: ${name1},
+//     Age: ${age},
+//     Favorite Color: ${favoriteColor}
+// `);
+
+
+
+
+
+
+// var a:number=10;
+// var b:number=5;
+// console.log(a + b);
+// console.log(a - b);
+// console.log(a * b);
+// console.log(a % b);
+// console.log(a / b);
+
+
+
+
+// let a:number=7;
+// let result= a + 10
+// console.log(a);//7
+
+
+
+
+// let a:number=7;
+// let result= a + 10
+// console.log(result);//17
+
+
+
+
+
+
+
+
+// let a:number=700;
+// let b:number=12;
+// console.log(a + b);//712
+
+
+
+
+
+
+
+
+// let a:number=700;
+// let b:number=12;
+// let result:number=a + b;
+// console.log(result);//712
+
+
+
+
+// var a: number = 700;
+// var b: number = 12;
+// console.log("Arithmetic operators Ex")
+// var result1: number = a + b;
+// var result2: number = a - b;
+// var result3: number = a * b;
+// var result4: number = a % b;
+// var result5: number = a / b;
+// // console.log(result1);
+// // console.log(result2);
+// // console.log(result3);
+// // console.log(result4);
+// // console.log(result5);
+
+
+
+
+// let a:number=10;
+// a++;
+// console.log(a);//11
+
+
+
+
+// let a:number=10;
+// a++;
+// console.log(a);//11
+// console.log(a);//11
+
+
+
+
+// let a:number=10;
+// ++a;
+// console.log(a);//11
+// console.log(a);//11
+
+
+
+
+
+
+
+
+// let a: number = 10;
+// a--;
+// console.log(a);//9
+
+
+
+
+//  let a:number=10;
+// --a;
+// console.log(a);//9
+
+
+
+
+// let b:number=10;
+// console.log(b++);//10
+// console.log(b);//11
+
+
+
+
+
+
+
+
+
+
+
+
+// var b:number=10;
+// console.log(++b);//11
+// console.log(b);//11
+
+
+
+
+
+
+
+
+// var c:number=10;
+// console.log(c--);//10
+// console.log(c);//9
+
+
+
+
+// var b:number=5;
+// console.log(--b);//4
+// console.log(b);//4
+
+
+
+
+// var num1:number=15;
+// console.log(--num1);//14
+// console.log(num1);//14
+
+
+
+
+// var num2:number=15;
+// console.log(num2--);//15
+// console.log(num2);//14
+
+
+
+
+
+
+
+
+
+
+
+
+// var c:number=10;
+// console.log(c);//10
+// console.log(c--);//10
+
+
+
+
+// var b:number=5;
+// console.log(b);//5
+// console.log(--b);//4
+
+
+
+
+
+
+
+
+// let b:number=10;
+// console.log(b);//10
+// console.log(b++);//10
+
+
+
+
+// var b:number=10;
+// console.log(b);//10
+// console.log(++b);//11
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// var num: number = 100;
+// var num1: number = 98;
+// num++;//101
+// num1--;//97
+// console.log(num);
+// console.log(num1);
+
+
+
+
+
+
+
+
+
+
+
+
+// var num: number = 100;
+// var num1: number = 98;
+// ++num;//101
+// --num1;//97
+// console.log(num);
+// console.log(num1);
+
+
+
+
+// var num:number=100;
+// var num1:number=98;
+// // num++;//101
+// // num1--;//97
+// ++num;//102
+// --num1;//96
+// console.log(num);
+// console.log(num1);
+
+
+
+
+// var a:number=10;
+// a++;//11
+// a--;//10
+// ++a;//11
+// console.log(a);
+
+
+
+
+// var num:number=10;
+// console.log(num++);//10
+// console.log(num--);//11
+// console.log(num);//10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//comparison operators
+// < , <= , > , >= , ==, === , != , !==,
+
+
+
+
+// var a: number = 100;
+// var b: number = 50;
+
+
+
+
+// console.log('comparison operators Ex')
+
+
+
+
+// console.log(a > b);
+// console.log(a < b);
+// console.log(a >= b);
+// console.log(a <= b);
+// console.log(a == b);
+// console.log(a != b);
+// console.log(a === b);
+// console.log(a !== b);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// console.log("Arithmetic operators Ex")
+
+
+
+
+// console.log(a + b);
+// console.log(a - b);
+// console.log(a * b);
+// console.log(a % b);
+// console.log(a / b);
+
+
+
+
+
+
+
+
+// Logical Operators
+//&& , || , !
+
+
+
+
+
+
+
+
+
+
+/* Condition statements
+Conditional statements are used to perform different actions based on different conditions.
+They help control the flow of your code based on conditions that evaluate to true or false.
+*/
+
+
+/* if statement
+syntax: if(condition) {
+// code to execute if condition is true
+}
+*/
+
+
+// let age = 65;
+
+
+// if (age >= 18) {
+//     console.log("You are eligible to vote");
+//     console.log(age);
+// }
+
+
+// // if(age >= 18) console.log('You are eligible to vote');
+
+
+// // if...else statement
+// if (age >= 18) {
+//     console.log("You are eligible to vote");
+
+
+//     // if(age > 64) {
+//     //     return; // return statement
+//     // }
+
+
+//     console.log(age);
+// } else {
+//     console.log("You are not eligible to vote");
+// }
+
+
+// // if...else if...else statement
+// let score = 85;
+// if (score >= 90) {
+//     console.log("Grade A");
+// } else if (score >= 75) {
+//     console.log("Grade B");
+// } else if (score >= 30) {
+//     console.log("Grade C");
+// } else {
+//     console.log("fail");
+// }
+
+
+// // Ternary operator (conditional operator)
+// // a shorthand for if...else
+
+
+// // syntax: condition ? expression1 : expression2;
+// let age1 = 10;
+// let message = age1 >= 18 ? "You can vote" : "You cannot vote";
+// console.log("message: ", message);
+
+
+// // switch statement
+// // used for testing a variable against multiple values (cases).
+
+
+// /* syntax: switch(expression) {
+// case val1: // code to execute; break;
+// case val2: // code to execute; break;
+// default: // code to execute;
+// }
+// */
+
+
+// let day = 3;
+// switch (day) {
+//     case 1:
+//         console.log("Monday");
+//         console.log("it is");
+//         break;
+//     case 2:
+//         console.log("Tuesday");
+//         console.log("it is");
+//         break;
+
+
+//     case 3:
+//         console.log("Wednesday");
+//         console.log("it is");
+//         break;
+
+
+//     default:
+//         console.log("invalid day");
+// }
+
+
+// score = -1;
+// switch (true) {
+//     case score >= 90 && score <= 100:
+//         console.log("Grade: A");
+//         break;
+//     case score >= 75 && score < 90:
+//         console.log("Grade: B");
+//         break;
+//     case score >= 0 && score < 75:
+//         console.log("Grade: C");
+//         break;
+//     default:
+//         console.log("Invalid Score");
+// }
+
+
+// age = 19;
+// // nested if else
+// let hasId = true;
+// if (age >= 18 && age <= 64) {
+//     console.log("You are eligible to vote");
+
+
+//     if (hasId) {
+//         console.log("You can enter the voting booth");
+//     } else {
+//         console.log("ID required");
+//     }
+
+
+//     console.log(age);
+// } else {
+//     console.log("You are not eligible to vote");
+// }
+
+
+
+
+
+
+// 1.if statement
+
+
+
+
+// let age: number = 18;
+
+
+
+
+// if (age >= 18) {
+//     console.log("you are eligible for voting");
+// }
+
+
+
+
+// let age: number = 17;
+
+
+
+
+// if (age >= 18) {
+//     console.log("you are eligible for voting");
+// }else{
+//      console.log("you are eligible  not for voting");
+// }
+
+
+
+
+// let x:number=-20;
+
+
+
+
+// if(x > 0){
+//     console.log("positive number = " + x);
+// }else{
+//     console.log("negative number = " + x);
+// }
+
+
+
+
+// let x:number=-20;
+
+
+
+
+// if(x > 0){
+//     console.log(x +  " is a positive number ");
+// }else{
+//     console.log(x +  " is a negative number ");
+// }
+
+
+
+
+
+
+
+
+// var n:number=9;
+// if(n % 2==0){
+//      console.log(n +  " is a even number ");
+// }else{
+//      console.log(n +  " is a odd number ");
+// }
+
+
+
+
+// 3.if- else if-else statement
+
+
+
+
+// var n1: number = 10;
+// var n2: number = 20;
+// var n3: number = 30;
+
+
+
+
+// var n1: number = 10;
+// var n2: number = 20;
+// var n3: number = 30;
+
+
+
+
+// if (n1 > n2 && n1 > n3) {
+//     console.log("Maximum No among three number is " + n1);
+// }else if(n2>n1 && n3>n2){
+//      console.log("Maximum No among three number is " + n2);
+// }else{
+//      console.log("Maximum No among three number is " + n3);
+// }
+
+
+
+
+
+
+
+
+// for(var i=1;i<=5;i++){
+//     console.log("swapnil");
+// }
+
+
+
+
+
+
+
+
+// let x:number=1;
+
+
+
+
+// for(x=1;x<=2;x++){
+//     console.log("TATA...")
+// }
+
+
+
+
+
+
+
+
+// let x:number=1;
+
+
+
+
+// for(x=1;x<=10;x++){
+//     console.log(x);
+// }
+
+
+
+
+
+
+
+
+// for(let x=1;x<=5;x++){
+//     console.log(x);
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+// var num:number=1;
+
+
+
+
+// while(num<=5){
+//     console.log("swapnil");
+//     num ++;
+// }
+
+
+
+
+
+
+
+
+// var num:number=1;
+
+
+
+
+// while(num<=5){
+//     console.log(num);
+//     num ++;
+// }
+
+
+
+
+// var str:string="swapnil";
+// console.log(str.toUpperCase());//SWAPNIL
+
+
+
+
+// var str:string="SWAPNIL";
+// console.log(str.toLowerCase());//swapnil
+
+
+
+
+// var message:string | null=null;
+// console.log(message);//null
+
+
+
+
+// var message:string | null;
+// console.log(message);//undefined and error
+
+
+
+
+
+
+
+
+// var str:string="swapnil";
+// console.log(str.toUpperCase());//SWAPNIL
+
+
+
+
+// var str:string="SWAPNIL";
+// console.log(str.toLowerCase());//swapnil
+
+
+
+
+// var name1: string[] = ["swapnil", "shankar", "vishal"];
+// var uppercase=name1.map(name1=>name1.toUpperCase());
+// console.log(uppercase);
+
+
+
+
+// var str: string[] = ["swapnil", "shankar", "vishal"];
+// var str2=str.map(str=>str.toUpperCase());
+// console.log(str2);//["SWAPNIL", "SHANKAR", "VISHAL"]
+
+
+
+
+// let str:string[]=["SWAPNIL", "SHANKAR", "VISHAL"];
+// let str2=str.map(str=>str.toLowerCase());
+// console.log(str2);//["swapnil", "shankar", "vishal"]
+
+
+
+
+
+
+
+
+// var str:string[]=["swapnil", "shankar", "vishal"] ;
+// var str2=str.map(str=>str.toUpperCase());
+// console.log(str2);//["SWAPNIL", "SHANKAR", "VISHAL"]
+
+	
+
+
+// var name1: string[] = ["swapnil", "shankar", "vishal"];
+// var uppercase=name1.map(name1=>name1.toUpperCase());
+// console.log(uppercase);
+
+
+
+
+// var name2:string[]= ["SWAPNIL", "SHANKAR", "VISHAL"]
+// var lowercase=name2.map(name2=>name2.toLowerCase());
+// console.log(lowercase);
+
+
+
+
+
+
+
+
+
+
+
+
+// var student: any[] = [
+//     {
+//         first: "swapnil",
+//         last: "sutkar",
+//         age: 21
+//     },
+//     {
+//         first: "shankar",
+//         last: "shinde",
+//         age: 22
+//     },
+//     {
+//         first: "vishal",
+//         last: "sutkar",
+//         age: 23
+//     }
+// ]
+
+
+
+
+// console.log(student);
+
+
+
+
+// student.forEach(s => {
+// console.log(`${s.first.toUpperCase()} ${s.last.toUpperCase()} `)
+// })
+
+
+
+
+
+
+
+
+// student.forEach(s=>{
+//     console.log(`${s.first.toUpperCase()} ${s.last.toUpperCase()} `);
+// })
+
+
+
+
+// [LOG]: "SWAPNIL SUTKAR "
+// [LOG]: "SHANKAR SHINDE "
+// [LOG]: "VISHAL SUTKAR "
+
+
+
+
+
+
+
+
+// var student: any[] = [
+//     {
+//         first: "SWAPNIL",
+//         last: "SUTKAR",
+//         age: 21
+//     },
+//     {
+//         first: "SHANKAR",
+//         last: "SHINDE",
+//         age: 22
+//     },
+//     {
+//         first: "VISHAL",
+//         last: "SUTKAR",
+//         age: 23
+//     },
+// ];
+
+
+
+
+// student.forEach(s => {
+//     console.log(`${s.first.toLowerCase()} ${s.last.toLowerCase()}`);
+
+
+
+
+// })
+// [LOG]: "swapnil sutkar"
+// [LOG]: "shankar shinde"
+// [LOG]: "vishal sutkar"
+
+
+
+
+// var s:string[]=["swapnil"];
+// var uc=s.map(s=>s.toUpperCase());
+// console.log(uc);//["SWAPNIL"]
+
+
+
+
+
+
+
+
+
+
+
+
+// var s:string[]=["SWAPNIL"];
+// var lc=s.map(s=>s.toLowerCase());
+// console.log(lc);//["swapnil"]
+
+
+
+
+// let age = 19;
+// let Isid: boolean = true;
+// console.log(age >= 18 && Isid);//true
+
+
+
+
+
+
+
+
+// let age = 19;
+// let Isid: boolean = false;
+// console.log(age >= 18 && Isid);//false
+
+
+
+
+// let age = 19;
+// let Isid: boolean = true;
+// console.log(age >= 18 && Isid);//true
+
+
+
+
+// let age = 19;
+// let hasid: boolean = true;
+// console.log(age >= 18 && hasid);//true
+// console.log(age >= 18 || hasid);//true
+// console.log(!(age >= 18));//false
+
+
+
+
+// let age = 17;
+// let hasid: boolean = true;
+// console.log(age >= 18 && hasid);//false
+// console.log(age >= 18 || hasid);//true
+// console.log(!(age >= 18));//true
+
+
+
+
+// let age =19;
+// let isactive:boolean=true;
+
+
+
+
+// if(age>=18 && isactive){
+//     console.log("you are eligible for voting");
+// }else{
+//     console.log("you are eligible not for voting");
+// }
+
+
+
+
+
+
+// let age =17;
+// let isactive:boolean=true;
+
+
+
+
+// if(age>=18 && isactive){
+//     console.log("you are eligible for voting");
+// }else{
+//     console.log("you are eligible not for voting");
+// }
+
+
+
+
+// let isWeeked:boolean=true;
+// let ishoilday:boolean=false;
+
+
+
+
+// if(isWeeked || ishoilday){
+//     console.log("You can relax today!");
+// }else{
+//     console.log("Go to Back To work.");
+// }//"You can relax today!"
+
+
+
+
+// let isWeeked:boolean=true;
+// let ishoilday:boolean=false;
+
+
+
+
+// if(isWeeked && ishoilday){
+//     console.log("You can relax today!");
+// }else{
+//     console.log("Go to Back To work.");
+// }// "Go to Back To work."
+
+
+
+
+// let isWeeked:boolean=false;
+// let ishoilday:boolean=false;
+
+
+
+
+// if(isWeeked || ishoilday){
+//     console.log("You can relax today!");
+// }else{
+//     console.log("Go to Back To work.");
+// }// "Go to Back To work."
+
+
+
+
+// let username:string="swapnil";
+// let password:string="7123";
+
+
+
+
+// if(username === "swapnil" && password === "7123"){
+//     console.log("Login successful ");
+// }else{
+//    console.log("Login failed");
+// }
+//"Login successful "
+
+
+
+
+// let username:string="swapnil";
+// let password:string="712345";
+
+
+
+
+// if(username === "swapnil" && password === "7123"){
+//     console.log("Login successful ");
+// }else{
+//    console.log("Login failed");
+//}//"Login failed"
+
+
+
+
+
+
+
+
+// let username: string = "admin";
+// let password: string = ' ';
+// if (username === "admin" || password === " ") {
+// console.log("Login successful")
+// } else {
+// console.log("Login failed");
+// }//"Login successful"
+
+
+
+
+//&& rule
+
+
+
+
+// let user:string="swap";
+// let pass:number=7123;
+
+
+
+
+// if(user === " swap" && pass === 7123){
+//     console.log("Login successful...");
+// }else{
+//     console.log("Login failed...");
+// }// "Login failed..."
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let user:string="swap";
+// let pass:number=7123;
+
+
+
+
+// if(!(user === " swap" || pass === 7123)){
+//     console.log("Login successful...");
+// }else{
+//     console.log("Login failed...");
+// }// "Login failed..."
+
+
+
+
+// let user:string="swap";
+// let pass:number=7123;
+
+
+
+
+// if(!(user === " swap" && pass === 7123)){
+//     console.log("Login successful...");
+// }else{
+//     console.log("Login failed...");
+// }
+//"Login successful..."
+
+
+
+
+// let marks:number=45;
+
+
+
+
+// if(marks >= 40){
+//     console.log("you passed the exam");
+// }else{
+//     console.log("you failed the exam");
+// }//"you passed the exam"
+
+
+
+
+// let marks:number=5;
+
+
+
+
+// if(marks >= 40){
+//     console.log("you passed the exam");
+// }else{
+//     console.log("you failed the exam");
+// }//"you failed the exam"
+
+
+
+
+
+
+// let semMarks=45;
+
+
+
+
+// if(semMarks >= 40){
+//     console.log("Total Marks =  "  + semMarks +  " you passed the exam");
+// }else{
+//     console.log("Total Marks =  "  + semMarks +  " you failed the exam");
+// }
+//"Total Marks =  45 you passed the exam"
+
+
+
+
+
+
+
+
+
+
+
+
+// let semMarks=35;
+
+
+
+
+// if(semMarks >= 40){
+//     console.log("Total Marks =  "  + semMarks +  " you passed the exam");
+// }else{
+//     console.log("Total Marks =  "  + semMarks +  " you failed the exam");
+// }
+//"Total Marks =  35 you failed the exam"
+
+
+
+
+
+
+
+
+
+
+
+
+// if (age >= 18) {
+//     console.log("you are eligible for voting");
+// }else{
+//      console.log("you are eligible  not for voting");
+// }
+
+
+
+
+
+
+
+
+// var x: number = 12;
+// if (x % 2 == 0) {
+// console.log(x + " is a Even number");
+// } else {
+// console.log(x + " is a Odd number");
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// var x: number = 12;
+
+
+
+
+// if (x > 0) {
+//     console.log(x + " is a positive number");
+// } else {
+//     console.log(x + " is a negative number");
+// }
+
+
+
+
+// let score:number=25;
+
+
+
+
+// if(score >= 20){
+//     console.log("Grade A");
+// }else if (score >= 15){
+//     console.log("Grade B");
+// }else{
+//     console.log("Grade C");
+// }//"Grade A"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//2/1/2026
+
+
+
+
+
+
+
+
+// let age: number = 19;
+
+
+
+
+// if (age >= 18) {
+//     console.log("you are eligible for voting");
+// } else {
+//     console.log("you are eligible  not for voting");
+// }
+
+
+
+
+
+
+
+
+// let a:number=2;
+
+
+
+
+// if(a % 2 == 0){
+//     console.log(a + " is a Even number");
+// }else{
+//     console.log(a + " is a Odd number");
+// }
+
+
+
+
+
+
+
+
+// let x:number=5;
+
+
+
+
+// if(x > 0){
+//     console.log(x + " is a positive number");
+// }else{
+//     console.log(x + " is a negative number");
+// }
+
+
+
+
+
+
+
+
+// 3.if- else if-else statement
+
+
+
+
+
+
+
+
+// var n1: number = 10;
+// var n2: number = 20;
+// var n3: number = 30;
+
+
+
+
+
+
+
+
+// var n1: number = 10;
+// var n2: number = 20;
+// var n3: number = 30;
+
+
+
+
+
+
+
+
+// if (n1 > n2 && n1 > n3) {
+//     console.log("Maximum No among three number is " + n1);
+// }else if(n2>n1 && n3>n2){
+//      console.log("Maximum No among three number is " + n2);
+// }else{
+//      console.log("Maximum No among three number is " + n3);
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+// let score: number = 6;
+
+
+
+
+// if (score >= 15) {
+//  console.log("Grade A");
+// }else if(score >= 10){
+//      console.log("Grade B");
+// }else{
+//      console.log("Fail");
+// }
+
+
+
+
+
+
+
+
+// let username:string="swapnil";
+// let password:string="7123";
+
+
+
+
+
+
+
+
+// if(username === "swapnil" && password === "7123"){
+//     console.log("Login successful ");
+// }else{
+//    console.log("Login failed");
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+// let age =17;
+// let isactive:boolean=true;
+
+
+
+
+
+
+
+
+// if(age>=18 && isactive){
+//     console.log("you are eligible for voting");
+// }else{
+//     console.log("you are eligible not for voting");
+// }
+
+
+
+
+
+
+
+
+// let isWeeked:boolean=true;
+// let ishoilday:boolean=false;
+
+
+
+
+
+
+
+
+// if(isWeeked || ishoilday){
+//     console.log("You can relax today!");
+// }else{
+//     console.log("Go to Back To work.");
+// }//"You can relax today!"
+
+
+
+
+// let age = 19;
+// let hasid: boolean = true;
+// console.log(age >= 18 && hasid);//true
+// console.log(age >= 18 || hasid);//true
+// console.log(!(age >= 18));//false
+
+
+
+
+// for(var i=1;i<=5;i++){
+//     console.log("swapnil");
+// }
+
+
+
+
+// let x:number=1;
+
+
+
+
+
+
+
+
+// for(x=1;x<=2;x++){
+//     console.log("TATA...")
+// }
+
+
+
+
+// let x:number=1;
+
+
+
+
+
+
+
+
+// for(x=1;x<=10;x++){
+//     console.log(x);
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// for(let x=1;x<=5;x++){
+//     console.log(x);
+// }
+
+
+
+
+
+
+
+
+// var num:number=1;
+
+
+
+
+
+
+
+
+// while(num<=5){
+//     console.log("swapnil");
+//     num ++;
+// }
+
+
+
+
+
+
+
+
+// var num:number=1;
+
+
+
+
+
+
+
+
+// while(num<=5){
+//     console.log(num);
+//     num ++;
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// var str:string="swapnil";
+// console.log(str.toUpperCase());
+
+
+
+
+// var str:string="SWAPNIL" ;
+// console.log(str.toLowerCase());
+
+
+
+
+// var str:string[]=["swapnil", "shankar", "vishal"] ;
+// var str2=str.map(str=>str.toUpperCase());
+// console.log(str2);
+
+
+
+
+// var str:string[]=["SWAPNIL", "SHANKAR", "VISHAL"] ;
+// var str2=str.map(str=>str.toLowerCase());
+// console.log(str2);
+
+
+
+
+// let student:any[]=[
+//     {
+//         first: "swapnil",
+//         last: "sutkar",
+//         age: 21
+//     },
+//     {
+//         first: "shankar",
+//         last: "shinde",
+//         age: 22
+//     },
+//     {
+//         first: "vishal",
+//         last: "sutkar",
+//         age: 23
+//     }
+// ]
+
+
+
+
+// student.forEach(s=>{
+//     console.log(`${s.first.toUpperCase()} ${s.last.toUpperCase()}`);
+// })
+
+
+
+
+// [LOG]: "SWAPNIL SUTKAR"
+// [LOG]: "SHANKAR SHINDE"
+// [LOG]: "VISHAL SUTKAR"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let student: any[] = [
+//     {
+//         first: "SWAPNIL",
+//         last: "SUTKAR",
+//         age: 21
+//     },
+//     {
+//         first: "SHANKAR",
+//         last: "SHINDE",
+//         age: 22
+//     },
+//     {
+//         first: "VISHAL",
+//         last: "SUTKAR",
+//         age: 23
+//     },
+
+
+
+
+// ]
+
+
+
+
+// student.forEach(s => {
+//     console.log(`${s.first.toLowerCase()} ${s.last.toLowerCase()}`);
+// })
+
+
+
+
+// [LOG]: "swapnil sutkar"
+// [LOG]: "shankar shinde"
+// [LOG]: "vishal sutkar"
+
+
+
+
+
+
+
+
+// let marks = 35;
+// if (marks >= 40) {
+// console.log("Pass");
+// } else {
+// console.log("Fail");
+// }
+
+
+
+
+
+
+// let day: number = 7;
+
+
+
+
+// switch (day) {
+//     case 1:
+//         console.log("Today is Monday...");
+//         break;
+
+
+
+
+//     case 2:
+//         console.log("Today is Tuesday...");
+//         break;
+
+
+
+
+//     case 3:
+//         console.log("Today is Wednesday...");
+//         break;
+
+
+
+
+//     case 4:
+//         console.log("Today is Thursday...");
+//         break;
+
+
+
+
+//     case 5:
+//         console.log("Today is Friday...");
+//         break;
+
+
+
+
+//     case 6:
+//         console.log("Today is satarday...");
+//         break;
+
+
+
+
+//     default:
+//         console.log("Today is Weekend...")
+
+
+// }
+
+
+// let age : number=19;
+
+
+
+
+// let result=(age >= 18)?"You are an adult.":"You are not adult.";
+// console.log(result);
+
+
+
+
+// let num:number=13;
+
+
+
+
+// let result=(num %2==0)?"even number":"odd number";
+// console.log(result);
+
+
+
+
+// let num=-4;
+
+
+
+
+// let a=(num>0)?"positive number":"negative number";
+// console.log(a);
+
+
+
+
+// function add(a:number,b:number){
+//     return a+b;
+// }
+
+
+
+
+// console.log(add(5,4));//9
+
+
+
+
+// let speed:number=0;
+
+
+
+
+// if(speed >= 1){
+//     console.log("Car is starting...");
+// }else{
+//     console.log("Car is stop...");
+// }//"Car is stop..."
+
+
+
+
+
+
+
+
+// let speed:number=9;
+
+
+
+
+// if(speed>=40){
+//     console.log("fourth Gear...");
+// }else if(speed>=20){
+//     console.log("Thrid Gear...");
+
+
+
+
+// }else if(speed>=10){
+// console.log("Second Gear...");
+// }else{
+//     console.log("first Gear... Starting Car");
+// }
+//"first Gear... Starting Car"
+
+
+
+
+// looping statement explain with example
+
+
+
+
+
+
+
+
+/*
+Loops in JavaScript are used to execute a block of code repeatedly until a specified condition is met.
+ They are essential for tasks like iterating over data, automating repetitive actions, or performing calculations.
+*/
+
+
+// for loop - block of code repeatedly...used when number of iterations is known which means Executes
+//  a block of code a specific number of times.
+
+
+// for (let i = 1; i <= 5; i++) {
+//   // i++ -> i = i + 1
+//   console.log("number: ", i);
+// }
+
+
+// // while loop - Executes a block of code as long as the condition is true.
+// let i1 = 1;
+// while (i1 <= 5) {
+//   console.log("while loop number: ", i1);
+//   i1++;
+// }
+// // Use Case: When the number of iterations is not fixed, such as reading user input until valid.
+// // while(true) {
+// //     console.log('infinite');
+// // }
+
+
+// // do...while loop
+// /* Similar to while, but the block executes at least once,
+// even if the condition is false.
+// */
+
+
+// let j = 1;
+// do {
+//   console.log("do while number: ", j);
+//   j++;
+// } while (j <= 0);
+
+
+// // Use Case: When you want to perform an action before checking the condition, e.g., showing a menu once before user input validation.
+
+
+// // for...in loop - Iterates over the keys/properties of an object.
+
+
+// const fruits = ["apple", "banana", "cherry"];
+// for (let index in fruits) {
+//   console.log(fruits[index]);
+// }
+
+
+// const person1 = {
+//   name: "Nikhil",
+//   age: 30,
+//   country: "India",
+// };
+
+
+// for (let key in person1) {
+//   console.log(key, ":", person1[key]);
+// }
+// // Use Case: Used for objects, but not suitable for arrays.
+
+
+// // for...of loop - Iterates over values in iterable objects like arrays, strings, or maps.
+
+
+// for (let fruit of fruits) {
+//   console.log("for of loop: ", fruit);
+// }
+
+
+// for (const [index, fruit] of fruits.entries()) {
+//   // The entries() method returns an iterator that contains both the index and the value.
+//   console.log(`Index: ${index}, Value: ${fruit}`);
+// }
+
+
+// const word = "hello";
+// for (let char of word) {
+//   console.log(char);
+// }
+
+
+// const user = new Map([
+//   ["name", "Alice"],
+//   ["age", 25],
+//   ["city", "Paris"],
+// ]);
+
+
+// for (let [key, value] of user) {
+//   console.log(`${key} : ${value}`);
+// }
+
+
+// // advanced concepts in loops
+// // break statement - exit the loop immediately when break condition is met
+// for (let k = 0; k <= 10; k++) {
+//   if (k === 5) break;
+
+
+//   console.log(k); // 0, 1, 2, 3, 4
+// }
+
+
+// // continue statement - skip the current iteration and moves to next one
+// console.log("continue statement");
+// for (let k1 = 0; k1 <= 10; k1++) {
+//   if (k1 === 5) continue;
+
+
+//   console.log(k1); // 0, 1, 2, 3, 4, 6, 7, 8, 9, 10
+// }
+
+
+// // nested loops - loops within loops
+// for (let a = 1; a <= 3; a++) {
+//   for (let b = 1; b <= 2; b++) {
+//     console.log(`a: ${a}, b: ${b}`);
+//   }
+// }
+
+
+// /*
+// Choosing the Right Loop
+// * Use for -  when you know the number of iterations.
+// * Use while - when the number of iterations depends on a condition.
+// * Use do...while - when the code must execute at least once.
+// * Use for...in - for objects.
+// * Use for...of - for arrays, strings, or other iterables.
+// */
+
+
+// // examples
+// // Countdown timer using a for loop
+// for (let i = 5; i > 0; i--) {
+//   console.log(`Countdown: ${i}`);
+// }
+// console.log("Go!");
+
+
+// // while loop
+// let savings = 0;
+// const target = 500; // Target savings amount
+
+
+// while (savings < target) {
+//   savings += 100; // Adding money
+//   console.log(`Current savings: $${savings}`);
+// }
+// console.log("Target reached!");
+
+
+// // do-while loop
+// let energy = 3;
+
+
+// do {
+//   console.log("Playing the game...");
+//   energy--;
+// } while (energy > 0);
+
+
+// console.log("Game over. I'm tired!");
+
+
+// // Break
+// const books = ["Math", "Science", "History", "English"];
+// const bookToFind = "History";
+
+
+// for (let i = 0; i < books.length; i++) {
+//   console.log(i);
+//   if (books[i] === bookToFind) {
+//     console.log(`Found the book: ${books[i]}`);
+//     break; // Stop the loop when the book is found
+//   }
+// }
+
+
+// // continue
+// for (let i = 1; i <= 10; i++) {
+//   if (i % 2 === 0) {
+//     continue; // Skip even numbers
+//   }
+//   console.log(`Odd number: ${i}`);
+// }
+
+
+// // Nested loops
+// for (let row = 1; row <= 3; row++) {
+//   for (let seat = 1; seat <= 3; seat++) {
+//     console.log(`Row ${row}, Seat ${seat}`);
+//   }
+// }
+
+
+// console.log([] == ![]);
+
+
+
+
+// for(let i=1;i<=5;i++){
+//     console.log("SWAPNIL");
+// }
+
+
+
+
+// let x:number=1;
+
+
+
+
+// for (x=1;x<=5;x++){
+//     console.log("SWAPNIL");
+// }
+//five time swapnil
+
+
+
+
+
+
+
+
+// let i:number=1;
+
+
+
+
+// for(i=1;i<=10;i++){
+//     console.log(i);
+// }
+//1,2,3,4,5,6,7,8,9,10
+
+
+
+
+
+
+
+
+// for(let i=2;i<=20;i=i+2){
+//     console.log(i);
+// }  2,4,6,8,10,12,14,16,18,20
+
+
+
+
+
+
+
+
+// for(let i=3;i<=30;i=i+3){
+//     console.log(i);
+// }
+
+
+
+
+// let a=1;
+
+
+
+
+// while(a<=5){
+//     console.log("swapnil");
+//     a++;
+// }
+
+
+
+
+
+
+
+
+// let x:number=1;
+
+
+
+
+// while(x <=10){
+//     console.log(x);
+//     x++;
+// }
+//1,2,3,4,5,6,7,8,9,10
+
+
+
+
+
+
+
+
+// var str:string="swapnil";
+
+
+
+
+// for(var i=0;i<str.length;i++){
+// console.log(str[i]);
+// }
+
+
+
+
+//[LOG]: "s"
+// [LOG]: "w"
+// [LOG]: "a"
+// [LOG]: "p"
+// [LOG]: "n"
+// [LOG]: "i"
+// [LOG]: "l"
+
+
+
+
+
+
+
+
+// let str:string="swapnil";
+// console.log(str.length);//7
+
+
+
+
+
+
+
+
+// let str:string="SWAPNIL";
+
+
+
+
+// for(let x=0;x<str.length;x++){
+//     console.log(str[x]);
+// }
+// [LOG]: "S"
+// [LOG]: "W"
+// [LOG]: "A"
+// [LOG]: "P"
+// [LOG]: "N"
+// [LOG]: "I"
+// [LOG]: "L"
+
+
+
+
+
+
+
+
+// var num:number[]=[10,20,30,40];
+
+
+
+
+// for(var x=0;x<num.length;x++){
+//     console.log(num[x]);
+// }
+// [LOG]: 10
+// [LOG]: 20
+// [LOG]: 30
+// [LOG]: 40
+
+
+
+
+// for(let i=1;i<=10;i++){
+//     if(i===5){
+//          break ;
+//     }
+//    console.log(i);
+// }
+// // break for 1,2,3,4
+
+
+
+
+
+
+
+
+// for(let i=1;i<=10;i++){
+//     if(i===5){
+//          continue ;
+//     }
+//    console.log(i);
+// }
+// 5 skkiped and 1,2,3,4,6,7,8,9,10
+
+
+
+
+
+
+
+
+// let i = 0;
+// while (i < 5) {
+// i++;
+// if (i === 2) continue; // skip when i = 2
+// if (i === 4) break; // stop when i = 4
+// console.log(i);
+// }
+
+
+
+
+// let num:string="10,20,30,40,50";
+
+
+
+
+// for(let x=0;x<num.length;x++){
+//     console.log(num[x]);
+// }
+// [LOG]: "1"
+// [LOG]: "0"
+// [LOG]: ","
+// [LOG]: "2"
+// [LOG]: "0"
+// [LOG]: ","
+// [LOG]: "3"
+// [LOG]: "0"
+// [LOG]: ","
+// [LOG]: "4"
+// [LOG]: "0"
+// [LOG]: ","
+// [LOG]: "5"
+// [LOG]: "0"
+
+
+
+
+
+
+
+
+// var message:string[]=["swapnil","shankar","vishal"];
+// for(var i=0;i<message.length;i++){
+// console.log(message[i]);
+//}
+//[LOG]: "swapnil"
+// [LOG]: "shankar"
+// [LOG]: "vishal"
+
+// console.log(message);// ["swapnil", "shankar", "vishal"]
+// console.log(message.length);//3
+
+
+
+
+
+
+
+
+// let x=1;
+
+
+
+
+// while(x<=4){
+//     console.log("count "  + x);
+//     x++;
+// }
+// [LOG]: "count 1"
+// [LOG]: "count 2"
+// [LOG]: "count 3"
+// [LOG]: "count 4"
+
+
+
+
+// let n:number=1;
+
+
+
+
+// while(n<=20){
+//     if(n%2==0){
+//         console.log(n)
+//     }
+//     n++;
+// }
+//2,4,6,8,10,12,14,16,18,20
+
+
+
+
+
+
+
+
+// var arr = [10,20,30,40,50]
+// var result = 0 ;
+// for(var n1=0;n1<arr.length;n1++){
+// result = result + arr[n1];
+// }
+// console.log(result);//150
+
+
+
+
+
+
+
+
+// let arr=[1,2,3,4,5];
+// let result=0;
+
+
+
+
+// for(let n=0;n<arr.length;n++){
+//     result=result+arr[n];
+// }
+// console.log(result);//15
+
+
+
+
+// let j = 1;
+// do {
+// console.log("Number: " + j);
+// j++;
+// } while (j <= 5);
+
+
+
+
+// [LOG]: "Number: 1"
+// [LOG]: "Number: 2"
+// [LOG]: "Number: 3"
+// [LOG]: "Number: 4"
+// [LOG]: "Number: 5"
+
+
+
+
+// let fruits = ["Apple", "Banana", "Mango"];
+// for(let fruit1 of fruits);
+// console.log(fruits);//["Apple", "Banana", "Mango"]
+
+
+
+
+// let person = { id: 101, name: "Rahul", age: 25 };
+// for (let key in person) {
+// console.log(key + " : " + (person as any)[key]);
+// }
+
+
+
+
+// [LOG]: "id : 101"
+// [LOG]: "name : Rahul"
+// [LOG]: "age : 25"
+
+
+
+
+
+
+
+
+// const fruits = ["apple", "banana", "cherry"];
+// for (let index in fruits) {
+// console.log(fruits[index]);
+// }
+
+
+
+
+// [LOG]: "apple"
+// [LOG]: "banana"
+// [LOG]: "cherry"
+
+
+
+
+
+
+
+
+// const word = "hello";
+// for (let char of word) {
+// console.log(char);
+// }
+
+
+
+
+// [LOG]: "h"
+// [LOG]: "e"
+// [LOG]: "l"
+// [LOG]: "l"
+// [LOG]: "o"
+
+
+
+
+// let str="SWAPNIL";
+// for(let char of str){
+//     console.log(char);
+// }
+
+
+
+
+// [LOG]: "S"
+// [LOG]: "W"
+// [LOG]: "A"
+// [LOG]: "P"
+// [LOG]: "N"
+// [LOG]: "I"
+// [LOG]: "L"
+
+
+
+
+// let num:number[]=[10,20,30,40,50];
+// for(let char of num){
+//     console.log(char);
+// }
+
+
+
+
+// [LOG]: 10
+// [LOG]: 20
+// [LOG]: 30
+// [LOG]: 40
+// [LOG]: 50
+
+
+
+
+// for (let k = 0; k <= 10; k++) {
+// if (k === 5) break;
+// console.log(k);
+// }
+//1,2,3,4,5
+
+
+
+
+// for (let k = 0; k <= 10; k++) {
+// if (k === 5) continue;
+// console.log(k);
+// }
+
+
+
+
+//1,2,3,4,6,7,8,9,10
+
+
+
+
+// for (let i = 5; i > 0; i--) {
+// console.log(`Countdown: ${i}`);
+// }
+// console.log("Go!");
+
+
+
+
+// [LOG]: "Countdown: 5"
+// [LOG]: "Countdown: 4"
+// [LOG]: "Countdown: 3"
+// [LOG]: "Countdown: 2"
+// [LOG]: "Countdown: 1"
+// [LOG]: "Go!"
+
+
+
+
+// let savings = 0;
+// const target = 500; // Target savings amount
+// while (savings < target) {
+// savings += 100; // Adding money
+// console.log(`Current savings: $${savings}`);
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+// let savings=500;
+// const target=1000;// Target savings amount
+// while(savings<target){
+//     savings +=100;// Adding money
+//     console.log(`Current savings:${savings}`);
+// }
+
+
+
+
+// [LOG]: "Current savings:600"
+// [LOG]: "Current savings:700"
+// [LOG]: "Current savings:800"
+// [LOG]: "Current savings:900"
+// [LOG]: "Current savings:1000"
+
+
+
+
+// console.log("Target reached!");
+// let energy = 3;
+// do {
+// console.log("Playing the game...");
+// energy--;
+// } while (energy > 0);
+// console.log("Game over. I'm tired!");
+
+
+
+
+// [LOG]: "Target reached!"
+// [LOG]: "Playing the game..."
+// [LOG]: "Playing the game..."
+// [LOG]: "Playing the game..."
+// [LOG]: "Game over. I'm tired!"
+
+
+
+
+
+
+
+
+// const books = ["Math", "Science", "History", "English"];
+// const bookToFind = "Science";
+// for (let i = 0; i < books.length; i++) {
+//     console.log(i);
+//     if (books[i] === bookToFind) {
+//         console.log(`Found the book: ${books[i]}`);
+//         break; // Stop the loop when the book is found
+//     }
+// }
+
+
+
+
+// [LOG]: 0
+// [LOG]: 1
+// [LOG]: "Found the book: Science"
+
+
+
+
+
+
+
+
+/*
+ Structure of try...catch...finally
+
+
+ try Block: Code that may throw an error is written here.
+ catch Block: Code to handle the error if it occurs.
+ finally Block: Code that will execute regardless of whether an error occurred or not. (Optional)
+*/
+
+
+// try {
+//     // code
+//     let num = 10 / 0;
+//     // num;
+//     console.log(num);
+
+
+//     let a = Number('Hello');
+//     console.log(a);
+
+
+//     if(isNaN(a)) {
+//         throw new Error("Not a Number");
+//         // throw("Not a Number");
+//         // throw "Not a Number";
+//     }
+
+
+//     console.log(a);
+// } catch(error) {
+//     console.log('Execution error:: ', error);
+// } finally { // optional
+//     // Code that runs no matter what
+//     console.log('execution finished');
+// }
+
+
+
+
+
+
+/*
+Practice problems
+
+
+1. Write a program to check if a number is positive, negative, or zero.
+*/
+
+
+// let num = -1;
+
+
+// if(num > 0) {
+//     console.log('Positive number');
+// } else if(num < 0) {
+//     console.log('Negative number');
+// } else {
+//     console.log('Zero');
+// }
+
+
+
+
+// // 2. Write a program to print numbers from 1 to 10 using a for loop.
+// for(let i = 1; i <= 10; i++) {
+//     console.log(i);
+// }
+
+
+// // 3. Create a simple program that handles a division by zero error.
+// try {
+//     let result = 10 / 0; // Error: Division by zero
+//     console.log(result);
+// } catch(error) {
+//     // console.log('error', error.message);
+//     console.log('error', error);
+// }
+
+
+// Practice problems
+// 1. Write a program to check if a number is positive, negative, or zero.
+//
+
+
+
+
+
+
+
+
+// let num = 0;
+// if (num > 0) {
+//     console.log('Positive number');
+// } else if (num < 0) {
+//     console.log('Negative number');
+// } else {
+//     console.log('Zero');
+// }
+// try {
+//     let result = 10 / 0; // Error: Division by zero
+//     console.log(result);
+// } catch (error) {
+//     // console.log('error', error.message);
+//     console.log('error', error);
+// }
+
+
+
+
+
+
+
+
+// let num:number=-10;
+
+
+
+
+//     if(num>0){
+//         console.log( num + " this is a positive number...");
+//     }else if(num<0){
+//         console.log( num + " this is a negative number...");
+//     }else{
+//         console.log( num + " this is a zero number...");
+//     }
+
+
+
+
+//"-10 this is a negative number..."
+
+
+
+
+// let num:number=10;
+
+
+
+
+//     if(num>0){
+//         console.log( num + " this is a positive number...");
+//     }else if(num<0){
+//         console.log( num + " this is a negative number...");
+//     }else{
+//         console.log( num + " this is a zero number...");
+//     }
+//     try{
+//         let result=10/0;
+//         console.log(result);//Error: Division by zero
+//     }catch (error){
+//       console.log('error', error);
+
+
+
+
+//     }
+
+
+
+
+///////////// Array Methods
+
+
+
+
+// const fruits = ['Apple', 'Banana', 'Grapes'];
+// console.log(fruits[1]);
+
+
+// // push() - add a new element in array
+// const nums = [1, 2, 3];
+// nums.push(4);
+
+
+// console.log(nums);
+
+
+// // pop() - removes last element in array
+// nums.pop();
+// console.log(nums);
+
+
+// // map() - creates a new array by applying a function to each element
+
+
+// const squared = nums.map((num) => num * num);
+// console.log(squared);
+
+
+// // filter() - filters elements based on a condition
+// const ages = [18, 20, 15, 30];
+// const adults = ages.filter(age => age >= 18);
+// console.log(adults);
+
+
+// // reduce() - reduces an array to a single value by applying a function
+// const prices = [100, 200, 300];
+// const total = prices.reduce((sum, price) => sum + price, 0);
+// console.log(total);
+
+
+
+
+// object destructuring - extracts properties from an object into variables
+
+
+// const user = {
+//     name1: 'Shyam',
+//     age: 30,
+//     phone: 888,
+// };
+
+
+// const name12 = user.name1;
+
+
+// // destructuring of an object
+// // const { age } = user;
+// const { name1, phone } = user;
+// console.log(name1, phone);
+
+
+// // Array destructuring - extracts values from an array into variables
+
+
+// const colors = ['Red', 'Green', 'Blue'];
+// const [first, third, second] = colors;
+// console.log(first, second, third);
+
+
+
+
+// let arr=[1,2,3,4];
+// arr.push(5);
+
+
+
+
+// console.log(arr);//[1, 2, 3, 4, 5]
+
+
+
+
+// let arr=[1, 2, 3, 4, 5];
+// arr.pop();
+// console.log(arr);//[1, 2, 3, 4]
+
+
+
+
+// let arr=[1, 2, 3, 4, 5];
+// arr.unshift(0);
+// console.log(arr);//[0, 1, 2, 3, 4, 5]
+
+
+
+
+
+
+
+
+// let arr=[0, 1, 2, 3, 4, 5];
+// arr.shift();
+// console.log(arr);//[1, 2, 3, 4, 5]
+
+
+
+
+// let arr =[1,2,3,4,5];
+// let index=arr.indexOf(4);
+// console.log(index);//3
+
+
+
+
+
+
+
+
+// let arr:string[]=["swapnil","vishal","shankar"];
+// let index=arr.indexOf("vishal");
+// console.log(index);//1
+
+
+
+
+// let arr:number[]=[1,2,3,4,5];
+// let index=arr.indexOf(4);
+// console.log(index);//3
+
+
+
+
+
+
+
+
+//  let arr:number[]=[1,2,3,4,5];
+//  let newArr=arr.slice(0,3);
+//  console.log(newArr);//[1, 2, 3]  // -1 index
+
+
+
+
+// let arr =[5,10,15,20,32,25,30];
+// arr.splice(4,1);
+// console.log(arr);
+//[5, 10, 15, 20, 25, 30]
+
+
+
+
+// let arr =[5,10,15,20,30];
+// arr.splice(4,0,25);
+// console.log(arr);
+// // [5, 10, 15, 20, 25, 30]
+
+
+
+
+// let arr=[0,10,20,30,40];
+// arr.splice(0,1);
+// console.log(arr);//[10, 20, 30, 40]
+
+
+
+
+// let arr=[10,20,30,40];
+// arr.splice(4,0,50,60,70,80,90,100);
+// console.log(arr);
+// [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+
+
+
+
+// let arr=[5,10,15];
+// let arr2=[20,25,30];
+// let arr3=arr.concat(arr2);
+// console.log(arr3);
+// //[5, 10, 15, 20, 25, 30]
+
+
+
+
+// let arr=[10,9,8,7,6,5,4,3,2,1];
+// arr.reverse();
+// console.log(arr);
+// [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+
+
+
+// let arr= [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+// arr.reverse();
+// console.log(arr);
+// // [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+
+
+
+
+// let  arr=['Html',"Py","Css","Js","Bootstrap","Ts"];
+// arr.sort();
+// console.log(arr);// ["Bootstrap", "Css", "Html", "Js", "Py", "Ts"]
+
+
+
+
+// const ages=[19,12,18,16,20,21,26];
+// const adults=ages.filter(age=>age>=18);
+// console.log(adults);
+// [19, 18, 20, 21, 26]
+
+
+
+
+// let sums=[10,3,45,12,18,25];
+// let sum=sums.filter(sum=>sum%2==0);
+// console.log(sum);
+//[10, 12, 18]
+
+
+
+
+
+
+
+
+// let sums=[10,3,45,12,18,25];
+// let sum=sums.filter(sum=>sum%2!==0);
+// console.log(sum);
+// //[3, 45, 25]
+
+
+
+
+
+
+
+
+// let odds=[5,10,15,20,25];
+// let oddnum=odds.filter(oddnum=>oddnum%2!==0);
+// console.log(oddnum);
+// //[5, 15, 25]
+
+
+
+
+// let evens=[5,10,15,20,25];
+// let evennum=evens.filter(evennum=>evennum%2==0);
+// console.log(evennum);
+//[10, 20]
+
+
+
+
+// var arr =[10,20,30,40];
+// var newarr=arr.map((el:number)=>el*5);
+// console.log(arr);
+
+
+
+
+// let arr =[1,2,5,6];
+// let newArr=arr.map((el:number)=>el*5);
+// console.log(newArr);
+//[5, 10, 25, 30]
+
+
+
+
+// let arr =[5,10,15,20];
+// let newArr=arr.map((el:number)=>el*5);
+// console.log(newArr);
+//[25, 50, 75, 100]
+
+
+// let sums=[10,3,45,12,18,25];
+// let sum=sums.filter(sum=>sum%2==0);
+// console.log(sum);
+//[10, 12, 18]
+
+// const prices = [10, 2, 700];
+// const total = prices.reduce((sum, price) => sum + price, 0);
+// console.log(total);
+//712
+
+
+
+
+
+// console.log(newarr);
+// const prices = [100, 200, 300];
+// const total = prices.reduce((sum, price) => sum + price, 0);
+// console.log(total);
+
+
+
+
+
+
+
+
+
+
+// const prices = [10, 2, 700];
+// const total = prices.reduce((sum, price) => sum + price, 0);
+// console.log(total);
+//712
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let arr=[2,10,700];
+// let result=0;
+
+
+
+
+// for(let n=0;n<arr.length;n++){
+//     result=result+arr[n];
+// }
+// console.log(result);
+//712
+
+
+
+
+// const person = {
+// firstName: 'swapnil',
+// lastName: 'sutkar',
+// fullName() {
+// return `${this.firstName} ${this.lastName}`;
+// }
+// };
+// console.log(person.fullName());
+//"swapnil sutkar"
+
+
+
+
+// const x={
+//     fn:"swapnil",
+//     ln:"sutkar",
+//     fullname(){
+//         return `${this.fn} ${this.ln}`;
+//     }
+// }
+// console.log(x.fullname());
+// //"swapnil sutkar"
+
+
+
+
+// let arr=[1,2,3];
+// let arr2=[...arr,4,5];
+// console.log(arr2)
+
+
+
+
+//[1, 2, 3, 4, 5]
+
+
+
+
+
+
+
+
+// const fruits = ["apple", "banana", "cherry", "date"];
+// const [first, second, ...remainingFruits] = fruits;
+// console.log(first); // Output: apple
+// console.log(second); // Output: banana
+// console.log(remainingFruits); // Output: ["cherry", "date"]
+
+
+
+
+// Problem 1 - filter students by grade
+
+
+
+
+// const students = [
+// { name: "Alice", grade: "A" },
+// { name: "Bob", grade: "B" },
+// { name: "Charlie", grade: "A" },
+// ];
+// const topStudents = students.filter((student) => student.grade === "A" );
+// console.log(topStudents);
+
+
+
+
+//output
+
+
+
+
+//[{
+//   "name": "Alice",
+//   "grade": "A"
+// }, {
+//   "name": "Charlie",
+//   "grade": "A"
+// }]
+
+
+
+
+
+
+
+
+
+
+
+
+// const student = [
+//     {
+//         first: "SWAPNIL",
+//         last: "SUTKAR",
+//         age: 21
+//     },
+//     {
+//         first: "SHANKAR",
+//         last: "SHINDE",
+//         age: 22
+//     },
+//     {
+//         first: "VISHAL",
+//         last: "SUTKAR",
+//         age: 23
+//     },
+//       {
+//         first: "DADA",
+//         last: "SUTKAR",
+//         age: 23
+//     },
+// ]
+
+// const AgeStudents = student.filter((student) => student.age === 23);
+// console.log(AgeStudents);
+//[{
+//   "first": "VISHAL",
+//   "last": "SUTKAR",
+//   "age": 23
+// }, {
+//   "first": "DADA",
+//   "last": "SUTKAR",
+//   "age": 23
+// }]
+
+
+
+
+// problem 2 - destructure personal information
+// const person = { name1: "John", age: 28, city: "New York" };
+// const { name1, city } = person;
+// console.log(name1);
+// console.log(city);
+
+
+
+
+// [LOG]: "John"
+// [LOG]: "New York"
+
+
+
+
+// // problem 3 - Use map to create a new array to double the element value of original array
+
+
+
+
+// const numbers = [1, 2, 3];
+// const doubled = numbers.map((num) => num * 2);
+// console.log(doubled);
+
+
+
+
+//[2, 4, 6]
+
+
+
+
+// const numbers = [1, 2, 3,4,5,6,7,8,9,10];
+// const doubled = numbers.map((num) => num * 2);
+// console.log(doubled);
+//[2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+
+// let n:number=1;
+// while(n<=20){
+//     if(n%2==0){
+//         console.log(n)
+//     }
+//     n++;
+// }
+//2,4,6,8,10,12,14,16,18,20
+
+// for(let i=2;i<=20;i=i+2){
+//     console.log(i);
+// }  2,4,6,8,10,12,14,16,18,20
+
+
+
+
+// for (let i=0; i<=10; i++){
+// if(i === 1) continue;
+// console.log(i);
+// }
+
+
+
+
+// for (let i = 5; i > 0; i--) {
+// console.log(`Countdown: ${i}`);
+// }
+// console.log("Let's Go...");
+
+
+
+
+//  var arr=[1,5,6,7,9,7,8,9,10];
+// for(var i=0; i<arr.length;i++){
+// console.log(arr[i]);
+// }
+
+
+
+
+// [LOG]: 1
+// [LOG]: 5
+// [LOG]: 6
+// [LOG]: 7
+// [LOG]: 9
+// [LOG]: 7
+// [LOG]: 8
+// [LOG]: 9
+// [LOG]: 10
+
+
+
+
+// var arr = [1, 5, 6, 7, 9, 7, 8, 9, 10];
+// for (var i = 0; i < arr.length; i=i+2) {
+// if (arr[i] % 2 == 0) {
+// console.log(arr[i]);
+// }
+// }
+
+
+
+
+// [LOG]: 6
+// [LOG]: 8
+// [LOG]: 10
+
+
+
+
+// let sums=[10,3,45,12,18,25];
+// let sum=sums.filter(sum=>sum%2==0);
+// console.log(sum);
+//[10, 12, 18]
+
+
+
+
+
+
+
+
+// var arr2 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+// for (var i = 0; i < arr2.length; i++) {
+// console.log(arr2[i]);
+// }
+// var arr3 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+// for (var i = 0; i < arr3.length; i++) {// if (arr3[i] % 2 == 0) {
+// console.log(arr3[i]);
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+// function flattenArray(arr: any[]): number[] {
+//     const result: number[] = [];
+//     for (var i = 0; i < arr.length; i++) {
+//         if (Array.isArray(arr[i])) {
+//             const flat = flattenArray(arr[i]);
+//             for (var j = 0; j < flat.length; j++) {
+//                 result.push(flat[j])
+//             }
+//         } else {
+//             result.push(arr[i])
+//         }
+//     }
+//     return result;
+// }
+// var arr = [2, 3, [5, 5, [4, 1], 1]];
+// var res = flattenArray(arr);
+
+
+
+
+// output = [2,3,5,5,4,1,1];
+
+
+
+
+
+
+
+
+
+// const arr = [2, 3, [5, 5, [4, 1], 1]];
+
+
+
+
+// const output = arr.reduce((acc, val) =>
+//   acc.concat(Array.isArray(val) ? flattenArray(val) : val), []);
+
+
+
+
+// console.log(output);
+
+
+
+
+// objects - collection of key-value pairs
+
+
+// const student = {
+//     name: 'Abc',
+//     age: 25,
+//     grade: 'A'
+// };
+
+
+// console.log(student.name); // abc
+
+
+// // object methods & this keyword
+
+
+// // object methods - Functions defined inside objects.They can operate on the object’s properties.
+// const person = {
+//     firstName: 'Krishna',
+//     lastName: 'Kumar',
+//     fullName() {
+//         return `${this.firstName} ${this.lastName}`;
+//     }
+// };
+// console.log(person.fullName()); // Krishna Kumar
+
+
+// // this keyword - refers to the object that is calling the method. in above example this.firstName refers to person.firstName
+
+
+// console.log(this);
+
+
+/*
+What is this?
+
+
+It’s a reference to the object that the function
+is currently attached to or being called from.
+Its value depends on how a function is called, not where it's written.
+
+
+Why is this Important?
+
+
+It allows functions to be flexible and reusable across different objects.
+It helps in accessing properties or methods of the object
+that is calling the function.
+*/
+
+
+// Arrow functions don’t have their own this. Instead, they inherit this from the surrounding (lexical) scope.
+// const person1 = {
+//     firstName: 'Krishna',
+//     lastName: 'Kumar',
+//     fullName: () => {
+//         return `${this.firstName} ${this.lastName}`; // 'this' refers to the outer scope, not the person1 object
+//     }
+// };
+// console.log(person1.fullName()); // Krishna Kumar
+
+
+// Lexical scope refers to the fact that the value of this (or any variable) in a function is determined by where the function is defined, not where it is called
+
+
+// // Problem 1 - filter students by grade
+// const students = [
+//   { name: "Alice", grade: "A" },
+//   { name: "Bob", grade: "B" },
+//   { name: "Charlie", grade: "A" },
+// ];
+
+
+// const topStudents = students.filter(
+//     (student) => student.grade === "A"
+// );
+
+
+// console.log(topStudents);
+
+
+// // problem 2 - destructure personal information
+// const person = { name1: "John", age: 28, city: "New York" };
+// const { name1, city } = person;
+// console.log(name1);
+// console.log(city);
+
+
+// // problem 3 - Use map to create a new array to double the element value of original array
+// const numbers = [1, 2, 3];
+// const doubled = numbers.map((num) => num * 2);
+// console.log(doubled);
+
+
+// // Rest operators - collects remaining elements into an array or object
+
+
+// function sum(...numbers) {
+//     return numbers.reduce((total, num) => total + num, 0);
+// }
+
+
+// console.log(sum(1, 2, 3, 4, 5));
+
+
+//     const fruits = ["apple", "banana", "cherry", "date"];
+//     const [first, second, ...remainingFruits] = fruits;
+
+
+//     console.log(first); // Output: apple
+//     console.log(second); // Output: banana
+//     console.log(remainingFruits); // Output: ["cherry", "date"]
+
+
+// // Spread operators - expands elements of an array or object
+
+
+// const arr1 = [1, 2, 3];
+// const arr2 = [...arr1, 3, 4]; // arr1 - copy & values extracted
+// console.log(arr2);
+// // const arr3 = arr1;
+// const arr3 = [...arr1];
+
+
+// const obj = { a: 1, b: 2 };
+// const obj1 = { b: 1, c: 3 };
+// const obj2 = { a: 0, ...obj, ...obj1, d: 4, c: 5 };
+
+
+// // const obj2 = { a: 0, a: 1, b: 2, b: 1, c: 3, d: 4, c: 5 };
+// // obj2 = { a: 1, b: 1, c: 5, d: 4 }
+// console.log(obj2);
+
+
+
+
+
+
+//3/1/2026
+
+
+// function declaration
+
+
+// function - reusable blocks of code
+
+
+// function functionName(parameters) { // parameters/arguements
+//     // block of code
+// }
+
+
+// function greet() {
+//     console.log('Hello world');
+// }
+
+
+// greet();
+
+
+// // parameter function
+// function greetings(message) {
+//     console.log(message);
+// }
+
+
+// greetings('Hi');
+
+
+
+
+// // Function expressions
+// const greet1 = function() {
+//     console.log('Hello!');
+// }
+// const greet2 = function(username) {
+//     console.log('Hello!', username);
+// }
+
+
+// // console.log(greet1);
+// greet1();
+// greet2('Ram');
+// greet2('Shyam');
+
+
+// // arrow functions - Simplified syntax for functions
+// // const add = (a, b) => {
+// //     return (a + b);
+// // };
+// const add = (a, b) => a + b;
+
+
+// console.log(add(5, 2)); // 7
+
+
+// // default parameters in functions
+// const greet3 = function(username = 'Krishna') {
+//     console.log('Hello!', username);
+// }
+
+
+// greet3();
+// greet3('Ram2');
+
+
+
+
+// // higher-order functions & callbacks
+// // a function that accepts another function as an arguement - higher-order function
+// // let array1 = [1, 2];
+
+
+// function processArray(arr, callback) {
+//     for(let i = 0; i < arr.length; i++) {
+//         callback(arr[i]);
+//     }
+// }
+
+
+// let array1 = [1, 2];
+// processArray(array1, function(num) {
+//     console.log(num * 2); // 2, 4
+// });
+
+
+// function multiplyNumbers(num) {
+//     console.log(10 * num);
+// }
+
+
+// processArray(array1, multiplyNumbers);
+
+
+// // scope, closure
+// // scope - Accessibility of variables (global, local & block)
+// // closure - Function that remembers its outer variables
+
+
+// // let a = 5; // global
+// function outer() {
+//     let count = 0; // local
+//     // a = 10;
+//     return function inner() {
+//         count++;
+//         console.log(`Count: ${count}`);
+//         // let x = 3; // block
+//     };
+// }
+
+
+// let counter = outer(); // `counter` is assigned the inner() function with a closure over `count`
+// counter(); // Logs "Count: 1"
+// counter(); // Logs "Count: 2"
+// counter(); // Logs "Count: 3"
+
+
+// // IIFE (Immediately Invoked Function Expression):
+
+
+// (function() {
+//     console.log('IIFE');
+// })();
+
+
+// // Currying
+// // Currying is the process of transforming a function with multiple arguments into a sequence of functions, each taking one argument.
+
+
+// const addNums = a => b => a + b;
+// console.log(addNums(5)(3));
+
+
+// function age(age:number){
+//     if(age >= 18){
+//         console.log("you are eligible for voting");
+//     }else{
+//         console.log("you are eligible not for voting");
+//     }
+// }
+
+
+// age((17));//"you are eligible not for voting"
+// age((19));//"you are eligible for voting"
+
+
+
+
+
+
+// function evenorodd(x:number){
+//     if(x%2==0){
+//         console.log(x + " This Is A Even Number...");
+//     }else{
+//         console.log(x + " This Is A Odd Number...");
+//     }
+// }
+
+
+// evenorodd((10));// "10 This Is A Even Number..."
+// evenorodd((5));//"5 This Is A Odd Number..."
+
+
+// function oporneg(x:number){
+//    if(x > 0){
+//     console.log(x + " this is a positive number...");
+//    }else{
+//      console.log(x + " this is a negative number...");
+//    }
+// }
+
+
+// oporneg((-10));//"-10 this is a negative number..."
+// oporneg((16));//"16 this is a positive number..."
+
+
+
+
+// function hello(){
+//     console.log("swapnil sutkar");
+// }
+
+
+// hello();//"swapnil sutkar"
+
+
+
+
+// function addtion(x:number,y:number){
+//     console.log("Addtion Number = " +  (x+y));
+// }
+
+
+// addtion(4,5);//"Addtion Number = 9"
+
+
+
+
+// function addtion(x:number,y:number){
+//     console.log("Addtion Number = " +  x+y)
+// }
+
+
+// addtion(4,5);//"Addtion Number = 45"
+
+
+
+
+// function add(a:number,b:number){
+//     console.log(a + b);
+// }
+
+
+// add(1,2);//3
+
+
+
+
+// function test(arr:number[]){
+//     for(let i=0;i<arr.length;i++){
+//         if(arr[i]%2==0){
+//             console.log(arr[i] +  " This Is A Even Number... ");
+//         }else{
+//              console.log(arr[i] +  " This Is A Odd Number... ");
+//         }
+//     }
+// }
+
+
+// test([10,15,26,7]);
+
+
+// [LOG]: "10 This Is A Even Number... "
+// [LOG]: "15 This Is A Odd Number... "
+// [LOG]: "26 This Is A Even Number... "
+// [LOG]: "7 This Is A Odd Number... "
+
+
+
+
+// let sums=[10,3,45,12,18,25];
+// let sum=sums.filter(sum=>sum%2==0);
+// console.log(sum);
+//[10, 12, 18]
+
+
+
+
+// let sums=[10,3,45,12,18,25];
+// let sum=sums.filter(sum=>sum%2!==0);
+
+
+
+
+// console.log(sum);
+// //[3, 45, 25]
+
+
+
+
+// let odds=[5,10,15,20,25];
+// let oddnum=odds.filter(oddnum=>oddnum%2!==0);
+// console.log(oddnum);
+// //[5, 15, 25]
+
+
+
+
+// let evens=[5,10,15,20,25];
+// let evennum=evens.filter(evennum=>evennum%2==0);
+// console.log(evennum);
+//[10, 20]
+
+
+
+
+// function test(arr:number[]){
+//     for(let i=0;i<=10;i++){
+//         if(arr[i]%2==0){
+//             console.log(arr[i] +  " This Is A Even Number... ");
+//         }else{
+//              console.log(arr[i] +  " This Is A Odd Number... ");
+//         }
+//     }
+// }
+
+
+// test([1,2,3,4,5,6,7,8,9,10]);
+
+
+// [LOG]: "1 This Is A Odd Number... "
+// [LOG]: "2 This Is A Even Number... "
+// [LOG]: "3 This Is A Odd Number... "
+// [LOG]: "4 This Is A Even Number... "
+// [LOG]: "5 This Is A Odd Number... "
+// [LOG]: "6 This Is A Even Number... "
+// [LOG]: "7 This Is A Odd Number... "
+// [LOG]: "8 This Is A Even Number... "
+// [LOG]: "9 This Is A Odd Number... "
+// [LOG]: "10 This Is A Even Number... "
+
+
+
+
+// for(let x=1;x<=10;x++){
+//     if(x% 2==0){
+//         console.log(x);
+//     }
+// }
+// //2,4,6,8,10
+
+
+
+
+
+
+// for(let x=2;x<=20;x=x+2){
+//         console.log(x);
+// }
+//2,4,6,8,10,12,14,16,18,20
+
+
+
+
+// function marks(x: number) {
+//     if (x > 50) {
+//         console.log("Grade A");
+//     } else if (x > 40) {
+//         console.log("Grade B");
+//     } else if (x > 35) {
+//         console.log("Grade C");
+//     } else {
+//         console.log("Grade Fails");
+//     }
+// }
+
+
+// marks(45);// "Grade B"
+// marks(55);//"Grade A"
+// marks(34);//"Grade Fails"
+
+
+
+
+// function speed(n: number) {
+//     if (n >= 40) {
+//         console.log("fourth Gear...");
+//     } else if (n >= 20) {
+//         console.log("Thrid Gear...");
+//     } else if (n >= 10) {
+//         console.log("Second Gear...");
+//     } else {
+//         console.log("first Gear... Starting Car");
+//     }
+
+
+// }
+
+
+// speed(10);
+// speed(45);
+// speed(30);
+// speed(5);
+// [LOG]: "Second Gear..."
+// [LOG]: "fourth Gear..."
+// [LOG]: "Thrid Gear..."
+// [LOG]: "first Gear... Starting Car"
+
+
+
+
+// function speed(n: number) {
+
+
+
+
+//     if (n >= 1) {
+//         console.log("Car is starting...");
+//     } else {
+//         console.log("Car is stop...");
+//     }
+
+
+// }
+
+
+// speed(10);
+// speed(0);
+
+
+// [LOG]: "Car is starting..."
+// [LOG]: "Car is stop..."
+
+
+
+
+// function add(a:number,b:number){
+//     return a+b;
+// }
+// console.log(add(5,4));//9
+
+
+
+
+
+
+// function todayDate(day: number) {
+
+
+//     switch (day) {
+//         case 1:
+//             console.log("Today is Monday...");
+//             break;
+
+
+
+
+
+
+
+
+//         case 2:
+//             console.log("Today is Tuesday...");
+//             break;
+
+
+
+
+
+
+
+
+//         case 3:
+//             console.log("Today is Wednesday...");
+//             break;
+
+
+
+
+
+
+
+
+//         case 4:
+//             console.log("Today is Thursday...");
+//             break;
+
+
+
+
+
+
+
+
+//         case 5:
+//             console.log("Today is Friday...");
+//             break;
+
+
+
+
+
+
+
+
+//         case 6:
+//             console.log("Today is satarday...");
+//             break;
+
+
+
+
+
+
+
+
+//         default:
+//             console.log("Today is Weekend...")
+
+
+
+
+//     }
+
+
+
+
+
+
+// }
+
+
+
+
+// todayDate(1);
+// todayDate(5);
+// todayDate(7);
+// todayDate(2);
+
+
+// [LOG]: "Today is Monday..."
+// [LOG]: "Today is Friday..."
+// [LOG]: "Today is Weekend..."
+// [LOG]: "Today is Tuesday..."
+
+
+
+
+// function five(){
+//     for(let x=1;x<=5;x++){
+//         console.log("swapnil");
+//     }
+// }
+
+
+// five();
+
+
+
+
+
+
+
+
+// function multi(){
+//     for(let x=2;x<=20;x=x+2){
+//         console.log(x);
+//     }
+// }
+
+
+// multi();
+
+
+
+
+
+
+
+
+// let str="SWAPNIL";
+// for(let char of str){
+//     console.log(char);
+// }
+
+
+
+
+
+
+
+
+// function five1(message:string){
+//     for(let x=0;x<message.length;x++){
+//         console.log(message[x]);
+//     }
+// }
+
+
+// five1("swapnil")
+
+
+
+
+
+
+
+
+
+
+
+
+// let savings=500;
+// const target=1000;// Target savings amount
+// while(savings<target){
+//     savings +=100;// Adding money
+//     console.log(`Current savings:${savings}`);
+// }
+
+
+// [LOG]: "Current savings:600"
+// [LOG]: "Current savings:700"
+// [LOG]: "Current savings:800"
+// [LOG]: "Current savings:900"
+// [LOG]: "Current savings:1000"
+
+
+
+
+
+
+// function saving(savings:number){
+//   const target=100;
+//   while(savings < target){
+//     savings +=10;
+// console.log(`Current savings : ${savings}`);
+//   }
+// }
+
+
+// saving(0);
+
+
+// [LOG]: "Current savings : 10"
+// [LOG]: "Current savings : 20"
+// [LOG]: "Current savings : 30"
+// [LOG]: "Current savings : 40"
+// [LOG]: "Current savings : 50"
+// [LOG]: "Current savings : 60"
+// [LOG]: "Current savings : 70"
+// [LOG]: "Current savings : 80"
+// [LOG]: "Current savings : 90"
+// [LOG]: "Current savings : 100"
+
+
+
+
+// function add(x:number,y:number){
+// console.log("Addition : "+ (x+y));
+// }
+// add(10,20);//30
+// add(10,);//NaN
+
+
+
+
+
+
+// function test(arr: number[]) {
+//   for (var i = 0; i < arr.length; i++) {
+//     if (arr[i] % 2 == 0) {
+//       console.log(arr[i] + " is an even number");
+//     } else {
+//       console.log(arr[i] + " is an odd number")
+//     }
+//   }
+// }
+// test([5, 18, 12, 85, 24]);
+
+
+// [LOG]: "5 is an odd number"
+// [LOG]: "18 is an even number"
+// [LOG]: "12 is an even number"
+// [LOG]: "85 is an odd number"
+// [LOG]: "24 is an even number"
+
+
+
+
+// function a (arr:string[]){
+// for(var i=0;i<arr.length;i++){
+// console.log(arr[i]);
+// }
+// }
+// a(["swapnil","shankar","vishal"]);
+
+
+// [LOG]: "swapnil"
+// [LOG]: "shankar"
+// [LOG]: "vishal"
+
+
+
+
+
+
+// let arr=[1,2,3,4,5];
+// let result=0;
+
+
+// for(let n=0;n<arr.length;n++){
+//     result=result+arr[n];
+// }
+// console.log(result);//15
+
+
+
+
+
+
+// function sum(arr: number[]) {
+//   var result: number = 0;
+//   for (var i = 0; i < arr.length; i++) {
+//     result = result + arr[i]
+//   }
+//   return result;
+// }
+// var finalResult = sum([10, 20, 30, 40, 50]);
+// console.log(finalResult);
+
+
+// [LOG]: 150
+
+
+
+
+// function calculateTotalprice(amount: number, discount: number) {
+//   return amount - discount;
+// }
+// var finalPrice = calculateTotalprice(500, 15);
+// finalPrice = finalPrice + 10;
+// console.log(finalPrice);
+
+
+
+
+// function totalAmount(amount: number, discount: number) {
+//   return amount - discount;
+// }
+
+
+// let finalTotal = totalAmount(100, 10);
+// finalTotal = finalTotal + 15;
+// console.log(finalTotal);//105
+
+
+// function sayhello(){
+//   console.log("swapnil");
+// }
+
+
+// sayhello();//"swapnil"
+
+
+
+
+// function sayhello(name:string){
+//   console.log("Hi " + name);
+// }
+
+
+// sayhello("swapnil");//"Hi swapnil"
+
+
+
+
+
+
+// function sayhello(name:string,name2:string){
+//   console.log("First Name : " + name + " Last Name : " + name2);
+// }
+
+
+// sayhello("swapnil","sutkar");
+// "First Name : swapnil Last Name : sutkar"
+
+
+
+
+
+
+// function sayhello(name:string,name2:string,age:number){
+//   console.log("First Name : " + name + " Last Name : " + name2 + " Age is " + age);
+// }
+
+
+// sayhello("swapnil","sutkar",21);
+// //"First Name : swapnil Last Name : sutkar Age is 21"
+
+
+// function sayhello(x:number,y:number){
+//   console.log(" Addition Number "+ (x + y))
+// }
+
+
+// sayhello(10,15);//25
+// sayhello(5,)//NaN
+
+
+
+
+
+
+// var add = function (x1: number, x2: number) {
+//   return x1 + x2;
+// }
+// var result = add(10, 5);
+// console.log(result);//15
+
+
+// var isEven = function(x:number){
+// if(x%2 == 0){
+// console.log(`${x} is Even Number`);
+// }else{
+// console.log(`${x} is odd number`);
+// }
+// }
+// isEven(6);
+
+
+// var add = (x1: number, x2: number) => {
+//   console.log(x1 + x2)
+// }
+// add(700, 12);//712
+
+
+// var hello = () => {
+//   console.log("Hi Swapnil");
+// }
+// hello();
+
+
+
+
+// var hello = () => console.log("Hi Swapnil");
+// hello();
+
+
+// var square = (x: number) => x * x;
+// console.log(square(5));
+
+
+// var add = (x: number, y: number) => x + y;
+// console.log(add(1, 20));
+
+
+// var isEvenorOdd = (x: number) => {
+//   if (x % 2 == 0) {
+//     console.log(`${x} is Even Number`);
+//   } else {
+//     console.log(`${x} is odd number`);
+//   }
+// }
+// isEvenorOdd(25);
+
+
+//Scopes in TypeScript
+
+
+// 1.global scope :
+// ---------
+// the variables which are declared outside the function are having global scope and these
+// variables
+// available for all functions.
+
+
+// let x: number = 10;
+
+
+// function f1() {
+//  console.log(x);
+// }
+
+
+// function f2(){
+//   console.log(x);
+// }
+
+
+// f1();//10
+// f2();//10
+// console.log(x);//10
+
+
+// 2.Local Scope
+// --------------
+// the variables which are declared inside the function are having local scope and available
+// for that
+// function only.
+// Outside the function we cannot access these local scoped variables.
+
+
+
+
+
+
+
+
+// function f1() {
+//   let x: number = 10;
+//  console.log(x);
+// }
+
+
+// f1();//10
+// console.log(x);// error variable x is not defined.
+
+
+
+
+// var x: number = 20;
+// function f1() {
+//   var x: number = 30;
+//   console.log(x);
+// }
+// function f2() {
+//   console.log(x);
+// }
+// f1();//30
+// f2();//20
+// console.log(x);//20
+
+
+// o/p
+// 30 // function f1 has seprate local variable with name hence o/p 30
+// 20 // global variable o/p
+// 20 // global variable x hence o/p 20
+
+
+
+
+// var x: number = 20;
+// function f1() {
+//   var x: number = 30;
+//   console.log(x);
+// }
+// function f2() {
+//   var x: number = 10;
+//   console.log(x);
+// }
+// f1();//30
+// f2();//10
+// console.log(x);//20
+
+
+
+
+
+
+// var x: number = 30;
+// function f1() {
+//   x = 20;
+//   console.log(x);
+// }
+// function f2() {
+//   var x: number = 50;
+//   console.log(x);
+// }
+
+
+// f1(); // 20
+// f2(); // 50
+// console.log(x); // 20
+
+
+
+
+// let arr=["swapnil", 1 ,5,"boss",15,6,8,"angular","css",19,3];
+// arr.sort();
+// console.log(arr);
+//[1, 15, 19, 3, 5, 6, 8, "angular", "boss", "css", "swapnil"]
+
+
+
+
+// let arr=[1,45,23,65,82,5,8,4];
+// arr.sort();
+// console.log(arr);
+
+
+//[1, 23, 4, 45, 5, 65, 8, 82]
+
+
+// let arr2=[40, 10, 30, 20,50]
+// var newArr=arr2.sort();
+// console.log(newArr);//[10, 20, 30, 40, 50]
+
+
+// let arr2=[40, 10, 500,450,30,200,150,100, 20,50]
+// var newArr=arr2.sort();
+// console.log(newArr);//[10, 100, 150, 20, 200, 30, 40, 450, 50, 500]
+
+
+// let arr: number[] = [40, 10, 500,450,30,200,150,100, 20,50]
+// arr.sort((a, b) => a - b);
+// console.log(arr);//[10, 20, 30, 40, 50, 100, 150, 200, 450, 500]
+
+
+// var num: number[] = [10, 5, 20, 25, 15, 35, 30, 50, 45, 40];
+// var num2 = num.sort(function (a, b) {
+// if (a > b) return 1;
+// if (a < b) return -1;
+// else return 0;
+// });
+// console.log(num2);//[5, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+
+
+// let fruits: string[] = ["Apple", "Banana", "Mango"];
+// fruits.forEach((fruit, i) => console.log(i + " → " + fruit));
+// [LOG]: "0 → Apple"
+// [LOG]: "1 → Banana"
+// [LOG]: "2 → Mango"
+
+
+
+
+//without forEach
+
+
+// var productArr: any = [
+// { productName: "Mobile", price: 30000 },
+// { productName: "Laptop", price: 50000 },
+// { productName: "Tv", price: 25000 },
+// { productName: "Table", price: 4000 }
+// ]
+
+
+// for (var i = 0; i < productArr.length; i++) {
+// console.log(productArr[i].productName);
+// }
+
+
+//using forEach
+//anonymous function
+
+
+// productArr.forEach(function(item:any,index:number){
+// console.log(item.productName);
+// })
+
+
+//arrow function
+// productArr.forEach((item:any,index:number)=>console.log(item.productName));
+
+
+
+
+// let numbers: number[] = [1, 2, 3, 4];
+// let squares = numbers.map(n => n * n);
+// console.log(squares); // [1, 4, 9, 16]
+
+
+// let numbers2: number[] = [1, 2, 3, 4, 5];
+// let evens = numbers2.filter(n => n % 2 === 0);
+// console.log(evens); // [2, 4]
+
+
+// var arr = [10,20,30,40,50] ;
+// var newArr = arr.map((el:number)=> el*5);
+// console.log(arr); // o/p [50,100,150,200,250]
+// console.log(newArr);
+
+
+// var productArr:any = [
+// {productName:"Mobile",price:30000,category:"Mobiles"},
+// {productName:"Table",price:4000,category:"furniture"},
+// {productName:"Laptop",price:50000,category:"electronics"},
+// {productName:"Tv",price:25000,category:"electronics"},
+// ]
+
+
+// using anonymous function
+// ------------
+// var newArr = productArr.map(function(el:any){
+// el.price = el.price - 100;
+// return el ;
+// })
+// console.log(newArr);
+
+
+// using arrow function
+// --------------
+// var newArr = productArr.map((el:any)=>{
+// el.price = el.price - 100;
+// return el ;
+// })
+// console.log(newArr);
+
+
+// Ex.3 retrieve the category from the productArr into the new array
+// --------
+// var categoryArr:string[] = [];
+// using anonymous function
+// --------------------
+// categoryArr = productArr.map(function(item:any){
+// return item.category;
+// })
+// using arrow function
+// ------------------
+// categoryArr = productArr.map((item:any)=> item.category);
+//Filter
+// var productArr: any = [
+// { productName: "Mobile", price: 30000, category: "Mobiles" },
+// { productName: "Table", price: 4000, category: "furniture" },
+// { productName: "Laptop", price: 50000, category: "electronics" },
+// { productName: "Tv", price: 25000, category: "electronics" },
+// ]
+// var newArr = productArr.filter(function (item: any) {
+// if (item.category == "electronics") {
+// return true;
+// } else {
+// return false;
+// }
+// })
+// console.log(newArr);
+//
+//var newArr = productArr.filter((item:any)=> item.category == "electronics");
+//console.log(newArr);
+// let numbers: number[] = [1, 2, 3, 4];
+
+
+// let sum = numbers.reduce((acc, curr) => acc + curr, 0);
+// console.log(sum); // 10
+
+
+// var num:number[] = [10,20,30,40,50];
+// var result = num.reduce(function(accumulator:number,currentvalue:number){
+// return accumulator + currentvalue;
+
+
+
+
+// let fruits1: string[] = ["Apple", "Banana", "Mango"];
+// console.log(fruits1.join(", ")); // "Apple, Banana, Mango"
+
+
+// let college:string[]=["swapnil","shankar","vishal"];
+// console.log(college.join(" , "));//"swapnil , shankar , vishal"
+// console.log(college);//["swapnil", "shankar", "vishal"]
+
+
+
+
+// All array methods example
+
+
+// let arr: number[] = [1,2,3];
+// arr.push(4); // [1,2,3,4]
+// arr.pop(); // [1,2,3]
+// arr.unshift(0); // [0,1,2,3]
+// arr.shift(); // [1,2,3]
+// arr.splice(1,1,99);// [1,99,3]
+// console.log(arr.slice(0,2)); // [1,99]
+
+
+// let numbers: number[] = [1,2,3,4,2];
+// console.log(numbers.indexOf(2)); // 1
+// console.log(numbers.lastIndexOf(2)); // 4
+// console.log(numbers.includes(3)); // true
+// console.log(numbers.find(x=>x>2)); // 3
+// console.log(numbers.findIndex(x=>x>2));//2
+
+
+// let arr2: number[] = [1,2,3,4];
+// arr2.forEach(x => console.log(x*2)); // 2,4,6,8
+// let doubled = arr2.map(x => x*2); // [2,4,6,8]
+// let filtered = arr2.filter(x => x>2); // [3,4]
+// let sum = arr2.reduce((acc,x)=>acc+x,0);// 10
+
+
+// let arr3: number[] = [3,1,4,2];
+
+
+// console.log(arr3.sort()); // [1,2,3,4]
+// console.log(arr3.reverse()); // [4,3,2,1]
+// console.log(arr3.join("-")); // "4-3-2-1"
+// console.log(arr3.concat([5,6])); // [4,3,2,1,5,6]
+// console.log(arr3.every(x=>x>0)); // true
+// console.log(arr3.some(x=>x>3)); // true
+
+
+/* Practice Problems:
+
+
+* Problem 1:
+Write a function that takes two numbers
+and returns their sum
+*/
+
+
+// function sum(a, b) {
+//     return a + b;
+// }
+
+
+// console.log(sum(2, 3)); // 5
+
+
+// // Problem 2: Write a function that accepts an array and a function as arguments, and applies the function to each element in the array.
+
+
+// function forEach(arr, callback) {
+//     for(let i = 0; i < arr.length; i++) {
+//         callback(arr[i]);
+//     }
+// }
+
+
+// forEach([1, 2, 3], function(num) {
+//     console.log(num * num); // 1 4 9
+// });
+
+
+
+
+
+
+//4/1/2026
+
+
+// let arr=[1,2,3,4];
+// arr[4]=5;
+// console.log(arr);//[ 1, 2, 3, 4, 5 ]
+
+
+// let arr=[1,2,3,4];
+// arr[3]=0;
+// console.log(arr);//[ 1, 2, 3, 0 ]
+
+
+
+
+// 1.push()
+// used to add element at the end of array.
+// let arr=[1,2,3,4];
+// arr.push(5);
+// console.log(arr);//[ 1, 2, 3, 4, 5 ]
+
+
+
+
+// 2.pop()
+// used to remove last element from an array
+// let arr2=[ 1, 2, 3, 4, 5 ];
+// arr2.pop();
+// console.log(arr2);[ 1, 2, 3, 4 ]
+
+
+
+
+// 3.unshift()
+// used to add element in the first position of an array.
+// let arr=[ 1, 2, 3, 4 ];
+// arr.unshift(0);
+// console.log(arr);//[ 0, 1, 2, 3, 4 ]
+
+
+
+
+// 4.shift()
+// used to remove first element of an array.
+
+
+// let arr=[ 0, 1, 2, 3, 4 ]
+// arr.shift();
+// console.log(arr);//[ 1, 2, 3, 4 ]
+
+
+
+
+// 5.indexOf
+// used to find the index of element of an array.
+
+
+// let arr=[ 1, 2, 3, 4 ];
+// let index=arr.indexOf(3);
+// console.log(index);//2
+
+
+// let arr=["swapnil","sutkar","vishal","shankar"];
+// let index=arr.indexOf("vishal");
+// console.log(index);//2
+
+
+
+
+// 6.slice()
+// used to get part of an array as slice.
+// slice(startIndex,endIndex)
+// it will return array elements from startIndex to endIndex - 1.
+//in array then it will return -1.
+
+
+// let arr=[10,20,30,40,50];
+// let newArr=arr.slice(0,3);
+// console.log(newArr);//[ 10, 20, 30 ]
+
+
+// let arr=["swapnil","sutkar","vishal","shankar"];
+// let newArr=arr.slice(0,3);
+// console.log(newArr);//[ 'swapnil', 'sutkar', 'vishal' ]
+
+
+// splice :
+// using splice method we can add element or remove elements from an array.
+// Syntax:
+// splice(startIndex,noOfElements,item,.....)
+// noOfElements => delete count how many elements you want to remove
+// -startIndex is mandatory other parameters are not mandatory based on requirement
+// you can add or remove.
+// -splice method modifies the original array.
+
+
+// let arr =[5,10,15,20,32,25,30];
+// arr.splice(4,1);
+// console.log(arr);//[ 5, 10, 15, 20, 25, 30 ]
+
+
+// let arr =[5,10,15,20,30];
+// arr.splice(4,0,25);
+// console.log(arr);//[ 5, 10, 15, 20, 25, 30 ]
+
+
+// let arr=[0,10,20,30,40];
+// arr.splice(0,1);
+// console.log(arr);//[10, 20, 30, 40]
+
+
+// let arr=[10,20,30,40,50];
+// arr.splice(5,0,60,70,80,90,100);
+// console.log(arr);//[
+//   10, 20, 30, 40,  50,
+//   60, 70, 80, 90, 100
+// ]
+
+
+// let x="swapnil";
+
+
+// for(let char of x){
+//     console.log(char);
+// }
+
+
+// s
+// w
+// a
+// p
+// n
+// i
+// l
+
+
+// concat()
+// -----------
+// concatinating 2 arrays and returns new array
+
+
+// let arr=[5,10,15];
+// let arr2=[20,25,30];
+// let arr3=arr.concat(arr2);
+// console.log(arr3);
+// [ 5, 10, 15, 20, 25, 30 ]
+
+
+// var arr1 = [10,20,30];
+// var arr2= [40,50,60];
+// var arr3 = [70,80]
+// //concat
+// var newArr = arr1.concat(arr2,arr3);
+// console.log(newArr);
+// [ 10, 20, 30, 40, 50, 60, 70, 80]
+
+
+//reverse the conents of the array
+
+
+// let arr=[10,9,8,7,6,5,4,3,2,1];
+// arr.reverse();
+// console.log(arr);//[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+
+// let arr1= [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+// arr1.reverse();
+// console.log(arr1);//[10,9,8,7,6,5,4,3,2,1];
+
+
+//sort the elements of an array alphabatic or number based on its contents.
+
+
+// var techArr = ["Angular","Html","Css","Bootstrap"];
+// var newTechArr = techArr.sort();
+// console.log(newTechArr);//[ 'Angular', 'Bootstrap', 'Css', 'Html' ]
+
+
+// let  arr=['Html',"Py","Css","Js","Bootstrap","Ts"];
+// arr.sort();
+// console.log(arr);// ["Bootstrap", "Css", "Html", "Js", "Py", "Ts"]
+
+
+// var num = [20, 10, 60, 200, 30, 50];
+// var num2 = num.sort(function (a, b) {
+//     if (a > b) return 1;
+//     if (a < b) return -1;
+//     else return 0;
+// });
+// console.log(num2);//[ 10, 20, 30, 50, 60, 200 ]
+
+
+
+
+// let num=[5,15,10,30,25,20,40,45,35,50];
+// let num2=num.sort(function(x,y){
+// if(x>y) return 1;
+// if(x<y)return -1;
+// else return 0;
+// });
+
+
+// console.log(num2);//[5,10,15,20,25,30,35,40,45,50]
+
+
+// -filter method will filter the element based on some condition and it will creates new
+// array with element.
+// -filter method doesn't modify the original array but it returns new array.
+
+
+// let ages =[17,18,12,19,25,32,21];
+// let adutls=ages.filter(ages=>ages>=18);
+// console.log(adutls);//[ 18, 19, 25, 32, 21 ]
+
+
+// var productArr = [
+//     { productName: "Mobile", price: 30000, category: "Mobiles" },
+//     { productName: "Table", price: 4000, category: "furniture" },
+//     { productName: "Laptop", price: 50000, category: "electronics" },
+//     { productName: "Tv", price: 25000, category: "electronics" },
+// ]
+// var newArr = productArr.filter(function (item) {
+//     if (item.category == "electronics") {
+//         return true;
+//     } else {
+//         return false;
+//     }
+// })
+// console.log(newArr);
+
+
+
+
+// [
+//   { productName: 'Laptop', price: 50000, category: 'electronics' },
+//   { productName: 'Tv', price: 25000, category: 'electronics' }
+// ]
+
+
+// using Arrow function(shortest syntax)
+// ------------
+// var newArr = productArr.filter((item:any)=> item.category == "electronics");
+// console.log(newArr)
+
+
+
+
+// let sum=[5,10,15,20,25,30,35,40,45,50];
+// let sumnum=sum.filter(sum=>(sum%2==0));
+// console.log(sumnum);
+//[ 10, 20, 30, 40, 50 ]
+
+
+
+
+// let odd=[5,10,15,20,25,30,35,40,45,50];
+// let oddnum=odd.filter(odd=>(odd%2!==0));
+// console.log(oddnum);
+
+
+//[ 5, 15, 25, 35, 45 ]
+
+
+
+
+// var productArr = [
+//     { productName: "Mobile", price: 30000, category: "Mobiles" },
+//     { productName: "Table", price: 4000, category: "furniture" },
+//     { productName: "Laptop", price: 50000, category: "electronics" },
+//     { productName: "Tv", price: 25000, category: "electronics" },
+// ]
+
+
+// using arrow function
+// --------------
+// var newArr = productArr.map((el) => {
+//     el.price = el.price - 100;
+//     return el;
+// })
+// console.log(newArr);
+
+
+// [
+//   { productName: 'Mobile', price: 29900, category: 'Mobiles' },
+//   { productName: 'Table', price: 3900, category: 'furniture' },
+//   { productName: 'Laptop', price: 49900, category: 'electronics' },
+//   { productName: 'Tv', price: 24900, category: 'electronics' }
+// ]
+
+
+
+
+// var arr = [10, 20, 30, 40];
+// var newarr = arr.map((el) => el * 5);
+// console.log(newarr);
+// //[ 50, 100, 150, 200 ]
+
+
+// reduce()
+// ==========
+// reduce() method used to reduce elements/values of array into a single value.
+
+
+
+
+// let price= [10, 2, 700];
+// let total=price.reduce((sum,price)=>sum +price,0);
+// console.log(total);//712
+
+
+
+
+// let arr= [10, 2, 700];
+// let result=0;
+
+
+// for(let n=0;n<arr.length;n++){
+//     result=result+arr[n];
+// }
+// console.log(result);//712
+
+
+
+
+// All String methods example
+
+
+
+
+// let str = "swapnil";
+// console.log(str.length);//7
+
+
+// let str2 = "swapnil";
+// console.log(str2.toUpperCase());//"SWAPNIL"
+
+
+// let str3 = "SWAPNIL";
+// console.log(str3.toLowerCase());//swapnil
+
+
+// var abc = ["swapnil", "shankar", "vishal"];
+// var uc = abc.map(abc => abc.toUpperCase());
+// console.log(uc);//["SWAPNIL", "SHANKAR", "VISHAL"]
+
+
+// var a = ["SWAPNIL", "SHANKAR", "VISHAL"];
+// var lc = a.map(a => a.toLowerCase());
+// console.log(lc);//["swapnil", "shankar", "vishal"]
+
+
+
+
+// var student = [
+//     {
+//         first: "swapnil",
+//         last: "sutkar",
+//         age: 21
+//     },
+//     {
+//         first: "shankar",
+//         last: "shinde",
+//         age: 22
+//     },
+//     {
+//         first: "vishal",
+//         last: "sutkar",
+//         age: 23
+//     },
+// ];
+// student.forEach(s => {
+//     console.log(`${s.first.toUpperCase()} ${s.last.toUpperCase()}`);
+// })
+// //SWAPNIL SUTKAR
+// // SHANKAR SHINDE
+// // VISHAL SUTKAR
+
+
+// var student1 = [
+//     {
+//         first: "SWAPNIL",
+//         last: "SUTKAR",
+//         age: 21
+//     },
+//     {
+//         first: "SHANKAR",
+//         last: "SHINDE",
+//         age: 22
+//     },
+//     {
+//         first: "VISHAL",
+//         last: "SUTKAR",
+//         age: 23
+//     },
+// ];
+// student1.forEach(s => {
+//     console.log(`${s.first.toLowerCase()} ${s.last.toLowerCase()}`);
+// })
+// // swapnil sutkar
+// // shankar shinde
+// // vishal sutkar
+
+
+// let str="Swapnil";
+// console.log(str.charAt(0));//S
+// console.log(str.charAt(3));
+// console.log(str.charAt(5));
+// console.log(str.charAt(6));
+// console.log(str.charAt(2));
+
+
+// let str="Swapnil";
+// console.log(str.indexOf("S")); //0
+// console.log(str.indexOf("p"));//3
+// console.log(str.indexOf("n"));//4
+// console.log(str.indexOf("i"));//5
+
+
+
+
+// let str="Swapnil Sutkar";
+// console.log(str.lastIndexOf("r"));//13
+// console.log(str.lastIndexOf("a"));//12
+
+
+// let str="Sutkar is Back...";
+// console.log(str.includes("swapnil"));//false
+// console.log(str.includes("Sutkar"));//true
+//console.log(str.includes("sutkar"));//false
+
+
+// let str="Swap nil";
+// console.log(str.startsWith("nil"));//false
+// console.log(str.startsWith("Swap"));//true
+// console.log(str.startsWith("swap"));//false
+
+
+// let str="Swap nil";
+// console.log(str.endsWith("nil"));//true
+// console.log(str.endsWith("Swap"));//false
+// console.log(str.endsWith("Nill"));//false
+
+
+//  let str = "TypeScript";
+// console.log(str.substring(0, 4)); // "Type"
+// console.log(str.substring(4, 10)); // "Script"
+
+
+// let str= "SwapnilSutkar";
+// console.log(str.substring(0, 7)); // swapnil
+// console.log(str.substring(7, 13)); // sutkar
+
+
+// let str= "TypeScript";
+// console.log(str.slice(0, 4)); // "Type"
+// console.log(str.slice(-6)); // "Script"
+
+
+// let str = "SwapnilSutkar";
+// console.log(str.slice(0, 4)); // swap
+// console.log(str.slice(-7)); // lsutkar
+
+
+// let str = "SwapnilSutkar";
+// console.log(str.slice(0, 7)); // swapnil
+// console.log(str.slice(-6)); // sutkar
+
+
+
+
+// let str= "I love JavaScript";
+// let newArr=str.replace("JavaScript", "TypeScript");
+// console.log(newArr);//I love TypeScript
+
+
+// let str="Swapnil Is Back...";
+// let newArr=str.replace("Swapnil","Sutkar");
+// console.log(newArr);
+// //Sutkar Is Back...
+
+
+// let str="      Swapnil Sutkar    ";
+// console.log(str);// "    Swapnil Sutkar   "
+// console.log(str.trim());//Swapnil Sutkar
+
+
+// let str="  Swapnil    "
+// console.log(str.trimEnd());//  "   Swapnil"
+// console.log(str.trimStart());//"Swapnil   "
+
+
+// let str="swapnil,vishal,shankar";
+// let newArr=str.split(",");
+// console.log(newArr);
+// //[ 'swapnil', 'vishal', 'shankar' ]
+
+
+// let str = "Swapnil,Sutkar";
+// let arr = str.split(",");
+// console.log(arr); // ["Swapnil", "Sutkar"]
+
+
+// let a = "Hello";
+// let b = "World";
+// console.log(a.concat(" ", b)); // "Hello World"
+
+
+// let a = "Hello";
+// let b = "Swapnil";
+// console.log(a.concat(" ", b)); // "Hello Swapnil"
+
+
+// let str="Hi Swapnil";
+// console.log(str.repeat(5));//Hi SwapnilHi SwapnilHi SwapnilHi SwapnilHi Swapnil
+
+
+// let str = "5";
+// console.log(str.padStart(3, "0")); // "005"
+// console.log(str.padEnd(3, "0")); // "500"
+
+
+// let str= "712";
+// console.log(str.padStart(7, "swapnil")); // "swap712"
+// console.log(str.padEnd(7, "swapnil")); //"712swap"
+
+
+// let str = "712";
+// console.log(str.padStart(10, "swapnil"));//"swapnil712"
+
+
+//5/1/2026
+
+
+
+
+// class :
+// -is template or structure to create objects.
+// -is nothing but collection of variables or methods which are used to perform particular
+// functionality.
+
+
+// Object :
+// - is nothing but an instance of class.
+// - if you want to access variables and methods related to particular class then we must
+// create an object for that class.
+
+
+
+
+// class Message{
+//     Message="swapnil sutkar";
+
+
+//     display(){
+//         console.log("Display The Message...");
+
+
+//     }
+// }
+
+
+// let MyMessage=new Message();
+// MyMessage.display();
+
+
+
+
+// Member variables/properties or global variables :
+// -the variable which are declared outside the function has global scope.
+// -member variables/properties we need to declare directly in the class.
+// -member variables/properties can be accessed everywhere in the class. i.e in any methods.
+// -inside the class when you declare a variable then var keyword is not required.
+// but you declare local variables using var,let and const.
+
+
+// "this" keyword
+// - always reference to the current object.
+// - declared variables or methods if we want to access in another method of same class
+// then we need to use this keyword.
+
+
+
+
+// class demo{
+//     message=" ";
+//     create(){
+//         this.message="swapnil sutkar";
+//     }
+
+
+//     display(){
+//         console.log(this.message);
+//     }
+// }
+
+
+// let myDemo=new demo();
+// myDemo.create();
+// myDemo.display();
+// //swapnil sutkar
+
+
+// class Car {
+
+
+//     constructor(brand,colar) {
+//         this.brand=brand;
+//         this.colar=colar;
+//     }
+
+
+//     drive(){
+//         console.log(`Drive ${this.brand} which if of ${this.colar} color`);
+
+
+//     }
+// }
+
+
+
+
+// let MyCar=new Car("TATA","Red");
+// console.log(MyCar);//Car { brand: 'TATA', colar: 'Red' }
+// MyCar.drive();//Drive TATA which if of Red color
+
+
+
+
+// const myCar1 = new Car('Maruti', 'white'); // object
+// myCar1.drive();
+
+
+
+
+
+
+// class personal {
+//     firstName = "";
+//     lastName = "";
+//     age = 0;
+//     //without contructor
+//     setPersonalDetails(first_name, last_name, age) {
+//         this.firstName = first_name;
+//         this.lastName = last_name;
+//         this.age = age;
+//     }
+//     printPersonalDetails() {
+//         console.log(`${this.firstName} ${this.lastName} ${this.age}`);
+//     }
+// }
+
+
+// var obj = new personal();
+// obj.setPersonalDetails("Virat","Kohli",36);
+// obj.printPersonalDetails();//Virat Kohli 36
+
+
+
+
+// class personal {
+//     firstName = "";
+//     lastName = "";
+//     age = 0;
+
+
+//     constructor(first_name, last_name, age) {
+//         this.firstName = first_name;
+//         this.lastName = last_name;
+//         this.age = age;
+
+
+//     }
+//     printPersonalDetails() {
+//         console.log(`  My Name Is ${this.firstName} ${this.lastName} And Age ${this.age}`);
+//     }
+
+
+
+
+// }
+
+
+
+
+// let person=new personal("swapnil","sutkar",21);
+// person.printPersonalDetails();  //My Name Is swapnil sutkar And Age 21
+
+
+// class Employee{
+//     emp_Name=" ";
+//     emp_designation=" ";
+//     company_Name="TCS";
+
+
+//     constructor(empName,empdesign) {
+//         this.emp_Name=empName;
+//         this.emp_designation=empdesign;
+//     }
+//     saveDetails(){
+//         console.log("My Name Is " +  this.emp_Name +  " "  +  " And My Designation is "  +  this.emp_designation  +  " "  + " And Working in " + this.company_Name + " Company...");
+
+
+//     }
+
+
+// }
+
+
+
+
+// let MyCompany=new Employee("Swapnil Sutkar","Front End ");
+// MyCompany.saveDetails();//My Name Is Swapnil Sutkar And My Designation is Front End   And Working in TCS Company...
+
+
+
+
+// Encapsulation - Hide implementation details and expose only necessary parts.
+
+
+// class BankAccount{
+//     #balance=0;
+
+
+//     deposit(amount){
+//         this.#balance += amount;
+//     }
+
+
+//     getBalance(){
+//         return this.#balance;
+//     }
+// }
+
+
+// let Account=new BankAccount();
+// Account.deposit(100);
+// console.log(Account.getBalance());//100
+
+
+
+
+// ==============================================================
+// Inheritance:
+// -----------
+// Inheritance is nothing but an inherit the properties and methods from some other class
+// without rewriting code again we can inherit the properties or methods from one class to
+// another class.
+// -we need to use "extends" keyword to inherit the functionality
+// from one class to another class.
+// from which class we are inheriting the properties or method that class is called Parent
+// class.
+// to which class we are inheriting the properties are called child class.
+// -the main advantages of Inheritance is code reusability
+// Rule:
+// -we can access all the parent class methods and variables through child class
+// but we cannot access child class related variables and methods through parent class.
+// -Any class can extends only one class at a time and can't extends more than one class
+
+
+// Inheritance - One class can inherit properties and methods from another.
+
+
+// class Animal {
+//     eat() {
+//         console.log('Eating...');
+//     }
+// }
+
+
+// class Dog extends Animal {
+//     bark() {
+//         console.log('barking...');
+//     }
+// }
+
+
+// const dog = new Dog();
+// dog.eat();
+// dog.bark();
+
+
+
+
+// class Test{
+//     sayHello(){
+//         console.log("Hi Swapnil Sutkar...");
+
+
+//     }
+// }
+
+
+// class Test2 extends Test{
+
+
+// }
+
+
+// let Testing=new Test2();
+// Testing.sayHello();//Hi Swapnil Sutkar...
+
+
+
+
+// class personal {
+//     firstName = "";
+//     lastName = "";
+//     age = 0;
+//     //without contructor
+//     setPersonalDetails(first_name, last_name, age) {
+//         this.firstName = first_name;
+//         this.lastName = last_name;
+//         this.age = age;
+//     }
+//     printPersonalDetails() {
+//         console.log(`${this.firstName} ${this.lastName} ${this.age}`);
+//     }
+// }
+
+
+// class personal2 extends personal {
+
+
+// }
+
+
+// var obj = new personal();
+// obj.setPersonalDetails("Virat","Kohli",36);
+// obj.printPersonalDetails();//Virat Kohli 36
+
+
+// let obj1 =new personal2();
+// obj1.setPersonalDetails("Swapnil","Sutkar",21);
+// obj1.printPersonalDetails();//Swapnil Sutkar 21
+
+
+
+
+
+
+// class Person {
+//     name = "";
+//     age= 0;
+//     setDetails(nameOfPerson, ageOfPerson) {
+//         this.name = nameOfPerson;
+//         this.age = ageOfPerson;
+//     }
+//     printInformation() {
+//         console.log("Name Of Person is " + this.name + " Age is " + this.age);
+//     }
+// }
+// class Employee extends Person {
+//     employeeId= 0;
+//     salary = 0;
+//     setEmployeeDetails(e_id, salary) {
+//         this.employeeId = e_id;
+//         this.salary = salary;
+//     }
+//     printEmployeeInformation() {
+//         console.log(this.name + " " + this.age + " " + this.employeeId + " " + this.salary)
+//     }
+// }
+// var obj = new Employee();
+// obj.setDetails("Rohit", 40);
+// obj.setEmployeeDetails(1, 20000);
+// obj.printEmployeeInformation();
+
+
+//Rohit 40 1 20000
+// we cannnot access child class related properties andmethod in parent class.
+
+
+
+
+// class Person {
+//     name = "";
+//     age = 0;
+//     constructor(nameOfPerson, ageOfPerson) {
+//         this.name = nameOfPerson;
+//         this.age = ageOfPerson;
+//     }
+//     printInformation() {
+//         console.log("Name Of Person is " + this.name + " Age is " + this.age);
+//     }
+// }
+// class Employee extends Person {
+// }
+// var obj = new Employee("Sam", 40);
+// obj.printInformation();
+//Name Of Person is Sam Age is 40
+
+
+// Super method
+// --------------
+// super()
+// -it is used to call parent class constructor from child class.
+// -If parent class constructor accepts few arguments then that parameters we need to pass
+// in super method()
+// -super() should be the first line in constructor.
+// -If the child class has constructor method then calling super() is mandatory.
+// -If the parent class doesn't have the constructor and child class has constructor
+// then we need to invoke the super() without any parameters.
+
+
+
+
+// class Person {
+//     name = "";
+//     age = 0;
+//     constructor(nameOfPerson, ageOfPerson) {
+//         this.name = nameOfPerson;
+//         this.age = ageOfPerson;
+//     }
+//     printInformation() {
+//         console.log("Name Of Person is " + this.name + " Age is " + this.age);
+//     }
+// }
+// class Employee extends Person {
+//     constructor(name, age) {
+//         super(name, age);
+//     }
+// }
+// var obj = new Employee("Sam", 21);
+// obj.printInformation();//Name Of Person is Sam Age is 21
+
+
+
+
+
+
+// class Person {
+// name:string="";
+// age:number=0;
+// constructor(nameOfPerson:string,ageOfPerson:number){
+// this.name = nameOfPerson ;
+// this.age = ageOfPerson ;
+// }
+// }
+// class Employee extends Person {
+// employeeId:number = 0 ;
+// constructor(name:string,age:number,empl_id:number) {
+// super(name,age);
+// this.employeeId = empl_id ;
+// }
+// printEmployeeDetails() {
+// console.log("Name Of Person is "+this.name + " Age is " + this.age + " Employee Id is "
+// + this.employeeId);
+// }
+// }
+// var obj = new Employee("Sam",40,1);
+// obj.printEmployeeDetails();
+
+
+
+
+
+
+
+
+
+
+// interface IProduct {
+//     productName: string;
+//     price: number;
+//     quantity: number;
+//     total(): number;
+//     printProductDetails(): void
+// }
+
+
+
+
+// class Product implements IProduct {
+//     productName = "";
+//     price = 0;
+//     quantity = 0;
+//     rating = 0;
+//     constructor(p_name, price, quantity) {
+//         this.productName = p_name;
+//         this.price = price;
+//         this.quantity = quantity;
+//     }
+//     setRating(rating) {
+//         this.rating = rating;
+//     }
+//     total() {
+//         return this.price * this.quantity;
+//     }
+//     printProductDetails() {
+//         console.log(this.productName + " " + this.price + " " + this.rating);
+//     }
+// }
+// var productObj = new Product("Mobile", 20000, 2);
+// console.log(productObj.total());
+
+
+
+// interface IProduct {
+//     productName: string;
+//     price: number;
+//     quantity: number;
+//     total(): number;
+//     printProductDetails(): void
+// }
+
+// class Product implements IProduct {
+//     productName = "";
+//     price = 0;
+//     quantity = 0;
+//     rating = 0;
+//     constructor(p_name: string, price: number, quantity: number) {
+//         this.productName = p_name;
+//         this.price = price;
+//         this.quantity = quantity;
+//     }
+//     setRating(rating: number) {
+//         this.rating = rating;
+//     }
+//     total() {
+//         return this.price * this.quantity;
+//     }
+//     printProductDetails() {
+//         console.log(this.productName + " " + this.price + " " + this.rating);
+//     }
+// }
+// var productObj = new Product("Mobile", 20000, 2);
+// console.log(productObj);
+
+
+
+
+
+
+
+
+// Polymorphism :
+// --------------
+// same name with different functionality is nothing but polymorphism
+// two types
+// 1.Method Overloading
+// 2.Method overriding
+
+
+// 1.Method Overloading
+// -> two method are said to be overload if they have same name with different arguments.
+// - typescript compiler does not support the method overloading
+// - Javascript does not support the method overloading
+
+
+// 2.Method Overriding
+// -> Due to inheritance concept parent class method and variables are available to child
+// class.
+// but child class is not satisfied with parent class method implementation then we can re
+// declare
+// or redefine parent class method in child class it its own way.
+// -method name , method argument , argument types should be same while overriding.
+
+
+
+
+// class Demo {
+//     performAction(x1, x2) {
+//         return x1 + x2;
+//     }
+// }
+// class AnotherDemo extends Demo {
+//     performAction(x1, x2) {
+//         return x1 * x2;
+//     }
+// }
+// var obj = new AnotherDemo();
+// var result = obj.performAction(10, 20);
+// console.log(result);//200
+
+
+// var obj2 = new Demo();
+// var result1 =obj2.performAction(10,20);
+// console.log(result1)//30
+
+
+// Polymorphism - Methods can behave differently based on the object.
+
+
+// class Animal1 {
+//     speak() {
+//         console.log('Animal speaks...');
+//     }
+// }
+
+
+// class Dog1 extends Animal1 {
+//     bark() {
+//         console.log('barking...');
+//     }
+
+
+//     speak() {
+//         console.log('dog barks...');
+//     }
+// }
+
+
+// const dog1 = new Dog1();
+// dog1.speak(); // dog barks...
+// dog1.bark();//barking...
+
+
+// const animal = new Animal1();
+// animal.speak(); // Animal speaks...
+
+
+
+
+
+
+// class student{
+//     classmate(){
+//         console.log(" Hi Student...");
+
+
+//     }
+// }
+// class Room1 extends student{
+//     vishal(){
+//         console.log("Hi Swapnil...");
+
+
+//     }
+
+
+//     shankar(){
+//         console.log("Hi Swapnya...");
+
+
+//     }
+// }
+
+
+// let Myclass=new Room1();
+// Myclass.shankar();
+// Myclass.vishal();
+// //Hi Swapnya...
+// //Hi Swapnil...
+
+
+
+
+// let Myclass1=new student();
+// Myclass1.classmate();//Hi Student...
+
+
+// class Addition{
+//     action(x,y){
+//         return x + y;
+//     }
+// }
+
+
+// class Multiple extends Addition{
+//     action(x,y){
+//         return x * y;
+//     }
+// }
+
+
+// class sub extends Addition{
+//     action(x,y){
+//         return x - y;
+//     }
+// }
+
+
+// let MyMulti=new Multipal();
+// console.log(MyMulti.action());//NaN
+// let result=MyMulti.action(12,4);
+// console.log(result);//48
+
+
+
+
+// let MyAdd=new Addition();
+// let result1=MyAdd.action(700,12);
+// console.log(result1);//712
+
+
+
+
+// let MySub=new sub();
+// let result2=MySub.action(1000,288);
+// console.log(result2);//712
+
+
+
+
+// ------
+// abstraction
+// -----------------
+// -abstract class contains some predefined logic and properties which we can customize
+// according to our requirements.
+// -abstraction is nothing but hide internal implementation and show just set of
+// service/functionality.
+// by using abstract class we can implements abstraction.
+// -we cannot create the object for the abstract class as abstract class contains incomplete
+// methods.
+// -if a class contains any abstract methods i.e incomelete method and we are not responsible
+// to provide implementation for this
+// methods then we need to mark this class as abstract.
+// -if we want to access methods and variables related to abstract class we need to implement
+// inheritance concept.
+
+
+
+
+// interface ILoan {
+//     loanAmount: number;
+//     tenure: number;
+//     rateofInterest: number;
+//     loanPurpose?: string;
+//     getRateOfInterest(): number;
+//     printLoanDetails(): void;
+// }
+// abstract class LoanMember implements ILoan {
+//     loanAmount = 10000;
+//     tenure = 24;
+//     abstract rateofInterest: number;
+//     abstract getRateOfInterest(): number;
+//     printLoanDetails() {
+//         console.log(this.loanAmount + " " + this.tenure);
+//     }
+// }
+// class LoanHolder extends LoanMember {
+//     rateofInterest: number = 10;
+//     getRateOfInterest(): number {
+//         // business logic
+//         return this.rateofInterest;
+//     }
+// }
+// var obj = new LoanHolder();
+// obj.printLoanDetails();
+
+
+
+
+// Abstraction - Hide complex logic and expose only essentials
+
+
+
+
+// class Shape {  // Parent class
+
+
+//     constructor() {
+//         if (this.constructor === Shape) {
+//             throw new Error('Abstract class cannot be instantiated');
+//         }
+//     }
+
+
+//     // abstract method
+//     area() {
+//         throw new Error('Method "area" must be implemented');
+//     }
+// }
+// class Circle extends Shape { // child class
+//     constructor(radius) {
+//         super();
+//         this.radius = radius;
+//     }
+
+
+//     area() {
+//         return Math.PI * this.radius * this.radius; // PI = 3.1416
+//     }
+// }
+
+
+// class Rectangle extends Shape { // child class
+//     constructor(width, height) {
+//         super();
+//         this.width = width;
+//         this.height = height;
+//     }
+
+
+//     area() {
+//         return this.width * this.height;
+//     }
+// }
+
+
+
+
+// const circle = new Circle(5);
+// console.log(circle.area()); // 78.5398
+
+
+// const rectangle = new Rectangle(10, 5);
+// console.log(rectangle.area()); // 50
+
+
+// 1.Rest Parameters :
+// Syntax
+// three dots(...)
+// - we use rest parameters to handle function parameters.
+// - when we don't know the number of parameters in the function then we use rest parameters
+// to handle those parameters.
+// - rest parameters are used with function parameters.
+// - it collect all arguments and store in array
+
+
+
+
+// function sum(...numbers) {
+//     return numbers.reduce((total, num) => total + num, 0);
+// }
+
+
+// console.log(sum(1, 2, 3, 4, 5));//15
+
+
+
+
+// function sum1(...numbers){
+//     return numbers.reduce((total, num) => total + num,0);
+// }
+// console.log(sum(10,20,30,45));//105
+
+
+//Ex.2
+
+
+// function add(message, ...param) {
+//     console.log(message);
+// }
+// add("Good Morning");
+// //Good Morning
+
+
+
+
+// const fruits = ["apple", "banana", "cherry", "date"];
+// const [first, second, ...remainingFruits] = fruits;
+
+
+// console.log(first); // Output: apple
+// console.log(second); // Output: banana
+// console.log(remainingFruits); // Output: ["cherry", "date"]
+
+
+
+
+// let price= [10, 2, 700];
+// let total=price.reduce((sum,price)=>sum +price,0);
+// console.log(total);//712
+
+
+
+
+// let arr= [10, 2, 700];
+// let result=0;
+
+
+// for(let n=0;n<arr.length;n++){
+//     result=result+arr[n];
+// }
+// console.log(result);//712
+
+
+
+
+
+
+// 2.Spread operator:
+// Syntax
+// three dots (...)
+// -is used to spread or unpack or unzip an array or object elements.
+
+
+
+
+// let arr1 = [1,2];
+// let arr2 = [3,4];
+// let arr3 = [...arr1,...arr2];
+// console.log(arr3);//[ 1, 2, 3, 4 ]
+
+
+
+
+//II) We can also merge multiple objects into single one using spread operator
+//Ex.2
+
+
+
+
+// let obj1 = {
+//     firstName: "Sam",
+//     age: 30,
+// }
+// let obj2 = {
+//     designation: "Software Developer"
+// }
+// let obj3 = { ...obj1, ...obj2 };
+// console.log(obj3);
+
+
+//{ firstName: 'Sam', age: 30, designation: 'Software Developer' }
+
+
+
+
+// // Spread operators - expands elements of an array or object
+
+
+// const arr1 = [1, 2, 3];
+// const arr2 = [...arr1, 3, 4]; // arr1 - copy & values extracted
+// console.log(arr2);
+// // const arr3 = arr1;
+// const arr3 = [...arr1];
+
+
+// const obj = { a: 1, b: 2 };
+// const obj1 = { b: 1, c: 3 };
+// const obj2 = { a: 0, ...obj, ...obj1, d: 4, c: 5 };
+
+
+// // const obj2 = { a: 0, a: 1, b: 2, b: 1, c: 3, d: 4, c: 5 };
+// // obj2 = { a: 1, b: 1, c: 5, d: 4 }
+// console.log(obj2);
+
+
+// template literals
+// ---------
+// we generally use template literals to combine message with variable.
+// everything should be include in backtick(``)
+// variable or dynamic values should be in ${nameOfVariable}
+
+
+
+
+// Ex.1
+// without template literals
+// -------------------
+// console.log("My Name is" + name1 + "Message is" + msg);
+
+
+// function greetMe(name1, msg) {
+//     // with template literals
+//     console.log(`My Name is ${name1} Message is ${msg}`);
+// }
+// greetMe("David", "Hello");
+
+
+
+
+
+
+
+
+
+
+//6/1/2026
+
+
+
+
+// class message {
+//     Message="Swapnil Sutkar";
+
+
+//     Display(){
+//         console.log("Hi Swapnil...");
+
+
+//     }
+// }
+
+
+// let MyMessage=new message();
+// MyMessage.Display();//Hi Swapnil...
+// console.log(MyMessage.Message);//Swapnil Sutkar
+// console.log(MyMessage.Message());//error
+
+
+// class Demo {
+//     message = " ";
+
+
+//     create() {
+//         this.message = "Swapnil"
+//     }
+
+
+//     display(){
+//    console.log(this.message);
+
+
+//     }
+// }
+
+
+// let myDemo=new Demo();
+// myDemo.create();
+// myDemo.display();
+// //Swapnil
+
+
+
+
+// class MyCar {
+//     constructor(brand ,colar ) {
+//         this.brand=brand;
+//         this.colar=colar;
+//     }
+
+
+//     driveCar(){
+//         console.log(`Drive ${this.brand} which if of ${this.colar} color`);
+
+
+//     }
+// }
+
+
+// let Car=new MyCar("BMW","Black");
+// Car.driveCar();//Drive BMW which if of Black color
+// console.log(Car);//MyCar { brand: 'BMW', colar: 'Black' }
+
+
+// let Car2=new MyCar('Maruti', 'white');
+// Car2.driveCar();//Drive Maruti which if of white color
+// console.log(Car2);//MyCar { brand: 'Maruti', colar: 'white' }
+
+
+
+
+// class person {
+//     fn = " ";
+//     ln = " ";
+//     age = 0;
+
+
+//     setperson(F_N, L_N, Age) {
+//         this.fn = F_N;
+//         this.ln=L_N;
+//         this.age=Age;
+//     }
+//     printSetPerson() {
+//         console.log(`My Name Is ${this.fn} ${this.ln} And My Age ${this.age}`);
+
+
+//     }
+
+
+// }
+
+
+// let MyPersonal = new person();
+// MyPersonal.printSetPerson();
+//My Name Is     And My Age 0
+
+
+// let MyPersonal = new person();
+// MyPersonal.setperson("Swapnil","Sutkar",21)
+// MyPersonal.printSetPerson();//My Name Is Swapnil Sutkar And My Age 21
+
+
+
+
+// class person {
+//     fn = " ";
+//     ln = " ";
+//     age = 0;
+
+
+//     constructor(F_N, L_N, Age) {
+//         this.fn = F_N;
+//         this.ln=L_N;
+//         this.age=Age;
+//     }
+//     printSetPerson() {
+//         console.log(`My Name Is ${this.fn} ${this.ln} And My Age ${this.age}`);
+
+
+//     }
+
+
+// }
+
+
+// let MyPersonal = new person("Swapnil","Sutkar",21);
+// MyPersonal.printSetPerson();//My Name Is Swapnil Sutkar And My Age 21
+
+
+
+
+// class Student {
+
+
+//     std_RollNo = 0;
+//     std_Name = " ";
+//     std_EmailId = " ";
+//     std_MobileNo = 0;
+
+
+//     constructor(RollNo, Name, Email, Mobile) {
+//         this.std_RollNo = RollNo;
+//         this.std_Name = Name;
+//         this.std_EmailId = Email;
+//         this.std_MobileNo = Mobile;
+//     }
+
+
+//     Class(){
+//         console.log(`RollNo : ${this.std_RollNo} Name : ${this.std_Name} EmailId : ${this.std_EmailId} MobileNo : ${this.std_MobileNo} OK...`);
+
+
+//     }
+// }
+
+
+// let MyClasses =new Student(1,"Swapnil","swapnil712@gamil.com",9359071566);
+// MyClasses.Class();
+//RollNo : 1 Name : Swapnil EmailId : swapnil712@gamil.com MobileNo : 9359071566 OK...
+
+
+// console.log(MyClasses);
+
+
+// Student {
+//   std_RollNo: 1,
+//   std_Name: 'Swapnil',
+//   std_EmailId: 'swapnil712@gamil.com',
+//   std_MobileNo: 9359071566
+// }
+
+
+
+
+// class Student {
+
+
+//     std_RollNo = 0;
+//     std_Name = " ";
+//     std_EmailId = " ";
+//     std_MobileNo = 0;
+//     std_Dept=" ";
+//     std_Gender=" ";
+
+
+
+
+//with constructor
+//     constructor(RollNo, Name, Email, Mobile,Dept,Gender) {
+//         this.std_RollNo = RollNo;
+//         this.std_Name = Name;
+//         this.std_EmailId = Email;
+//         this.std_MobileNo = Mobile;
+//         this.std_Dept=Dept;
+//         this.std_Gender=Gender;
+//     }
+
+
+//     Class(){
+//         console.log(`RollNo : ${this.std_RollNo} Name : ${this.std_Name} EmailId : ${this.std_EmailId} MobileNo : ${this.std_MobileNo} Department : ${this.std_Dept} Gender : ${this.std_Gender} ... InFormation...Ok`);
+
+
+//     }
+// }
+
+
+// let MyClasses =new Student(1,"Swapnil","swapnil712@gamil.com",9359071566,"Computer Science","male");
+// MyClasses.Class();
+// //RollNo : 1 Name : Swapnil EmailId : swapnil712@gamil.com MobileNo : 9359071566 Department : Computer Science Gender : male ... InFormation...Ok
+// console.log(MyClasses);
+
+
+// Student {
+//   std_RollNo: 1,
+//   std_Name: 'Swapnil',
+//   std_EmailId: 'swapnil712@gamil.com',
+//   std_MobileNo: 9359071566,
+//   std_Dept: 'Computer Science',
+//   std_Gender: 'male'
+// }
+
+
+// class Student {
+
+
+//     std_RollNo = 0;
+//     std_Name = " ";
+//     std_EmailId = " ";
+//     std_MobileNo = 0;
+//     std_Dept=" ";
+//     std_Gender=" ";
+
+
+
+
+//     //without contructor
+//     InFormation(RollNo, Name, Email, Mobile,Dept,Gender){
+//         this.std_RollNo = RollNo;
+//         this.std_Name = Name;
+//         this.std_EmailId = Email;
+//         this.std_MobileNo = Mobile;
+//         this.std_Dept=Dept;
+//         this.std_Gender=Gender;
+//     }
+
+
+
+
+//     Class(){
+//         console.log(`RollNo : ${this.std_RollNo} Name : ${this.std_Name} EmailId : ${this.std_EmailId} MobileNo : ${this.std_MobileNo} Department : ${this.std_Dept} Gender : ${this.std_Gender} ... InFormation...Ok`);
+
+
+//     }
+// }
+
+
+// let MyClasses =new Student();
+// MyClasses.InFormation(1,"Swapnil","swapnil712@gamil.com",9359071566,"Computer Science","male")
+// MyClasses.Class();
+//RollNo : 1 Name : Swapnil EmailId : swapnil712@gamil.com MobileNo : 9359071566 Department : Computer Science Gender : male ... InFormation...Ok
+
+
+// class Student{
+//     hello(){
+//         console.log("Hi Swapnil...");
+
+
+//     }
+// }
+// class Student2 extends Student{
+
+
+//     hello1(){
+//         console.log("Sutkar Is Back...");
+
+
+//     }
+// }
+
+
+
+
+// let Call=new Student2();
+// Call.hello();//Hi Swapnil...
+
+
+// let Call1=new Student2();
+// Call1.hello1();//Sutkar Is Back...
+
+
+
+
+// class Student{
+//     hello(){
+//         console.log("Sutkar Is Back...");
+//     }
+// }
+// class Student2 extends Student{
+
+
+
+
+// }
+
+
+
+
+// let Call=new Student2();
+// Call.hello();//Sutkar Is Back...
+
+
+
+
+// class Person {
+//     name = "";
+//     age= 0;
+//     setDetails(nameOfPerson, ageOfPerson) {
+//         this.name = nameOfPerson;
+//         this.age = ageOfPerson;
+//     }
+//     printInformation() {
+//         console.log("Name Of Person is " + this.name + " Age is " + this.age);
+//     }
+// }
+// class Employee extends Person {
+//     employeeId= 0;
+//     salary = 0;
+//     setEmployeeDetails(e_id, salary) {
+//         this.employeeId = e_id;
+//         this.salary = salary;
+//     }
+//     printEmployeeInformation() {
+//         console.log(this.name + " " + this.age + " " + this.employeeId + " " + this.salary)
+//     }
+// }
+// var obj = new Employee();
+// obj.setDetails("Swapnil", 21);
+// obj.setEmployeeDetails(712, 200000);
+// obj.printEmployeeInformation();
+//Swapnil 21 712 200000
+
+
+
+
+
+
+//// Super method
+
+
+// class Person {
+//     name = "";
+//     age = 0;
+//     constructor(nameOfPerson, ageOfPerson) {
+//         this.name = nameOfPerson;
+//         this.age = ageOfPerson;
+//     }
+//     printInformation() {
+//         console.log("Name Of Person is " + this.name + " Age is " + this.age);
+//     }
+// }
+// class Employee extends Person {
+//     constructor(name, age) {
+//         super(name, age);
+//     }
+// }
+// var obj = new Employee("Sam", 21);
+// obj.printInformation();//Name Of Person is Sam Age is 21
+
+
+// Polymorphism - Methods can behave differently based on the object.
+
+
+// class Animal1 {
+//     speak() {
+//         console.log('Animal speaks...');
+//     }
+// }
+
+
+// class Dog1 extends Animal1 {
+//     bark() {
+//         console.log('barking...');
+//     }
+
+
+//     speak() {
+//         console.log('dog barks...');
+//     }
+// }
+
+
+// const dog1 = new Dog1();
+// dog1.speak(); // dog barks...
+// dog1.bark();//barking...
+
+
+// const animal = new Animal1();
+// animal.speak(); // Animal speaks...
+
+
+// class Student {
+//     ClassMate() {
+//         console.log("Hi Swapnil...");
+//     }
+// }
+// class Roometa extends Student{
+//     vishal() {
+//         console.log("Chotya...");
+
+
+//     }
+//     shankar() {
+//         console.log("Swap...nya");
+
+
+//     }
+// }
+
+
+// let call =new Roometa();
+// call.shankar();//Swap...nya
+// call.vishal();//Chotya...
+
+
+// let call1=new Student();
+// call1.ClassMate()//Hi Swapnil...
+
+
+
+
+// class Addition{
+//     Action(x,y) {
+//         return x + y ;
+//     }
+// }
+
+
+// class Sub extends Addition{
+//     Action(x,y) {
+//         return x - y ;
+//     }
+// }
+
+
+// class Multiple extends Addition{
+//     Action(x,y) {
+//         return x * y ;
+//     }
+// }
+
+
+// let MyMulti=new Multipal();
+// let result=MyMulti.Action(15,5);
+// console.log(result);//75
+
+
+// let MyAdd=new Addition();
+// let result1=MyAdd.Action(700,12);
+// console.log(result1);//712
+
+
+// let MySub=new Sub();
+// let result2=MySub.Action(1000,288);
+// console.log(result2);//712
+
+
+
+
+// let num=[10,20,30];
+// let total=num.reduce((sum,num)=> sum + num,0);
+// console.log(total);
+// //60
+
+
+// for(let n=0;n<arr.length;n++){
+//     result=result+arr[n];
+// }
+// console.log(result);//712
+
+
+
+
+// 1.Rest Parameters :
+// Syntax
+// three dots(...)
+
+
+// function sum(...numbers) {
+//     return numbers.reduce((total, num) => total + num, 0);
+// }
+
+
+// console.log(sum(1, 2, 3, 4, 5));//15
+
+
+//2.Spread operator:
+// let arr1 = [1,2];
+// let arr2 = [3,4];
+// let arr3 = [...arr1,...arr2];
+// console.log(arr3);//[ 1, 2, 3, 4 ]
+
+
+
+
+// const obj = { a: 1, b: 2 };
+// const obj1 = { b: 1, c: 3 };
+// const obj2 = { a: 0, ...obj, ...obj1, d: 4, c: 5 };
+
+
+// // const obj2 = { a: 0, a: 1, b: 2, b: 1, c: 3, d: 4, c: 5 };
+// // obj2 = { a: 1, b: 1, c: 5, d: 4 }
+// console.log(obj2);
+
+
+
+
+
+
+/*
+ES6+ Features:
+ES6 (ECMAScript 2015) introduced new syntax and features to JavaScript to make it more modern and developer-friendly. Later updates (ES7, ES8, etc.) added even more features.
+*/
+
+
+// Let and Const (vs var):
+
+
+// Block-scoped variable declarations.
+// Replaced var for better scope management.
+//let x = 10; // Can be reassigned
+//const y = 20; // Cannot be reassigned
+
+
+// Arrow Functions:
+// Concise syntax for writing functions.
+// Does not have its own this.
+// const greet = () => console.log("Hello, ES6+");
+
+
+// Template Literals:
+// Multi-line strings and string interpolation.
+// const name23 = "Nikhil";
+// console.log(`Hello, ${name23}!`);
+
+
+// Destructuring:
+// Extract values from arrays/objects into variables.
+// const [a, b] = [1, 2];
+// const { x1, y1 } = { x1: 10, y1: 20 };
+
+
+// Default Parameters:
+// Assign default values to function parameters.
+//const multiply = (a, b = 1) => a * b;
+
+
+// Spread and Rest Operators:
+
+
+// Spread (...): Expands arrays or objects.
+// Rest (...): Collects arguments into an array.
+// const arr = [1, 2, 3];
+// const copy = [...arr];
+// const sum = (...args) => args.reduce((a, b) => a + b);
+
+
+// // Classes:
+// // Introduced in ES6 for Object-Oriented Programming.
+// class Person {
+//     constructor(name) {
+//         this.name = name;
+//     }
+//     greet() {
+//         console.log(`Hello, ${this.name}`);
+//     }
+// }
+
+
+// // Promises and Async/Await: For asynchronous operations.
+// const fetchData = async () => {
+//     const data = await fetch('https://api.example.com');
+//     console.log(data);
+// };
+
+
+// // Modules - Use import and export for modular programming.
+// export const greet1 = () => console.log("Hello!");
+
+
+// //Another file syntax
+// import { greet1 } from "./features.js";
+
+
+// greet1();
+
+
+
+
+// // Symbol Data Type -
+// // Unique and immutable primitive data type
+// // Created using Symbol() function
+// // Guaranteed to be unique, even with the same description
+// const sym1 = Symbol('description');
+// const sym2 = Symbol('description');
+
+
+// console.log(sym1.description, sym2.description);
+// console.log(sym1 == sym2);
+
+
+// // Use cases
+// const ID = Symbol('id');
+// const user = {
+//     name: 'John',
+//     [ID]: 123  // Using Symbol as a unique identifier
+//     // Uses the value of ID (a Symbol) as the key
+// };
+
+
+// console.log(user.name);
+// console.log(user['name']);
+
+
+// console.log(user.ID); // undefined (no property named 'ID')
+// console.log(user[ID]); // 123 (accesses the property with the Symbol key)
+
+
+// /*
+// Key Characteristics
+
+
+// Cannot be accidentally created
+// Used as unique object keys
+// Not enumerable in for...in loops
+// Helpful for creating non-string property keys
+
+
+// Practical Applications
+
+
+// Creating unique object keys
+// Defining "hidden" properties
+// Creating non-string property keys
+// Preventing property name collisions
+// */
+
+
+
+
+// // Map & Set Data Structures
+// /*
+// Map
+
+
+// Key-value collection
+// Keys can be of any type
+// Maintains insertion order
+// Efficient key lookups
+// */
+
+
+// // creating a map
+// const userRoles = new Map();
+
+
+// // adding entries
+// userRoles.set('Nikhil', 'Admin');
+// userRoles.set('Diya', 'User');
+
+
+// // checking & retrieving
+// console.log(userRoles.has('Nikhil')); // true
+// console.log(userRoles.get('Diya')); // User
+
+
+// // Iterating
+// for(const [user, role] of userRoles) {
+//     console.log(`${user}: ${role}`);
+// }
+
+
+// // map size & deletion
+// console.log(userRoles.size); // 2
+// userRoles.delete('Diya');
+// console.log(userRoles);
+
+
+// /*
+// Set
+
+
+// Unique value collection
+// No duplicate values allowed
+// Fast lookup and removal
+//  */
+
+
+// // creating a set
+// const uniqueNums = new Set([1, 2, 3, 3, 4, 4, 5]);
+// console.log(uniqueNums);
+
+
+// // adding & checking
+// uniqueNums.add(6);
+// console.log(uniqueNums);
+// console.log(uniqueNums.has(3)); // true
+
+
+// // removing
+// uniqueNums.delete(2);
+// console.log(uniqueNums);
+
+
+// // set operations
+// const set1 = new Set([1, 2, 3]);
+// const set2 = new Set([3, 4, 5]);
+
+
+// // union
+// const union12 = new Set([...set1, ...set2]);
+// console.log(union12);
+
+
+// const union1 = set1.union(set2);
+// console.log(union1);
+
+
+// // intersection
+// const intersection21 = new Set([...set1].filter(x => set2.has(x)));
+// console.log(intersection21);
+
+
+// const intersection1 = set1.intersection(set2);
+// console.log(intersection 1);
+
+
+
+
+// // Best Practices
+// // Use Symbols for unique, non-string property keys
+// // Maps for key-value storage with complex keys
+// // Sets for unique value collections
+
+
+
+
+// // Special features
+
+
+// // exponential operator **
+// console.log(2 ** 3); // 8
+
+
+// // includes()
+// console.log([1, 2, 3].includes(2)); // true
+
+
+// // Object methods
+// // Object.values() & Object.entries() & Object.key()
+// const obj = { a: 1, b: 2 };
+// console.log(Object.values(obj)); // [1, 2]
+// console.log(Object.entries(obj)); // [['a', 1], ['b', 2]]
+// console.log(Object.keys(obj)); // ['a', 'b']
+
+
+// // Flat method
+// const nestedArray = [1, [2, 3], [4, [5, 6]]];
+// console.log(nestedArray.flat(2)); // [1, 2, 3, 4, 5, 6]
+// // depth: An optional parameter specifying how deep the flat() method should go while flattening the nested array. The default value is 1.
+
+
+// // Optional Chaining
+// const user12 = {};
+// console.log(user12?.address?.street); // undefined (no error)
+
+
+// // Nullish Coalescing (??)
+// const count = null;
+// console.log(count ?? 42); // 42
+
+
+// console.log(count || 42); // 42
+
+
+// // BigInt
+// const bigNumber = 1234567890123456789012345678901234567890n;
+
+
+// let xy = 1;
+
+
+// xy ||= 5;
+// // Purpose: Assigns 5 to xy if xy is False.
+// // False Values: In JavaScript, false, 0, '' (empty string), null, undefined, and NaN are considered falsy.
+// console.log(xy);
+
+
+// // equivalent code
+// if(!xy) {
+//     xy = 5;
+// }
+
+
+// xy &&= 10;
+// // Purpose: Assigns 10 to x if x is truthy.
+// // Truthy Values: Any value that is not falsy is considered truthy.
+// console.log(xy);
+
+
+// //equivalent code
+// if(xy) {
+//     xy = 10;
+// }
+
+
+// // Numeric Separators
+// const billion = 1_000_000_000; // More readable
+// console.log(billion);
+
+
+// // Finding last element
+// const array = [1, 2, 3, 4, 5];
+// console.log(array.findLast(x => x < 4)); // 3
+
+
+
+
+// // array-copy methods
+// // toSorted() - Returns a sorted copy of the array.
+// const arr3 = [3, 1, 2];
+// const sortedArr = arr3.toSorted();
+// const sortedArr1 = arr3.toSorted((a, b) => b - a);
+// console.log(sortedArr); // [1, 2, 3]
+// console.log(arr3);       // [3, 1, 2] (unchanged)
+
+
+// // toReversed() - Returns a reversed copy of the array.
+// const reversedArr = arr3.toReversed();
+// console.log(reversedArr);
+
+
+// // toSpliced()
+// // The toSpliced() method is a non-mutating version of the splice() method. It allows you to create a new array with the specified changes while leaving the original array unchanged.
+
+
+// // array.toSpliced(start, deleteCount, ...itemsToAdd)
+
+
+// const arr12 = [1, 2, 3, 4, 5];
+// const newArr = arr12.toSpliced(2, 2); // [1,2,5]
+// console.log(newArr);
+// console.log(arr12);
+
+
+// const newArr1 = arr12.toSpliced(1, 1, 'a', 'b');
+// console.log(newArr1);
+
+
+// arr12.splice(2, 2);
+// console.log(arr12);
+
+
+// Asynchronous JavaScript refers to the ability of JavaScript to perform tasks without blocking the execution of other code.
+// This feature is crucial for improving the performance and responsiveness of applications, especially when dealing with tasks like fetching data from a server, reading files, or executing timers.
+
+
+// Sync vs Async
+
+
+
+
+// console.log('async operation 1');
+// setTimeout(() => {
+//     console.log('async operation 2');
+// }, 2000); // 1000ms = 1s
+// console.log('async operation 3');
+
+
+
+
+
+
+//Sync
+
+
+// console.log(" Sync : 1) Hi...Swapnil");
+// console.log(" Sync : 2)  Ye..! Swap...nya");
+// console.log(" Sync : 3) Chotya...");
+
+
+//Async
+
+
+// console.log(" ASync : 1) Hi...Swapnil");
+// setTimeout(()=>{
+//     console.log(" ASync : 2)  Ye..! Swap...nya");
+// },5000);//5000ms = 5s
+// console.log(" ASync : 3) Chotya...");
+
+
+
+
+// Callbacks
+// A callback is a function passed into another function as an argument.
+// Oldest method of handling asynchronous operations
+// Can lead to "callback hell" with nested operations
+// Limited error handling
+
+
+// function add(x,y,callback) {
+//     console.log(x + y);
+//     callback();
+
+
+// }
+// function sayHello() {
+//     console.log("Hi Swapnil...");
+
+
+// }
+
+
+
+
+// add(10,2,sayHello);
+// //12
+// //Hi Swapnil...
+
+
+
+
+// function finalAmount(totalAmount, discount, callBack) {
+//     var finalAmount = totalAmount - discount;
+//     console.log(finalAmount);
+//     callBack();
+// }
+// finalAmount(1000, 288, function () {
+//     console.log("Order Placed successfully");
+// });
+
+
+// 712
+// Order Placed successfully
+
+
+
+
+// function getAllProducts(callBack) {
+//     //get data from backend server which is taking 2 sec.
+//     callBack([{ productName: "Mobile", active: false }, { productName: "Laptop", active: true }])
+// }
+// getAllProducts(function (products) {
+//     var filteredProducts = products.filter((el) => el.active);
+//     console.log(filteredProducts);
+// });
+
+
+// //false =false=[];
+// //true=true={ getData}
+// //[ { productName: 'Laptop', active: true } ]
+
+
+//useCallback
+
+
+
+
+
+
+// fatchData(1,(error,user)=>{
+//       if(error) {
+//         console.log('Error fetching user: ', error);
+//     } else {
+//         console.log('user: ', user);
+//     }
+// })
+
+
+
+
+// function Data(userId, callback) {
+//     setTimeout(() => {
+//         if (userId) {
+//             const user = {
+//                 id: userId,
+//                 name:"Swapnil Sutkar",
+//                 emailId:"swap@712gmail.com"
+//             };
+
+
+//             callback(null,user)
+//         }else{
+//         callback(new Error('Invalid User ID'));
+
+
+//         }
+//     }, 4000)
+// }
+// Data(1, (error, user) => {
+//     if(error) {
+//         console.log('Error fetching user: ', error);
+//     } else {
+//         console.log('user: ', user);
+//     }
+// });
+
+
+//user:  { id: 1, name: 'Swapnil Sutkar', emailId: 'swap@712gmail.com' }
+
+
+
+
+// Promise:
+//An object representing the eventual completion or failure of an asynchronous operation.
+// * Introduced to solve callback limitations
+// * Provides cleaner chaining of asynchronous operations
+// * Has three states: pending, fulfilled, rejected
+// * Allows .then() and .catch() for handling results and errors
+
+
+// function DataPromise(UserId) {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (UserId) {
+//                 const user = {
+//                     id: UserId,
+//                     name: "Swapnil Sutkar",
+//                     email: "swapnil@gamil.com",
+//                 };  
+//                 resolve(user);
+//             }else{
+//                 reject(new Error("Invalid User ID"));
+//                 // callback(new Error('Invalid User ID'), null);
+//             }
+//         }, 4000)
+//     });
+// }
+
+
+// DataPromise(1)
+// .then((result)=>{
+//      // resolve
+//     console.log("Result : ",result);
+//     // DataPromise(1)
+// })
+// .catch((error)=>{
+//      // reject
+//     console.log("Error : ",error);
+// })
+// .finally(()=>{
+//      // optional
+//      console.log("task finished...");
+// });
+
+
+// Result :  { id: 1, name: 'Swapnil Sutkar', email: 'swapnil@gamil.com' }
+// task finished...
+
+
+
+
+// // Promise.all()
+
+
+// Promise.all([
+//   DataPromise(1),
+//   DataPromise(2),
+//   DataPromise(3),
+// ])
+//   .then((results) => {
+//     console.log("results: ", results);
+//   })
+//   .catch((error) => {
+//     console.log("error: ", error);
+//   });
+// .finally(()=>{
+//      // optional
+//      console.log("task finished...");
+// });
+
+
+// results:  [
+//   { id: 1, name: 'Swapnil Sutkar', email: 'swapnil@gamil.com' },
+//   { id: 2, name: 'Swapnil Sutkar', email: 'swapnil@gamil.com' },
+//   { id: 3, name: 'Swapnil Sutkar', email: 'swapnil@gamil.com' }
+// ]
+// task finished...
+
+
+
+
+// async/await
+// async and await make handling promises easier and provide a synchronous-looking syntax.
+// * Syntactic sugar over Promises
+// * Makes asynchronous code look and behave more like synchronous code
+// * Uses try/catch for error handling
+// * Allows sequential async operations with clean syntax
+
+
+
+
+
+
+// function DataPromise(UserId) {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (UserId) {
+//                 const user = {
+//                     id: UserId,
+//                     name: "Swapnil Sutkar",
+//                     email: "swapnil@gamil.com",
+//                     mobile: 9359071566
+//                 };
+//                 resolve(user);
+//             } else {
+//                 reject(new Error("Invalid User ID"))
+//             }
+
+
+//         }, 3000)
+//     })
+
+
+// }
+
+
+
+
+// async function asyncTaskOperation() {
+//     try {
+//         const result1 = await DataPromise(1);
+//         console.log(result1);
+
+
+//         const result2 = await DataPromise(2);
+//         console.log(result2);
+
+
+//         const result3 = await DataPromise(3);
+//         console.log(result3);
+
+
+//         return true;
+//     }
+//     catch (error) {
+//         console.log(error);
+//         throw new Error('error fetching user');
+
+
+//     }
+// }
+
+
+//call Method 1
+// asyncTaskOperation();
+
+
+//call Method 2
+
+
+// asyncTaskOperation()
+//   .then((result) => {
+//     console.log('result: ', result);
+//   })
+//   .catch((e) => {
+//     console.log('error: ', e);
+//   });
+
+
+//output
+
+
+//3s time
+
+
+// {
+//   id: 1,
+//   name: 'Swapnil Sutkar',
+//   email: 'swapnil@gamil.com',
+//   mobile: 9359071566
+// }
+// {
+//   id: 2,
+//   name: 'Swapnil Sutkar',
+//   email: 'swapnil@gamil.com',
+//   mobile: 9359071566
+// }
+// {
+//   id: 3,
+//   name: 'Swapnil Sutkar',
+//   email: 'swapnil@gamil.com',
+//   mobile: 9359071566
+// }
+
+
+
+
+/////////////////////////////////////////////
+
+
+
+
+// Hoisting is Javascript interpreter's behaviour
+// -it will move all the function and variables declarations to the top of current scope.(i.e
+// variables and function declarations are put into the memory during
+// compilation phase)
+// -If variables and function declared inside the function then they are moved to the top of
+// functions
+// -in Javascript var and functions are fully hoisted means variables declared with var keyword
+// are hoisted and assigned undefined value to them.
+// hence before declaration if we use var variables then we get undefined values.
+
+
+
+
+
+
+// sayHello("Hello Everyone");
+// function sayHello(message) {
+//     console.log(message);
+// }
+
+
+
+
+
+
+// console.log(x); // undefined..only declarations can be hoisted.
+// var x = 10 ;
+// console.log(x); // 10
+
+
+
+
+// call
+// -----
+// ->using call we can borrow the function from one object and we can execute that function with
+// any object.
+// ->using call we can execute any function with the object.
+// in below ex we want to calculate the total price of product.
+
+
+// let product1 = {
+//     productName: "Mobile",
+//     price: 20000,
+//     quantity: 2,
+//     total: function () {
+//         return this.price * this.quantity;
+//     }
+// }
+// var totalPriceOfProduct1 = product1.total();
+// console.log(totalPriceOfProduct1);
+// let product2 = {
+//     productName: "Samsung TV",
+//     price: 30000,
+//     quantity: 2,
+// }
+// var finalPriceOfProduct2 = product1.total.call(product2)
+// console.log(finalPriceOfProduct2);
+// let product3 = {
+//     productName: "Table",
+//     price: 5000,
+//     quantity: 5
+// }
+
+
+
+
+
+
+// var finalOfP3 = product1.total.call(product3);
+// console.log(finalOfP3)
+
+
+
+
+// let product1 = {
+// productName : "Mobile",
+// price:20000,
+// quantity:2,
+// }
+// function total(discount){
+// return (this.price * this.quantity) - discount ;
+// }
+// var p1 = total.call(product1,100);
+// console.log(p1);
+// let product2 = {
+// productName : "Washing Machine",
+// price:30000,
+// quantity:2,
+// }
+// var p2 = total.call(product2,50);
+// console.log(p2);
+
+
+
+
+// apply method
+// -----------------------
+// -it is same as call method
+// -we can pass function parameters as array of arguments
+
+
+
+
+// let product1 = {
+//     productName: "Mobile",
+//     price: 20000,
+//     quantity: 2,
+// }
+// function total(discount, message) {
+//     console.log(message);
+//     return (this.price * this.quantity) - discount;
+// }
+// var p1 = total.apply(product1, [100, "Welcome"]);
+// console.log(p1);
+// let product2 = {
+//     productName: "Washing Machine",
+//     price: 30000,
+//     quantity: 2,
+// }
+// var p2 = total.apply(product2, [50, "Good Morning"]);
+// console.log(p2);
+
+
+
+
+//bind
+// --------------
+// -unlike call,apply bind doesn't call/run the method rather it will bind function with object
+// and returns the copy of that function.
+// -we can execute that function later.
+// in below ex bind return the function f1 and we can execute f1 function later as per the
+// requirement
+
+
+// let product1 = {
+//     productName: "Mobile",
+//     price: 20000,
+//     quantity: 2,
+// }
+// function total(discount, message) {
+//     console.log(message);
+//     return (this.price * this.quantity) - discount;
+// }
+// var f1 = total.bind(product1, 100, "Good Morning");
+// var p1Result = f1();
+// console.log(p1Result);
+// let product2 = {
+//     productName: "Washing Machine",
+//     price: 20000,
+//     quantity: 3,
+// }
+// var f2 = total.bind(product1, 100, "Good Morning");
+// var res = f2();
+// console.log(res);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//7/1/2026
+
+
+// class BankAccount {
+//     #balance = 0; // private property
+
+
+//     deposit(amount) {
+//         this.#balance += amount; // this.balance = this.#balance + amount
+//     }
+
+
+//     getBalance() {
+//         return this.#balance;
+//     }
+// }
+
+
+// const account = new BankAccount();
+
+
+// console.log("Initial Balance:", account.getBalance());
+
+
+// // Deposit after 2 seconds
+// setTimeout(() => {
+//     account.deposit(1000);
+//     console.log("Balance after deposit:", account.getBalance());
+// }, 5000);
+
+
+// Initial Balance: 0
+// Balance after deposit: 1000
+
+
+
+
+
+
+
+
+// let savings = 0;
+// const target = 500; // Target savings amount
+
+
+// while (savings < target) {
+//   savings += 100; // Adding money
+//   console.log(`Current savings: $${savings}`);
+// }
+// console.log("Target reached!");
+
+
+
+
+
+
+// let savings = 0;
+// const target = 500; // Target savings amount
+
+
+// const intervalId = setInterval(() => {
+//     savings += 100; // Adding money
+//     console.log(`Current savings: ${savings}`);
+
+
+//     if (savings >= target) {
+//         console.log("Target reached!");
+//         clearInterval(intervalId); // stop the timer
+//     }
+// }, 5000); // runs every 5 second
+// Current savings: 100
+// Current savings: 200
+// Current savings: 300
+// Current savings: 400
+// Current savings: 500
+// Target reached!
+
+
+
+
+
+
+
+
+
+
+
+
+// class BankAccount {
+//     constructor(initialBalance = 0) {
+//         this.balance = initialBalance;
+//     }
+
+
+//     deposit(amount) {
+//         if(amount <= 0) {
+//             console.log('Deposit amount must be greater than zero');
+//             return;
+//         }
+//         this.balance += amount; // this.balance = this.balance + amount
+//         console.log(`Deposited: ${amount}, New Balance: ${this.balance}`);
+//     }
+
+
+//     withdraw(amount) {
+//         if(amount <= 0) {
+//             console.log('Withdrawal amount must be greater than zero');
+//             return;
+//         }
+
+
+//         if(amount > this.balance) {
+//             console.log('Insufficient funds for withdrawal');
+//             return;
+//         }
+
+
+//         this.balance -= amount; // this.balance = this.balance - amount
+//         console.log(`Withdraw: ${amount}, New Balance: ${this.balance}`);
+//     }
+
+
+//     displayBalance() {
+//         console.log(`Current Balance: ${this.balance}`);
+//     }
+// }
+
+
+// // usage
+// const myAccount = new BankAccount(100);
+// myAccount.displayBalance();
+
+
+// myAccount.deposit(50);
+// myAccount.withdraw(30);
+
+
+// myAccount.withdraw(200);
+// myAccount.deposit(-1);
+
+
+// myAccount.displayBalance();
+
+
+
+
+// class BankAccount {
+//     constructor(initialBalance = 0) {
+//         this.balance = initialBalance;
+//     }
+
+
+//     deposit(amount) {
+//         if (amount <= 0) {
+//             console.log('Deposit amount must be greater than zero');
+//             return;
+//         }
+//         this.balance += amount;
+//         console.log(`Deposited: ${amount}, New Balance: ${this.balance}`);
+//     }
+
+
+//     withdraw(amount) {
+//         if (amount <= 0) {
+//             console.log('Withdrawal amount must be greater than zero');
+//             return;
+//         }
+
+
+//         if (amount > this.balance) {
+//             console.log('Insufficient funds for withdrawal');
+//             return;
+//         }
+
+
+//         this.balance -= amount;
+//         console.log(`Withdrawn: ${amount}, New Balance: ${this.balance}`);
+//     }
+
+
+//     displayBalance() {
+//         console.log(`Current Balance: ${this.balance}`);
+//     }
+// }
+
+
+// // usage
+// const myAccount = new BankAccount(100);
+
+
+// // Initial balance
+// setTimeout(() => {
+//     myAccount.displayBalance();
+// }, 500);
+
+
+// // Deposit after 1 second
+// setTimeout(() => {
+//     myAccount.deposit(50);
+// }, 1000);
+
+
+// // Withdraw after 2 seconds
+// setTimeout(() => {
+//     myAccount.withdraw(30);
+// }, 2000);
+
+
+// // Invalid withdrawal after 3 seconds
+// setTimeout(() => {
+//     myAccount.withdraw(200);
+// }, 3000);
+
+
+// // Invalid deposit after 4 seconds
+// setTimeout(() => {
+//     myAccount.deposit(-1);
+// }, 4000);
+
+
+// // Final balance after 5 seconds
+// setTimeout(() => {
+//     myAccount.displayBalance();
+// }, 5000);
+
+
+// Current Balance: 100
+// Deposited: 50, New Balance: 150
+// Withdrawn: 30, New Balance: 120
+// Insufficient funds for withdrawal
+// Deposit amount must be greater than zero
+// Current Balance: 120
+
+
+//Sync
+
+
+// console.log(" Sync : 1) Hi...Swapnil");
+// console.log(" Sync : 2)  Ye..! Swap...nya");
+// console.log(" Sync : 3) Chotya...");
+
+
+//Async
+
+
+// console.log(" ASync : 1) Hi...Swapnil");
+// setTimeout(()=>{
+//     console.log(" ASync : 2)  Ye..! Swap...nya");
+// },5000);
+// console.log(" ASync : 3) Chotya...");
+
+
+// Callbacks
+
+
+
+
+// function add(x, y, callBack) {
+//     console.log(x + y);
+//     callBack();
+// }
+
+
+// function sayHello(){
+//     console.log("Hi Chotya...");
+
+
+// }
+
+
+// add(700,12,sayHello);
+
+
+// 712
+// Hi Chotya...
+
+
+
+
+// function HDFC(amount,discount,callBack) {
+//     let HDFC=amount-discount;
+//     console.log(HDFC);
+//     callBack();
+// }
+// HDFC(1000,288,function(){
+//     console.log("New Balance successfully... ");
+
+
+// })
+// 712
+// New Balance successfully...
+
+
+// function getAllProducts(callBack) {
+//     callBack([{productName:"Mobile",active:true},{productName: "Laptop",active:false}]);  
+// }
+
+
+// getAllProducts(function(products){
+//     let part=products.filter((el)=>el.active);
+//     console.log(part);
+
+
+// });
+
+
+
+
+// function MyPersonal(UserId, callBack) {
+//     setTimeout(() => {
+//         if (UserId) {
+//             const user = {
+//                 id: UserId,
+//                 name: "Swapnil Sutkar",
+//                 emailId: "swap.712@gmail.com"
+//             };
+//             callBack(null, user);
+//         } else {
+//             console.log(new Error('Invalid User ID'));
+
+
+//         }
+//     }, 4000);
+// }
+
+
+
+
+// MyPersonal(1, (error, user) => {
+//     if (error) {
+//         console.log('Error fetching user: ', error);
+//     } else {
+//         console.log("user : ", user);
+
+
+//     }
+// });
+
+
+// user :  { id: 1, name: 'Swapnil Sutkar', emailId: 'swap.712@gmail.com' }
+
+
+
+
+
+
+// function MyPersonalPromise(UserId) {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (UserId) {
+//                 const user = {
+//                     id: UserId,
+//                     name: "Swapnil Sutkar",
+//                     emailId: "swap.712@gmail.com"
+//                 };
+//                 resolve(user);
+//             } else {
+//                 reject(new Error("Invalid User ID"));
+//             }
+//         }, 4000)
+//     });
+
+
+// }
+
+
+
+
+// MyPersonalPromise(1)
+// .then((Result)=>{
+//     console.log("Result : ", Result);
+
+
+// })
+// .catch((error)=>{
+//     console.log("Error : ",error);
+// })
+// .finally(()=>{
+//     console.log("task finished...");
+
+
+// })
+
+
+
+
+// // Promise.all()
+
+
+// Promise.all([
+//    MyPersonalPromise(1),
+//    MyPersonalPromise(2),
+// ])
+//     .then((results) => {
+//         console.log("results: ", results);
+//     })
+//     .catch((error) => {
+//         console.log("error: ", error);
+//     });
+
+
+
+
+
+
+// async/await
+
+
+// function MyPersonalPromise(UserId) {
+//     return new Promise((resolve, reject) => {
+//         setTimeout(() => {
+//             if (UserId) {
+//                 const user = {
+//                     id: UserId,
+//                     name: "Swapnil Sutkar",
+//                     emailId: "swap.712@gmail.com"
+//                 };
+//                 resolve(user);
+//             } else {
+//                 reject(new Error("Invalid User ID"));
+//             }
+//         }, 4000)
+//     });
+
+
+// }
+
+
+
+
+// async function asyncTaskOperation() {
+//     try {
+//         const Result = await MyPersonalPromise(1);
+//         console.log("Result : ",Result );
+
+
+//         const Result1 = await MyPersonalPromise(2);
+//         console.log("Result 1 : ",Result1 );
+
+
+//         const Result2 = await MyPersonalPromise(3);
+//         console.log("Result 2 : ",Result2 );
+//         console.log("task finished...");
+//     }
+//     catch (error) {
+//         console.log(error);
+//       throw new Error("error fetching user");
+     
+
+
+//     }
+// }
+
+
+// asyncTaskOperation();
+
+
+//5s time
+
+
+// Result :  { id: 1, name: 'Swapnil Sutkar', emailId: 'swap.712@gmail.com' }
+// Result 1 :  { id: 2, name: 'Swapnil Sutkar', emailId: 'swap.712@gmail.com' }
+// Result 2 :  { id: 3, name: 'Swapnil Sutkar', emailId: 'swap.712@gmail.com' }
+
+
+
+// function great(message:string){
+//     console.log(message);
+// }
+
+// great("swapnil");
+
+
+
+// function great1(){
+//     console.log("Hi Swapnil");
+// }
+
+// great1();
+
+
+// function age(age: number) {
+//     if (age >= 18) {
+//         console.log("you are eligible for voting");
+//     } else {
+//         console.log("you are eligible not  for voting");
+//     }
+// }
+
+
+// age(15);
+
+
+
+// function test(arr:number[]){
+//     for(let i=0;i<arr.length;i++){
+//         if(arr[i]%2==0){
+//             console.log(arr[i] +  " This Is A Even Number... ");
+//         }else{
+//              console.log(arr[i] +  " This Is A Odd Number... ");
+//         }
+//     }
+// }
+
+
+// test([10,5,2,16,29]);
+
+
+
+// let sums=[10,5,26,34];
+// let sum=sums.filter(sum=>sum%2==0);
+// console.log(sum);
+
+
+// function add(x:number,x1:number){
+//     return x +x1;
+// }
+
+// console.log(add(5,12));
+
+
+// let savings=100;
+// const target=500;
+
+// while(savings<target){
+//     savings += 100;
+//     console.log(`Current Savings Money ${savings}`);
+// }
+
+
+// let arr=[2,3,1,0,5,6,9,8,7,4];
+// arr.sort();
+// console.log(arr);
+
+
+// class message{
+//     dispaly(){
+//         console.log("hi swapnil");
+//     }
+// }
+
+// let dis =new message();
+// dis.dispaly();
+
+
+// class student {
+//     private name: string;
+
+//     constructor(name: string) {
+//         this.name = name;
+//     }
+
+//     getName(){
+//         return this.name;
+//     }
+//     setName(newName:string){
+//         this.name.newName;
+//     }
+
+// }
+
+// let Mystudent=new student("swapnil");
+// console.log(Mystudent.getName());
+// Mystudent.setName("shankar");
+// console.log(Mystudent.getName());
+
+
+// class BankAccount{
+//     #balance=0;
+
+
+//     deposit(amount){
+//         this.#balance += amount;
+//     }
+
+
+//     getBalance(){
+//         return this.#balance;
+//     }
+// }
+
+
+// let Account=new BankAccount();
+// Account.deposit(100);
+// console.log(Account.getBalance())
+
+// class person{
+//     name:string="Swapnil Sutkar"
+
+//     show(){
+//         console.log("person is show...");
+//     }
+// }
+
+// class student extends person{
+//     age:number=21
+//     display(){
+//         console.log(this.name);
+//         console.log(this.age);
+//     }
+// }
+
+
+// let Myperson=new student();
+// Myperson.show();
+// Myperson.display();
+
+
+
+// class Person {
+//     name: string = "";
+//     age: number = 0;
+//     constructor(nameOfPerson: string, ageOfPerson: number) {
+//         this.name = nameOfPerson;
+//         this.age = ageOfPerson;
+//     }
+// }
+// class Employee extends Person {
+//     employeeId: number = 0;
+//     constructor(name: string, age: number, empl_id: number) {
+//         super(name, age);
+//         this.employeeId = empl_id;
+//     }
+//     printEmployeeDetails() {
+//         console.log("Name Of Person is " + this.name + " Age is " + this.age + " Employee Id is "
+//             + this.employeeId);
+//     }
+// }
+// var obj = new Employee("Sam", 40, 1);
+// obj.printEmployeeDetails();
+
+// interface IProduct {
+//     productName: string;
+//     price: number;
+//     quantity: number;
+//     total(): number;
+//printProductDetails(): void
+    
+// }
+
+// class Product implements IProduct {
+//     productName = "";
+//     price = 0;
+//     quantity = 0;
+//     rating = 0;
+//     constructor(p_name: string, price: number, quantity: number) {
+//         this.productName = p_name;
+//         this.price = price;
+//         this.quantity = quantity;
+//     }
+//     setRating(rating: number) {
+//         this.rating = rating;
+//     }
+//     total() {
+//         return this.price * this.quantity;
+//     }
+//     printProductDetails() {
+//         console.log(this.productName + " " + this.price + " " + this.rating);
+//     }
+// }
+// var productObj = new Product("Mobile", 20000, 2);
+// console.log(productObj);
+
+// class Animal1 {
+//     speak() {
+//         console.log('Animal speaks...');
+//     }
+// }
+
+
+// class Dog1 extends Animal1 {
+//     bark() {
+//         console.log('barking...');
+//     }
+
+
+//     speak() {
+//         console.log('dog barks...');
+//     }
+// }
+
+// const dogs=new Dog1();
+// dogs.speak();
+// dogs.bark();
+
+// const Ani=new Animal1();
+// Ani.speak();
+
+
+// interface ILoan {
+//     loanAmount: number;
+//     tenure: number;
+//     rateofInterest: number;
+//     loanPurpose?: string;
+//     getRateOfInterest(): number;
+//     printLoanDetails(): void;
+// }
+// abstract class LoanMember implements ILoan {
+//     loanAmount = 10000;
+//     tenure = 24;
+//     abstract rateofInterest: number;
+//     abstract getRateOfInterest(): number;
+//     printLoanDetails() {
+//         console.log(this.loanAmount + " " + this.tenure);
+//     }
+// }
+// class LoanHolder extends LoanMember {
+//     rateofInterest: number = 10;
+//     getRateOfInterest(): number {
+//         // business logic
+//         return this.rateofInterest;
+//     }
+// }
+// var obj = new LoanHolder();
+// obj.printLoanDetails();
+
+
+
+
+
+
+//18/1/2026
+
+// class Car{
+//     constructor(brand,colar) {
+//         this.brand=brand;
+//         this.colar=colar;
+//     }
+
+//     display(){
+//         console.log(`Drive ${this.brand} which if of ${this.colar} color`);
+
+//     }
+// }
+
+// let MyCar=new Car("Tata","Red");
+// MyCar.display();
+
+
+// class Message{
+//     Message="swapnil sutkar"
+
+//     display(){
+//         console.log(this.Message);
+
+//     }
+// }
+
+// let MyMessage=new Message();
+// MyMessage.display();
+
+
+// class personal {
+//     fn = " ";
+//     ln = '';
+//     age = 0;
+
+//     set(fN, lN, Age) {
+//         this.fn = fN;
+//         this.ln = lN;
+//         this.age = Age;
+//     }
+
+//     print(){
+//         console.log(`My Name Is ${this.fn} And Last  ${this.ln} Age = ${this.age}`);
+        
+//     }
+// }
+
+
+// let Myperson =new personal();
+// Myperson.set("Swapnil","sutkar",21);
+// Myperson.print();
+
+
+
+// class personal {
+//     fn = " ";
+//     ln = '';
+//     age = 0;
+
+//     constructor(fN, lN, Age) {
+//         this.fn = fN;
+//         this.ln = lN;
+//         this.age = Age;
+//     }
+
+//     print(){
+//         console.log(`My Name Is ${this.fn} And Last  ${this.ln} Age = ${this.age}`);
+        
+//     }
+// }
+
+
+// let Myperson =new personal("Swapnil","Sutkar",22);
+// Myperson.print();
+
+
+// Encapsulation
+
+
+
+// class student {
+//     private name: string;
+
+//     constructor(name: string) {
+//         this.name = name;
+//     }
+
+//     getName(){
+//         return this.name;
+//     }
+//     setName(newName:string){
+//         this.name.newName;
+//     }
+
+// }
+
+// let Mystudent=new student("swapnil");
+// console.log(Mystudent.getName());
+// Mystudent.setName("shankar");
+// console.log(Mystudent.getName());
+
+
+// class BankAccount{
+//     #balance=0;
+
+
+//     deposit(amount){
+//         this.#balance += amount;
+//     }
+
+
+//     getBalance(){
+//         return this.#balance;
+//     }
+// }
+
+
+// let Account=new BankAccount();
+// Account.deposit(100);
+// console.log(Account.getBalance())
+
+
+// Inheritance
+
+// class person{
+//     name="Swapnil Sutkar";
+
+//     show(){
+//         console.log("person is show...");
+//     }
+// }
+
+// class student extends person{
+//     age=21;
+//     display(){
+//         console.log(this.name);
+//         console.log(this.age);
+//     }
+// }
+
+
+// let Myperson=new student();
+// Myperson.show();
+// Myperson.display();
+
+
+// class Person {
+//     name= "";
+//     age= 0;
+//     constructor(nameOfPerson, ageOfPerson) {
+//         this.name = nameOfPerson;
+//         this.age = ageOfPerson;
+//     }
+// }
+// class Employee extends Person {
+//     employeeId = 0;
+//     constructor(name, age, empl_id) {
+//         super(name, age);
+//         this.employeeId = empl_id;
+//     }
+//     printEmployeeDetails() {
+//         console.log("Name Of Person is " + this.name + " Age is " + this.age + " Employee Id is "
+//             + this.employeeId);
+//     }
+// }
+// var obj = new Employee("swapnil", 22, 1);
+// // obj.printEmployeeDetails();
+
+
+// class personal{
+//     name=" ";
+//     age=0;
+
+//     constructor(N,A) {
+//         this.name=N;
+//         this.age=A;
+//     }
+// }
+
+// class student extends personal{
+//     constructor(N,A) {
+//         super(N,A);
+//     }
+//         print(){
+//         console.log("Name Of Person is " + this.N + " Age is " + this.A);
+        
+//     }
+// }
+
+// let obj=new student("swapnil",22);
+// obj.print();
+
+
+// class personal{
+//     name='';
+//     age=0;
+
+//     constructor(NameOf,AgeOf) {
+//         this.name=NameOf;
+//         this.age=AgeOf;
+//     }
+// }
+
+// class Employee extends personal{
+//     emp_id
+//     constructor(NameOf,AgeOf,Emp_id) {
+//         super(NameOf,AgeOf);
+//         this.emp_id=Emp_id;
+//     }
+
+//     printIn(){
+//         console.log(" My Name Is "  +  this.name  +  " My Age Is"  +  this.age  +  " And Emp_id"  +  this.emp_id);
+        
+//     }
+// }
+
+// let My=new Employee("swapnil",22,712);
+// My.printIn();
+
+
+// class Class{
+//   sound(){
+//       console.log("Swapnil Sutkar");
+//   }
+    
+// }
+
+// class classmate extends Class{
+//     sound(){
+//       console.log(" Swapnil...");
+//   }
+// }
+
+// class roomment extends Class{
+//     sound(){
+//       console.log(" Swap nya...");
+//   }
+// }
+
+// let a=new Class();
+// let b=new classmate();
+// let c=new roomment();
+
+// a.sound();
+// b.sound();
+// c.sound();
+
+
+
+
+

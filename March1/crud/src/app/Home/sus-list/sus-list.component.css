@@ -1,0 +1,74 @@
+/* Page background */
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Container card */
+.container{
+    background:#ffffff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Table styling */
+.table{
+    border-radius:10px;
+    overflow:hidden;
+}
+
+/* Table header */
+.table thead{
+    background:linear-gradient(45deg,#36d1dc,#5b86e5);
+    color:white;
+    text-align:center;
+}
+
+/* Table cells */
+.table td{
+    text-align:center;
+    vertical-align:middle;
+}
+
+/* Row hover */
+.table tbody tr:hover{
+    background:#f2f6ff;
+    transition:0.3s;
+}
+
+/* Buttons */
+.btn{
+    border-radius:6px;
+    padding:6px 14px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+/* Add User button */
+.btn-primary{
+    background:linear-gradient(45deg,#11998e,#38ef7d);
+    border:none;
+}
+
+/* Edit button */
+.btn-primary:hover{
+    transform:scale(1.05);
+}
+
+/* Delete button */
+.btn-danger{
+    background:linear-gradient(45deg,#ff512f,#dd2476);
+    border:none;
+}
+
+.btn-danger:hover{
+    transform:scale(1.05);
+}
+
+/* Table border */
+.table-bordered th,
+.table-bordered td{
+    border:1px solid #dee2e6;
+}

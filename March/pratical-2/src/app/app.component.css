@@ -1,0 +1,32 @@
+.header {
+    background: #3f51b5;
+    color: white;
+}
+
+.example-spacer {
+    flex: 1 1 auto;
+}
+
+.container {
+    padding: 20px;
+}
+
+.search {
+    width: 300px;
+}
+
+.status-active {
+    color: white;
+    background: green;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.status-inactive {
+    color: white;
+    background: red;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}

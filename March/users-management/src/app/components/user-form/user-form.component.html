@@ -1,0 +1,251 @@
+<!-- <h1 mat-dialog-title class="title">{{data ? 'Update Users':'Adds Users'}}</h1>
+
+<form [formGroup]="registerform" (ngSubmit)="formsubmit()"> 
+  <div mat-dialog-content class="content">
+  <div class="row">
+    <mat-form-field appearance="outline" class="mat-input"  >
+      <mat-label>Select Department</mat-label>
+      <mat-select formControlName="department">
+        <mat-option value="it">IT</mat-option>
+        <mat-option value="hr">HR</mat-option>
+        <mat-option value="sales">SALES</mat-option>
+        <mat-option value="accounts">ACCOUNTS</mat-option>
+        <mat-option value="management">MANAGEMENT</mat-option>
+        <mat-option value="manager">MANAGER</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label >Name </mat-label>
+      <input formControlName="name" matInput placeholder="Ex.Name">
+    </mat-form-field>
+
+  </div>
+  <div class="row">
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>Mobile Number</mat-label>
+      <input formControlName="mobile"  matInput placeholder="93xxxx1566">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>Email Id</mat-label>
+      <input formControlName="email"  matInput placeholder="Ex.abc@gmail.com">
+    </mat-form-field>
+
+  </div>
+  <div class="row">
+    <mat-form-field appearance="outline" class="mat-input">
+        <mat-label>MM/DD/YYYY</mat-label>
+        <input  formControlName="dob" matInput [matDatepicker]="picker">
+        <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+        <mat-datepicker #picker></mat-datepicker>
+    </mat-form-field>
+
+    <div class="mat-input gender">
+      <label class="gender-label">Gender</label>
+      <mat-radio-group aria-label="Select Gender" formControlName="gender">
+        <mat-radio-button value="male">Male</mat-radio-button>
+        <mat-radio-button value="female">Female</mat-radio-button>
+      </mat-radio-group>
+    </div>
+
+  </div>
+
+  <div class="row">
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>Salary</mat-label>
+      <input formControlName="salary"  matInput placeholder="Ex.Salary Amount">
+    </mat-form-field>
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>User Code </mat-label>
+      <input formControlName="usercode"  matInput placeholder="Ex, User Code">
+    </mat-form-field>
+
+  </div>
+</div>
+<div class="row">
+
+  <section class="example-section">
+    <mat-checkbox formControlName="status"  class="example-margin">Active ?</mat-checkbox>
+  </section>
+</div>
+
+
+<div mat-dialog-actions style="justify-content: center;" class="action">
+  <button mat-raised-button class="btn-cancel" type="button" [mat-dialog-close]="false">Cancel</button>
+  <button mat-raised-button class="btn-save" type="submit">{{data ? 'Update':'Save'}}</button>
+</div>
+</form> -->
+
+
+
+
+<h1 mat-dialog-title class="title">{{data ? 'Update Users':'Adds Users'}}</h1>
+
+<form [formGroup]="registerform" (ngSubmit)="formsubmit()"> 
+
+<div mat-dialog-content class="content">
+
+  <!-- Department + Name -->
+  <div class="row">
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>Select Department</mat-label>
+      <mat-select formControlName="department">
+        <mat-option value="it">IT</mat-option>
+        <mat-option value="hr">HR</mat-option>
+        <mat-option value="sales">SALES</mat-option>
+        <mat-option value="accounts">ACCOUNTS</mat-option>
+        <mat-option value="management">MANAGEMENT</mat-option>
+        <mat-option value="manager">MANAGER</mat-option>
+      </mat-select>
+
+      <mat-error *ngIf="registerform.get('department')?.hasError('required')">
+        Department is required
+      </mat-error>
+    </mat-form-field>
+
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>Name</mat-label>
+      <input formControlName="name" matInput placeholder="Ex.Name">
+
+      <mat-error *ngIf="registerform.get('name')?.hasError('required')">
+        Name is required
+      </mat-error>
+
+      <mat-error *ngIf="registerform.get('name')?.hasError('minlength')">
+        Minimum 3 characters required
+      </mat-error>
+    </mat-form-field>
+
+  </div>
+
+
+  <!-- Mobile + Email -->
+  <div class="row">
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>Mobile Number</mat-label>
+      <input formControlName="mobile" matInput placeholder="93xxxx1566">
+
+      <mat-error *ngIf="registerform.get('mobile')?.hasError('required')">
+        Mobile number is required
+      </mat-error>
+
+      <mat-error *ngIf="registerform.get('mobile')?.hasError('pattern')">
+        Enter valid 10 digit mobile number
+      </mat-error>
+    </mat-form-field>
+
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>Email Id</mat-label>
+      <input formControlName="email" matInput placeholder="Ex.abc@gmail.com">
+
+      <mat-error *ngIf="registerform.get('email')?.hasError('required')">
+        Email is required
+      </mat-error>
+
+      <mat-error *ngIf="registerform.get('email')?.hasError('email')">
+        Enter valid email address
+      </mat-error>
+    </mat-form-field>
+
+  </div>
+
+
+  <!-- DOB + Gender -->
+  <div class="row">
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>MM/DD/YYYY</mat-label>
+      <input formControlName="dob" matInput [matDatepicker]="picker">
+
+      <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+      <mat-datepicker #picker></mat-datepicker>
+
+      <mat-error *ngIf="registerform.get('dob')?.hasError('required')">
+        Date of Birth is required
+      </mat-error>
+    </mat-form-field>
+
+
+    <div class="mat-input gender">
+      <label class="gender-label">Gender</label>
+
+      <mat-radio-group aria-label="Select Gender" formControlName="gender">
+        <mat-radio-button value="male">Male</mat-radio-button>
+        <mat-radio-button value="female">Female</mat-radio-button>
+      </mat-radio-group>
+
+      <div class="error" *ngIf="registerform.get('gender')?.hasError('required') && registerform.get('gender')?.touched">
+        Gender is required
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- Salary + Usercode -->
+  <div class="row">
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>Salary</mat-label>
+      <input formControlName="salary" matInput placeholder="Ex.Salary Amount">
+
+      <mat-error *ngIf="registerform.get('salary')?.hasError('required')">
+        Salary is required
+      </mat-error>
+
+      <mat-error *ngIf="registerform.get('salary')?.hasError('pattern')">
+        Salary must be numbers only
+      </mat-error>
+    </mat-form-field>
+
+
+    <mat-form-field appearance="outline" class="mat-input">
+      <mat-label>User Code</mat-label>
+      <input formControlName="usercode" matInput placeholder="Ex, User Code">
+
+      <mat-error *ngIf="registerform.get('usercode')?.hasError('required')">
+        User Code is required
+      </mat-error>
+
+      <mat-error *ngIf="registerform.get('usercode')?.hasError('minlength')">
+        Minimum 3 characters required
+      </mat-error>
+    </mat-form-field>
+
+  </div>
+
+</div>
+
+
+<!-- Status -->
+<div class="row">
+  <section class="example-section">
+    <mat-checkbox formControlName="status" class="example-margin">
+      Active ?
+    </mat-checkbox>
+  </section>
+</div>
+
+
+<!-- Buttons -->
+<div mat-dialog-actions style="justify-content: center;" class="action">
+
+  <button mat-raised-button class="btn-cancel" type="button" [mat-dialog-close]="false">
+    Cancel
+  </button>
+
+  <button mat-raised-button class="btn-save" type="submit" [disabled]="registerform.invalid">
+    {{data ? 'Update':'Save'}}
+  </button>
+
+</div>
+
+</form>

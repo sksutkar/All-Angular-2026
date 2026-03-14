@@ -1,0 +1,78 @@
+/* Page background */
+body {
+    background: linear-gradient(135deg, #eef2f7, #ffffff);
+}
+
+/* Form container */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 12px;
+    box-shadow: 0px 5px 18px rgba(0,0,0,0.1);
+}
+
+/* Heading style */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Labels */
+label {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+/* Input fields */
+.form-control {
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    padding: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Input focus effect */
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13,110,253,0.4);
+}
+
+/* Radio spacing */
+.form-check-inline {
+    margin-right: 15px;
+}
+
+/* Buttons */
+.btn {
+    min-width: 100px;
+}
+
+/* Primary button style */
+.btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #00c6ff);
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+
+/* Secondary button style */
+.btn-secondary {
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    transform: scale(1.05);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .container {
+        width: 90% !important;
+    }
+}

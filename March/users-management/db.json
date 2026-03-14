@@ -1,0 +1,17 @@
+{
+  "usersData": [
+    {
+      "department": "hr",
+      "name": "swapnil sutkar",
+      "mobile": "9359071566",
+      "email": "swapnil@gmail.com",
+      "dob": "2003-12-06T18:30:00.000Z",
+      "gender": "male",
+      "salary": "45000",
+      "usercode": "712",
+      "status": false,
+      "id": "116f"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

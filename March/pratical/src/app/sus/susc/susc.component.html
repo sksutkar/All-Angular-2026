@@ -1,0 +1,39 @@
+<div class="container mt-2 border p-3">
+    <h3 class="text-center">Sus Example</h3>
+    <form  [formGroup]="SusForm" (ngSubmit)="SusSave()">
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <label for="fName">First Name</label>
+                <input type="text" name="fName" id="id1"  formControlName="fn"  class="form-control">
+            </div>
+            <div class="col-md-4">
+                <label for="fName">Last Name</label>
+                <input type="text" name="lName" id="id2" formControlName="ln" class="form-control">
+            </div>
+            <div class="col-md-4">
+                <label for="mobNo">Mobile No</label>
+                <input type="text" name="mobNo" id="id3"  formControlName="mobile" class="form-control">
+            </div>
+            <div class="col-md-4">
+                <label for="email">Email</label>
+                <input type="text" name="email" id="id4" formControlName="email" class="form-control">
+            </div>
+            <div class="col-md-4">
+                <label class="form-check-label mt-4 px-2">Gender:</label>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio"    formControlName="gender" value="male">
+                    <label class="form-check-label" for="inlineRadio1">Male</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input"  formControlName="gender" value="famale">
+                    <label class="form-check-label" for="inlineRadio2">Female</label>
+                </div>
+            </div>
+        </div>
+        <div>
+            <button type="submit" class="btn btn-primary mt-4 px-4">Save</button>&nbsp;
+           <button type="button"  class="btn btn-primary mt-4 px-4">Reset</button> 
+           
+        </div>
+    </form>
+</div>

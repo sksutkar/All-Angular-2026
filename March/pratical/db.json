@@ -1,0 +1,38 @@
+{
+  "College": [],
+  "Users": [
+    {
+      "fn": "vishal",
+      "ln": "sutkar",
+      "mobile": "8010360734",
+      "email": "vishal@05gmail.com",
+      "gender": "male",
+      "id": "cb1a"
+    },
+    {
+      "id": "5a28",
+      "fn": "swapnil",
+      "ln": "sutkar",
+      "mobile": "9359071566",
+      "email": "swapnilsutkar7123@gmail.com",
+      "gender": "male"
+    },
+    {
+      "id": "5c65",
+      "fn": "shankar",
+      "ln": "shinde",
+      "mobile": "8010486850",
+      "email": "shankar@gamil.com",
+      "gender": "male"
+    },
+    {
+      "id": "18b4",
+      "fn": "aru",
+      "ln": "sutkar",
+      "mobile": "9890131206",
+      "email": "abc@gmail.com",
+      "gender": "male"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

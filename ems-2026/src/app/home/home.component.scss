@@ -1,0 +1,161 @@
+/* =========================
+   PAGE BACKGROUND
+========================= */
+:host {
+  display: block;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f4037, #99f2c8);
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+mat-toolbar {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+}
+
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+/* Add Employee Button */
+.btn-addemplyess {
+  background: linear-gradient(135deg, #38ef7d, #11998e);
+  color: #ffffff;
+  font-weight: 500;
+  border-radius: 22px;
+  padding: 6px 22px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-addemplyess:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+/* =========================
+   MAIN BODY
+========================= */
+.main-body {
+  padding: 24px;
+}
+
+/* =========================
+   FILTER INPUT
+========================= */
+mat-form-field {
+  width: 320px;
+  margin-bottom: 16px;
+}
+
+::ng-deep .mat-form-field-outline {
+  color: #ffffff;
+}
+
+::ng-deep .mat-form-field-label {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+::ng-deep .mat-input-element {
+  color: #ffffff;
+}
+
+/* =========================
+   TABLE CONTAINER
+========================= */
+.table-container {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   MATERIAL TABLE
+========================= */
+table {
+  width: 100%;
+}
+
+/* Table Header */
+::ng-deep .mat-header-cell {
+  background-color: #11998e;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Table Cell */
+::ng-deep .mat-cell {
+  font-size: 13px;
+  color: #333333;
+}
+
+/* Row Hover */
+::ng-deep .mat-row:hover {
+  background-color: rgba(17, 153, 142, 0.08);
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+button.mat-icon-button {
+  border-radius: 50%;
+  transition: transform 0.15s ease;
+}
+
+button.mat-icon-button:hover {
+  transform: scale(1.15);
+}
+
+/* =========================
+   SORT ICON
+========================= */
+::ng-deep .mat-sort-header-arrow {
+  color: #ffffff;
+}
+
+/* =========================
+   NO DATA ROW
+========================= */
+.mat-row.mat-no-data-row {
+  text-align: center;
+  font-style: italic;
+  color: #999999;
+}
+
+/* =========================
+   PAGINATOR
+========================= */
+::ng-deep .mat-paginator {
+  background-color: transparent;
+  margin-top: 12px;
+}
+
+::ng-deep .mat-paginator-range-label,
+::ng-deep .mat-paginator-icon {
+  color: #333333;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  mat-form-field {
+    width: 100%;
+  }
+
+  .main-body {
+    padding: 12px;
+  }
+
+  .table-container {
+    padding: 10px;
+  }
+}

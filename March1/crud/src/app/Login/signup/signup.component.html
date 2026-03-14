@@ -1,0 +1,100 @@
+<!-- <form [formGroup]="SignUpForm" (ngSubmit)="signup()">
+    <h3> SignUp Form</h3>
+<input type="text" placeholder="User Name" formControlName="user"><br><br>
+
+<input type="email" placeholder="Email" formControlName="user_email"><br><br>
+
+<input type="text" placeholder="Mobile" formControlName="mobile"><br><br>
+
+<input type="password" placeholder="Password" formControlName="password"><br><br>
+
+<button type="submit">Sign Up</button>
+
+<button type="button" routerLink="/login">Login</button>
+
+</form> -->
+
+
+<style>
+
+/* Center the form on the page */
+form {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* Form Title */
+h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input fields */
+input {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Input focus effect */
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    width: 45%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin: 5px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Sign Up button */
+button[type="submit"] {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Login button */
+button[type="button"] {
+    background-color: #28a745;
+    color: white;
+}
+
+/* Button hover effect */
+button:hover {
+    opacity: 0.9;
+}
+
+</style>
+
+
+<form [formGroup]="SignUpForm" (ngSubmit)="signup()">
+
+<h3>SignUp Form</h3>
+
+<input type="text" placeholder="User Name" formControlName="user"><br><br>
+
+<input type="email" placeholder="Email" formControlName="user_email"><br><br>
+
+<input type="text" placeholder="Mobile" formControlName="mobile"><br><br>
+
+<input type="password" placeholder="Password" formControlName="password"><br><br>
+
+<button type="submit">Sign Up</button>
+
+<button type="button" routerLink="/login">Login</button>
+
+</form>

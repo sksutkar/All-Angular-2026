@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": "ec3c",
+      "user": "swapnil",
+      "user_email": "swapnil@gmail.com",
+      "mobile": "9359071566",
+      "password": "swap@712"
+    },
+    {
+      "id": "f329",
+      "user": "test",
+      "user_email": "test@gmail.com",
+      "mobile": "9359071566",
+      "password": "71233217"
+    },
+    {
+      "id": "aeef",
+      "user": "qwert",
+      "user_email": "qwert@gamil.com",
+      "mobile": "7894561230",
+      "password": "qwerty"
+    }
+  ],
+  "employee": [
+    {
+      "firstName": "ddf",
+      "lastName": "cdsfd",
+      "email": "ddsfdf",
+      "dob": "2026-01-29T18:30:00.000Z",
+      "gender": "male",
+      "eduction": "Post Gtanduate ",
+      "company": "dadsd",
+      "experience": "55",
+      "package": "55",
+      "id": "66aa"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

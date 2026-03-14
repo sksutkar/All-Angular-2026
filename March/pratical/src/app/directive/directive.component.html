@@ -1,0 +1,237 @@
+<h1>directive works!</h1>
+
+
+<label for="id1">Age</label>
+<input type="text" id="id1" name="age" [(ngModel)]="age">
+<h3 style="color:green" *ngIf="age>=18">It is Eligible for voting</h3>
+<!-- <h3 style="color:rgb(249, 49, 9)" *ngIf="age>18">It is Not Eligible for voting</h3> -->
+
+<br>
+<br>
+
+
+
+<label for="id1">Age</label>
+<input type="text" name="emplage" id="id1" [(ngModel)]="age"> <br> <br>
+<h3 style="color:green" *ngIf="age > 18;else elseBlock">It is Eligible for voting</h3>
+
+<ng-template #elseBlock>
+    <h3 style="color:Red">It is not eligible for voting</h3>
+    <p>Lorem ipsum dolor</p>
+</ng-template>
+
+
+<br>
+<br>
+
+<label for="id1">Age</label>
+<input type="text" name="age" id="id1" [(ngModel)]="age"> <br> <br>
+
+<h3 *ngIf="age > 18 ; then thenBlock;else elseBlock">age</h3>
+
+<ng-template #thenBlock>
+    <h3 style="color:green">It is eligible for voting</h3>
+</ng-template>
+
+<ng-template #elseBlock>
+    <h3 style="color:Red">It is not eligible for voting</h3>
+</ng-template>
+
+<br>
+<br>
+
+
+<h3>Front End Technologies</h3>
+
+<ol>
+    <li *ngFor="let item of listOfTech;let i=index"> &nbsp; {{item}}</li>
+</ol>
+
+
+<ul>
+    <li *ngFor="let item of listOfTech; ">{{item}}</li>
+</ul>
+<br>
+
+<h1>College Friend</h1>
+
+<ol>
+    <li *ngFor="let item1 of Student">{{item1}}</li>
+</ol>
+
+
+<div [ngSwitch]="todaysDay">
+    <h4 *ngSwitchCase="'Sunday'">Today is Sunday</h4>
+    <h4 *ngSwitchCase="'Monday'">Today is Monday</h4>
+    <h4 *ngSwitchCase="'Tuesday'">Today is Tuesday</h4>
+    <h4 *ngSwitchCase="'Wednesday'">Today is Wednesday</h4>
+    <h4 *ngSwitchCase="'Thursday'">Today is Thursday</h4>
+    <h4 *ngSwitchCase="'Friday'">Today is Friday</h4>
+    <h4 *ngSwitchCase="'Saturday'">Today is Saturday</h4>
+    <h4 *ngSwitchDefault>No Match Found</h4>
+</div>
+
+
+
+
+
+
+<label for="age">Age :</label>
+<input type="text" name="age" id="age" [(ngModel)]="age">
+
+<h2 style="color: green;" *ngIf="age > 18 ">It Is Eligible For Voting </h2>
+<h2 style="color: red;" *ngIf="age < 18 ">It Is Eligible Not For Voting </h2>
+
+
+<label for="id1">Age</label>
+<input type="text" name="emp_age" id="id1" [(ngModel)]="age"><br><br>
+
+<h2 *ngIf=" age > 18; then thanblock;else elseblock"> Age</h2>
+
+<ng-template #thanblock>
+    <h2 style="color: green;">It Is Eligible For Voting</h2>
+</ng-template>
+
+<ng-template #elseblock>
+    <h2 style="color: rgb(216, 29, 8);">It Is Not Eligible For Voting</h2>
+</ng-template>
+
+
+<h1>
+    *NgFor Example
+</h1>
+
+
+<h2>Car Name</h2>
+
+<ul>
+    <li *ngFor="let item of carName; let i=index">{{i+1}}&nbsp; {{item | titlecase}}</li>
+</ul>
+
+<h2>Student List</h2>
+<ul>
+    <li *ngFor="let item of sutdentList; let i=index">{{i+1}}&nbsp;{{item |titlecase}}</li>
+</ul>
+
+
+
+
+<h2>College Information</h2>
+
+<ul>
+    <li *ngFor="let student of student ">
+        {{student}}
+    </li>
+</ul>
+
+<h2>College Information Data</h2>
+
+<ul>
+    <li *ngFor="let student of studentData ">
+        {{student.rollNo}},
+        {{student.name}},
+        {{student.age}},
+        {{student.emailId}},
+    </li>
+</ul>
+<br>
+
+<h1>
+    *NgSwith Example No: 2
+</h1>
+
+<button (click)="changeColor( 'red' )"> Red</button>&nbsp;
+
+<button (click)="changeColor( 'yellow' )"> Yellow</button>&nbsp;
+
+<button (click)="changeColor( 'green' )"> Green</button>&nbsp;
+
+<button (click)="changeColor( 'pink' )"> Pink</button>&nbsp;
+
+<button (click)="changeColor( 'blue' )"> Blue</button>&nbsp;
+
+
+
+
+
+
+<div [ngSwitch]="color">
+    <h1 *ngSwitchCase="'red'" style=" background-color: red;">Red Color</h1>
+    <h1 *ngSwitchCase="'green'" style=" background-color: green;">Green Color</h1>
+    <h1 *ngSwitchCase="'yellow'" style=" background-color: yellow;">Yellow Color</h1>
+    <h1 *ngSwitchCase="'pink'" style=" background-color: pink;">Pink Color</h1>
+    <h1 *ngSwitchCase="'blue'" style=" background-color: Blue;">Blue Color</h1>
+    <h1 *ngSwitchDefault>No Color Match</h1>
+
+</div>
+
+
+
+
+<div [ngSwitch]="todayDay1">
+    <h3 *ngSwitchCase="'Monday'">Today is Monday</h3>
+    <h3 *ngSwitchCase="'Tuesday'">Today is Tuesday</h3>
+    <h3 *ngSwitchCase="'Wednesday'">Today is Wednesday</h3>
+    <h3 *ngSwitchCase="'Thursday'">Today is Thursday</h3>
+    <h3 *ngSwitchCase="'Friday'">Today is Friday</h3>
+    <h3 *ngSwitchCase="'Saturday'">Today is Saturday</h3>
+    <h3 *ngSwitchCase="'Sunday'">Today is Sunday</h3>
+    <h3 *ngSwitchDefault>No Match Found</h3>
+</div>
+
+
+
+
+
+<h1>Welcome Color Game Click On Button</h1>
+
+
+<button (click)="changeColor1( 'aqua' )"> Aqua</button>&nbsp;
+<button (click)="changeColor1( 'black' )">Black</button>&nbsp;
+<button (click)="changeColor1( 'chartreuse' )"> Chartreuse</button>&nbsp;
+<button (click)="changeColor1( 'crimson' )"> Crimson</button>&nbsp;
+<button (click)="changeColor1( 'tomato' )"> Tomato</button>&nbsp;
+
+<div [ngSwitch]="colar1">
+    <h2 *ngSwitchCase="'aqua'" style="background-color: aqua;">Colar Is Aqua </h2>
+    <h2 *ngSwitchCase="'black'" style="background-color: black;">Colar Is Black</h2>
+    <h2 *ngSwitchCase="'chartreuse'" style="background-color: chartreuse;">Colar Is Chartreuse </h2>
+    <h2 *ngSwitchCase="'crimson'" style="background-color: crimson;">Colar Is Crimson </h2>
+    <h2 *ngSwitchCase="'tomato'" style="background-color: tomato;">Colar Is Tomato</h2>
+    <h3 *ngSwitchDefault>No Match Found</h3>
+</div>
+
+
+
+
+
+<div class="container">
+    <h3 class="mx-auto p-2 text-decoration-underline" style="width: 400px;">
+        Employee Details
+    </h3>
+    <table class="table table-striped border">
+        <thead>
+            <tr>
+                <th>Employee Id</th>
+                <th>Employee Name</th>
+                <th>Employee Designation</th>
+                <th>Salary</th>
+                <th>Country</th>
+            </tr>
+        </thead>
+        <tbody>
+            <ng-container *ngFor="let employee of employeeList;let i=index;let o=odd">
+                <tr [ngClass]="{demoCss:o}" *ngIf="employee.salary > 50000">
+                    <td>{{employee.empId}}</td>
+                    <td>{{employee.empName}}</td>
+                    <td>{{employee.designation}}</td>
+                    <td>{{employee.salary}}</td>
+                    <td>{{employee.country}}</td>
+                </tr>
+            </ng-container>
+        </tbody>
+    </table>
+</div>
+
+
+

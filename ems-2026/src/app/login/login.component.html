@@ -1,0 +1,61 @@
+<form [formGroup]="LoginForm" (ngSubmit)="login()" class="login-container">
+
+  <mat-card class="login-card">
+
+    <mat-card-title class="title">Login</mat-card-title>
+
+    <mat-card-content>
+
+      <!-- Email -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Email</mat-label>
+        <input
+          matInput
+          type="email"
+          placeholder="Enter email"
+          formControlName="user_email">
+
+        <mat-error *ngIf="LoginForm.get('user_email')?.hasError('required')">
+          Email is required
+        </mat-error>
+
+        <mat-error *ngIf="LoginForm.get('user_email')?.hasError('email')">
+          Enter a valid email
+        </mat-error>
+      </mat-form-field>
+
+      <!-- Password -->
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Password</mat-label>
+        <input
+          matInput
+          type="password"
+          placeholder="Enter password"
+          formControlName="password">
+
+        <mat-error *ngIf="LoginForm.get('password')?.hasError('required')">
+          Password is required
+        </mat-error>
+      </mat-form-field>
+
+    </mat-card-content>
+
+    <mat-card-actions align="end">
+      <button
+        mat-raised-button
+        color="primary"
+        type="submit">
+        Login
+      </button>
+
+      <button
+        mat-button
+        color="accent"
+        routerLink="/sign-up">
+        Sign Up
+      </button>
+    </mat-card-actions>
+
+  </mat-card>
+
+</form>

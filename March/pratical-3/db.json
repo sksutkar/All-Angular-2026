@@ -1,0 +1,19 @@
+{
+  "Dbf": [
+    {
+      "userName": "swapnil",
+      "phoneNo": "9359071566",
+      "email": "swapnilsutkar7123@gmail.com",
+      "gender": "male",
+      "id": "35b6"
+    },
+    {
+      "id": "39a7",
+      "userName": "swapnil ",
+      "phoneNo": "7894561230",
+      "email": "abc@gmail.com",
+      "gender": "male"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
